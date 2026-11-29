@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T17:35:42.693Z",
+ "generated_at": "2026-11-29T17:54:58.331Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 495,
+ "count": 499,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -6441,6 +6441,35 @@
    ]
   },
   {
+   "id": "oca-wilcac-life-insurance-lapse-notice-class-action-settlement",
+   "title": "Wilcac Life $21M Lapse-Notice Settlement — California Life Insurance Policies",
+   "summary": "A pro rata share of a $21 million fund, capped at 70% of the death benefit, for beneficiaries of a California life insurance policy that lapsed for nonpayment between January 1, 2013 and July 31, 2026 without the grace period and lapse notice California Insurance Code sections 10113.71 and 10113.72 require. Where the insured is still living there is no cash — the owner may instead reinstate the policy without new underwriting by paying 90% of the unpaid premiums plus three months forward. The Notice ID and Confirmation Code from the mailed postcard are needed to reach the form.",
+   "category": "Insurance",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-06",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of a $21 million fund, capped at 70% of the death benefit, for beneficiaries of a California life insurance policy that lapsed for nonpayment…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wilcac-life-insurance-lapse-notice-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-11-28",
+   "first_seen": "2026-11-28",
+   "keywords": [
+    "wilcac",
+    "life",
+    "21m",
+    "lapsenotice",
+    "california",
+    "insurance",
+    "policy"
+   ]
+  },
+  {
    "id": "oca-ftac-ii-paysafe-stockholder-class-action-settlement",
    "title": "$59.5M FTAC II Paysafe Stockholder Settlement",
    "summary": "A pro rata share of $59.5 million for FTAC II Class A holders who kept their shares through the March 2021 Paysafe SPAC merger.",
@@ -12687,6 +12716,30 @@
    ]
   },
   {
+   "id": "oca-nvidia-crypto-mining-revenue-securities-class-action-settlement",
+   "title": "NVIDIA Securities Settlement (NVDA) — Claims Not Open Yet",
+   "summary": "A proposed settlement of the crypto-mining revenue securities case against NVIDIA and Jensen Huang, for investors who bought NVIDIA common stock between May 10, 2017 and November 14, 2018. Preliminary approval was sought on November 24, 2026; no fund amount appears on the public docket and there is no claim form, deadline or administrator yet.",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/nvidia-crypto-mining-revenue-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-11-28",
+   "first_seen": "2026-11-28",
+   "keywords": [
+    "nvidia",
+    "security",
+    "nvda",
+    "yet"
+   ]
+  },
+  {
    "id": "ca-settlements-nyc-taxi-and-limousine-commission",
    "title": "NYC Taxi and Limousine Commission Class Action Settlement",
    "summary": "If you were a taxi or for-hire vehicle driver whose license was suspended by the NYC Taxi and Limousine Commission based on having been arrested on a criminal charge between June 28, 2003 and February 18, 2020, you may be included in this settlement.",
@@ -13060,6 +13113,33 @@
    ]
   },
   {
+   "id": "oca-ricky-joy-sour-crush-candy-recall",
+   "title": "Ricky Joy Sour Crush Candy Recall — $3 a Bottle",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/ricky-joy-sour-crush-candy-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-11-29",
+   "keywords": [
+    "ricky",
+    "joy",
+    "sour",
+    "crush",
+    "candy",
+    "3",
+    "bottle"
+   ]
+  },
+  {
    "id": "oca-rolling-stone-magazine-class-action-settlement",
    "title": "Rolling Stone Magazine Lifetime Subscriber Class Action Settlement",
    "summary": "No claim deadline",
@@ -13133,6 +13213,34 @@
     "350k",
     "401",
     "erisa"
+   ]
+  },
+  {
+   "id": "oca-so-delicious-salted-caramel-cluster-recall",
+   "title": "So Delicious Salted Caramel Cluster Pint Recall — Coupon or Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/so-delicious-salted-caramel-cluster-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-11-29",
+   "keywords": [
+    "so",
+    "delicious",
+    "salted",
+    "caramel",
+    "cluster",
+    "pint",
+    "coupon",
+    "refund"
    ]
   },
   {
