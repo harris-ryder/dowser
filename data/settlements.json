@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T17:54:58.331Z",
+ "generated_at": "2026-11-30T22:39:14.581Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 499,
+ "count": 500,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1586,92 +1586,78 @@
    ]
   },
   {
-   "id": "oca-blank-rome-data-breach-settlement",
-   "title": "Blank Rome Data Breach Settlement — Pro Rata Cash or Up to $3,000",
-   "summary": "Pro rata cash with no documents and up to $3,000 in documented losses from a $991,508 fund, plus a year of credit monitoring, for people notified of the May 2026 Blank Rome law firm breach.",
+   "id": "ca-settlements-blank-rome-data-breach",
+   "title": "Blank Rome - Data Breach Class Action Settlement",
+   "summary": "You may be covered by this settlement if your personal information was exposed in the May 2026 Blank Rome data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-11-29",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Pro rata cash with no documents and up to $3,000 in documented losses from a $991,508 fund, plus a year of credit monitoring, for people notified of the May 20…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Up to $3,000",
    "claim_url": "https://brprivacysettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/blank-rome-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#blank-rome-data-breach"
-   ],
-   "added": "2026-11-18",
-   "first_seen": "2026-11-18",
+   "info_url": "https://www.classaction.org/settlements#blank-rome-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-11-30",
    "keywords": [
     "blank",
     "rome",
     "data",
-    "breach",
-    "pro",
-    "rata",
-    "3",
-    "000"
+    "breach"
    ]
   },
   {
-   "id": "oca-equifax-hard-inquiry-dispute-class-action-settlement",
-   "title": "Equifax $30M Hard Inquiry Dispute Class Action Settlement",
-   "summary": "An estimated $100 to $400 for people who disputed a hard inquiry with Equifax, depending on which settlement group Equifax’s records place them in.",
-   "category": "Banking & Credit",
+   "id": "ca-settlements-equifax-inquiry-disputes",
+   "title": "Equifax - Inquiry Disputes Class Action Settlement",
+   "summary": "You may be included in this settlement if you sent Equifax a mailed letter disputing one or more hard inquiries between October 4, 2016 and March 27, 2026.",
+   "category": "Inquiry Disputes",
    "states": [],
    "deadline": "2026-11-29",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $100 to $400 for people who disputed a hard inquiry with Equifax, depending on which settlement group Equifax’s records place them in.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$300",
    "claim_url": "https://www.equifaxdisputeclassaction.com/default.aspx",
-   "info_url": "https://openclassactions.com/settlements/credit-reporting/equifax-hard-inquiry-dispute-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#equifax-inquiry-disputes"
-   ],
-   "added": "2026-09-25",
-   "first_seen": "2026-09-25",
+   "info_url": "https://www.classaction.org/settlements#equifax-inquiry-disputes",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-11-30",
    "keywords": [
     "equifax",
-    "30m",
-    "hard",
     "inquiry",
     "dispute"
    ]
   },
   {
-   "id": "oca-navy-federal-unauthorized-personal-loan-class-action-settlement",
-   "title": "Navy Federal Unauthorized Personal Loan Settlement — Loan Canceled Plus $250",
-   "summary": "The disputed loan is canceled, the credit reporting is requested deleted and payments made are refunded automatically; an extra $250 requires a claim form by November 29, 2026.",
-   "category": "Banking & Credit",
+   "id": "ca-settlements-navy-federal-credit-union-unauthorized-personal-loan-accounts",
+   "title": "Navy Federal Credit Union - Unauthorized Personal Loan Accounts Class Action Settlement",
+   "summary": "This settlement covers Navy Federal Credit Union members who had unauthorized accounts opened on their behalf between January 1, 2023 and January 31, 2025.",
+   "category": "Unauthorized Personal Loan Accounts",
    "states": [],
    "deadline": "2026-11-29",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "an extra $250 requires a claim form by November 29, 2026.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$250",
    "claim_url": "https://www.nfculoansettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/navy-federal-unauthorized-personal-loan-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#navy-federal-credit-union-unauthorized-personal-loan-accounts"
-   ],
-   "added": "2026-09-16",
-   "first_seen": "2026-09-16",
+   "info_url": "https://www.classaction.org/settlements#navy-federal-credit-union-unauthorized-personal-loan-accounts",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-11-30",
    "keywords": [
     "navy",
     "federal",
+    "credit",
+    "union",
     "unauthorized",
     "personal",
     "loan",
-    "canceled",
-    "plus",
-    "250",
-    "credit",
-    "union"
+    "account"
    ]
   },
   {
@@ -10121,6 +10107,35 @@
     "16",
     "5m",
     "cad"
+   ]
+  },
+  {
+   "id": "oca-chesapeake-health-care-pixel-tracking-class-action-settlement",
+   "title": "Chesapeake Health Care Pixel Settlement — Pro Rata Share of $200,000",
+   "summary": "An equal share of what is left of a $200,000 fund, plus a year of privacy monitoring, for patients allegedly tracked by the Meta Pixel on the health center’s website.",
+   "category": "Privacy",
+   "states": [],
+   "deadline": "2027-04-14",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An equal share of what is left of a $200,000 fund, plus a year of privacy monitoring, for patients allegedly tracked by the Meta Pixel on the health center’s w…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/pixel-tracking/chesapeake-health-care-pixel-tracking-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "keywords": [
+    "chesapeake",
+    "health",
+    "care",
+    "pixel",
+    "pro",
+    "rata",
+    "share",
+    "200",
+    "000"
    ]
   },
   {
