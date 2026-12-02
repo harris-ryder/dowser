@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T22:39:14.581Z",
+ "generated_at": "2026-12-02T06:58:04.124Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 500,
+ "count": 482,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1066,57 +1066,6 @@
    ]
   },
   {
-   "id": "ca-settlements-laboratory-corporation-of-america-data-privacy",
-   "title": "Laboratory Corporation of America - Data Privacy Class Action Settlement",
-   "summary": "You may be included in this settlement if you live in California or Pennsylvania and conducted search queries on Labcorp’s website between May 1, 2021 and April 1, 2026.",
-   "category": "Data Privacy",
-   "states": [],
-   "deadline": "2026-11-23",
-   "deadline_type": "claim",
-   "proof": "unknown",
-   "proof_label": "Proof requirement not verified",
-   "payout": "N/A",
-   "claim_url": "https://www.laboratorycorporationwebsitesettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#laboratory-corporation-of-america-data-privacy",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-12",
-   "keywords": [
-    "laboratory",
-    "corporation",
-    "america",
-    "data",
-    "privacy"
-   ]
-  },
-  {
-   "id": "ca-settlements-mullinax-ford-of-central-florida-data-breach",
-   "title": "Mullinax Ford of Central Florida - Data Breach Class Action Settlement",
-   "summary": "You may be included in this settlement if your personal information was exposed in the February 2026 Mullinax Ford of Central Florida data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-23",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$25 - $3,000",
-   "claim_url": "https://www.mullinaxcardealershipsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#mullinax-ford-of-central-florida-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-24",
-   "keywords": [
-    "mullinax",
-    "ford",
-    "central",
-    "florida",
-    "data",
-    "breach"
-   ]
-  },
-  {
    "id": "oca-wiz-washington-job-postings-class-action-settlement",
    "title": "Wiz $5M Washington Job Postings Settlement — Est. $811, Automatic Payment",
    "summary": "",
@@ -1141,106 +1090,6 @@
     "posting",
     "est",
     "811"
-   ]
-  },
-  {
-   "id": "ca-settlements-festival-fun-parks-raging-waters-ticket-prices",
-   "title": "Festival Fun Parks - Raging Waters Ticket Prices Class Action Settlement",
-   "summary": "You may be able to claim a piece of this settlement if you bought admission tickets from www.ragingwaters.com between June 1, 2020 and June 22, 2026.",
-   "category": "Raging Waters Ticket Prices",
-   "states": [],
-   "deadline": "2026-11-24",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.ragingwaterssettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#festival-fun-parks-raging-waters-ticket-prices",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-09-19",
-   "keywords": [
-    "festival",
-    "fun",
-    "park",
-    "raging",
-    "water",
-    "ticket",
-    "price"
-   ]
-  },
-  {
-   "id": "ca-settlements-lake-compounce-ticket-fees",
-   "title": "Lake Compounce - Ticket Fees Class Action Settlement",
-   "summary": "You may be included in this settlement if you bought tickets to Lake Compounce between October 1, 2023 and June 12, 2025 and paid a processing fee.",
-   "category": "Ticket Fees",
-   "states": [],
-   "deadline": "2026-11-24",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://lakecompounceticketfeesettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#lake-compounce-ticket-fees",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-25",
-   "keywords": [
-    "lake",
-    "compounce",
-    "ticket",
-    "fee"
-   ]
-  },
-  {
-   "id": "ca-settlements-twitter-acquisition-securities",
-   "title": "Twitter Acquisition - Securities Class Action Settlement",
-   "summary": "If you sold the publicly traded stock or call options, or purchased the put options, of Twitter, Inc. between May 13, 2022 and October 4, 2022, you may be included in this settlement.",
-   "category": "Securities",
-   "states": [],
-   "deadline": "2026-11-24",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "Varies",
-   "claim_url": "https://twitteracquisitionlitigation.com/",
-   "info_url": "https://www.classaction.org/settlements#twitter-acquisition-securities",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-25",
-   "keywords": [
-    "twitter",
-    "acquisition",
-    "security"
-   ]
-  },
-  {
-   "id": "ca-settlements-venetian-las-vegas-data-privacy-california",
-   "title": "Venetian Las Vegas - Data Privacy (California) Class Action Settlement",
-   "summary": "You may be included in this settlement if you are a California resident and accessed the Venetian Las Vegas website between September 18, 2024 and March 16, 2026.",
-   "category": "Data Privacy (California)",
-   "states": [],
-   "deadline": "2026-11-24",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$3.60 - $71.39",
-   "claim_url": "https://venetianlasvegassettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#venetian-las-vegas-data-privacy-california",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-25",
-   "keywords": [
-    "venetian",
-    "las",
-    "vega",
-    "data",
-    "privacy",
-    "california"
    ]
   },
   {
@@ -1317,630 +1166,6 @@
     "5m",
     "esop",
     "erisa"
-   ]
-  },
-  {
-   "id": "ca-settlements-fujifilm-diosynth-biotechnologies-data-breach",
-   "title": "Fujifilm Diosynth Biotechnologies - Data Breach Class Action Settlement",
-   "summary": "You may be included in this settlement if your private information was accessed in the Fujifilm Diosynth Biotechnologies data breach that took place in the summer of 2025.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-25",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$50 - $2,500",
-   "claim_url": "https://flbdatasettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#fujifilm-diosynth-biotechnologies-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-26",
-   "keywords": [
-    "fujifilm",
-    "diosynth",
-    "biotechnology",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-skin360-biometric-privacy-illinois",
-   "title": "Skin360 - Biometric Privacy (Illinois) Class Action Settlement",
-   "summary": "You may be included in this settlement if you performed a Skin360 skin assessment while in Illinois between December 9, 2019 and May 5, 2023.",
-   "category": "Biometric Privacy (Illinois)",
-   "states": [],
-   "deadline": "2026-11-25",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.skin360bipasettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#skin360-biometric-privacy-illinois",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-26",
-   "keywords": [
-    "skin360",
-    "biometric",
-    "privacy",
-    "illinois"
-   ]
-  },
-  {
-   "id": "ca-settlements-wellnow-urgent-care-wage-and-hour",
-   "title": "WellNow Urgent Care - Wage and Hour Class Action Settlement",
-   "summary": "You may be included in this settlement if you worked for WellNow Urgent Care as an hourly employee in New York, Illinois or Pennsylvania.",
-   "category": "Wage and Hour",
-   "states": [],
-   "deadline": "2026-11-25",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://searswellnowsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#wellnow-urgent-care-wage-and-hour",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-26",
-   "keywords": [
-    "wellnow",
-    "urgent",
-    "care",
-    "wage",
-    "hour"
-   ]
-  },
-  {
-   "id": "ca-settlements-ben-e-keith-company-data-breach",
-   "title": "Ben E. Keith Company - Data Breach Class Action Settlement",
-   "summary": "You may be included in this settlement if your personal information was exposed in the March 2023 Ben E. Keith Company data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-26",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$35 - $5,000",
-   "claim_url": "https://www.bekdataincidentsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#ben-e.-keith-company-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-27",
-   "keywords": [
-    "ben",
-    "keith",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-cpap-medical-supplies-and-services-data-breach",
-   "title": "CPAP Medical Supplies and Services - Data Breach Class Action Settlement",
-   "summary": "If your private information was compromised in the December 2024 CPAP Medical Supplies and Services data breach, you may be included in this settlement.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-26",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Up to $5,000",
-   "claim_url": "https://cpapdataincidentsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#cpap-medical-supplies-and-services-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-27",
-   "keywords": [
-    "cpap",
-    "medical",
-    "supply",
-    "service",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-nyc-department-of-correction-strip-searches",
-   "title": "NYC Department of Correction - Strip Searches Class Action Settlement",
-   "summary": "You may be included in this settlement if you were in NYC Department of Correction custody and were strip searched upon arrival at the Manhattan Court Division after having been strip searched prior to departing Rikers Island.",
-   "category": "Strip Searches",
-   "states": [],
-   "deadline": "2026-11-26",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.nystripsearchsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#nyc-department-of-correction-strip-searches",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-27",
-   "keywords": [
-    "nyc",
-    "department",
-    "correction",
-    "strip",
-    "search"
-   ]
-  },
-  {
-   "id": "ca-settlements-dr-squatch-all-natural-claims",
-   "title": "Dr. Squatch - All Natural Claims Class Action Settlement",
-   "summary": "You may be able to claim a piece of this settlement if you bought certain Dr. Squatch products between November 1, 2018 and August 29, 2026.",
-   "category": "All Natural Claims",
-   "states": [],
-   "deadline": "2026-11-27",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.personalcareproductssettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#dr-squatch-all-natural-claims",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-28",
-   "keywords": [
-    "dr",
-    "squatch",
-    "natural"
-   ]
-  },
-  {
-   "id": "ca-settlements-dr-squatch-all-natural-claims",
-   "title": "Dr. Squatch - All Natural Claims Class Action Settlement",
-   "summary": "You may be able to claim a piece of this settlement if you bought certain Dr. Squatch products between November 1, 2018 and August 29, 2026.",
-   "category": "All Natural Claims",
-   "states": [],
-   "deadline": "2026-11-27",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.personalcareproductssettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#dr-squatch-all-natural-claims",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-28",
-   "keywords": [
-    "dr",
-    "squatch",
-    "natural"
-   ]
-  },
-  {
-   "id": "ca-settlements-finastra-technology-data-breach",
-   "title": "Finastra Technology - Data Breach Class Action Settlement",
-   "summary": "You may be able to claim a piece of this settlement if your private information was compromised in the October 2024 Finastra Technology data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-27",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Up to $2,500",
-   "claim_url": "https://finastradatasettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#finastra-technology-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-28",
-   "keywords": [
-    "finastra",
-    "technology",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-fontaine-modification-company-employee-wages",
-   "title": "Fontaine Modification Company - Employee Wages Class Action Settlement",
-   "summary": "You may be included in this settlement if you were an hourly-paid, non-exempt worker employed by Fontaine Modification Company between May 1, 2022 and September 1, 2026.",
-   "category": "Employee Wages",
-   "states": [],
-   "deadline": "2026-11-27",
-   "deadline_type": "claim",
-   "proof": "unknown",
-   "proof_label": "Proof requirement not verified",
-   "payout": "Varies",
-   "claim_url": "https://www.fmcsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#fontaine-modification-company-employee-wages",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-28",
-   "keywords": [
-    "fontaine",
-    "modification",
-    "employee",
-    "wage"
-   ]
-  },
-  {
-   "id": "ca-settlements-seeeyewear-unwanted-texts",
-   "title": "SeeEyeWear - Unwanted Texts Class Action Settlement",
-   "summary": "You may be included in this settlement if you received more than one text message from SeeEyeWear within a 12-month period between August 14, 2021 and August 14, 2025 after opting out or while your number was listed on the National Do Not Call Registry.",
-   "category": "Unwanted Texts",
-   "states": [],
-   "deadline": "2026-11-27",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Up to $290 per text",
-   "claim_url": "https://seeeyeweartcpasettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#seeeyewear-unwanted-texts",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-28",
-   "keywords": [
-    "seeeyewear",
-    "unwanted",
-    "text"
-   ]
-  },
-  {
-   "id": "ca-settlements-blank-rome-data-breach",
-   "title": "Blank Rome - Data Breach Class Action Settlement",
-   "summary": "You may be covered by this settlement if your personal information was exposed in the May 2026 Blank Rome data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-29",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Up to $3,000",
-   "claim_url": "https://brprivacysettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#blank-rome-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-30",
-   "keywords": [
-    "blank",
-    "rome",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-equifax-inquiry-disputes",
-   "title": "Equifax - Inquiry Disputes Class Action Settlement",
-   "summary": "You may be included in this settlement if you sent Equifax a mailed letter disputing one or more hard inquiries between October 4, 2016 and March 27, 2026.",
-   "category": "Inquiry Disputes",
-   "states": [],
-   "deadline": "2026-11-29",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$300",
-   "claim_url": "https://www.equifaxdisputeclassaction.com/default.aspx",
-   "info_url": "https://www.classaction.org/settlements#equifax-inquiry-disputes",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-30",
-   "keywords": [
-    "equifax",
-    "inquiry",
-    "dispute"
-   ]
-  },
-  {
-   "id": "ca-settlements-navy-federal-credit-union-unauthorized-personal-loan-accounts",
-   "title": "Navy Federal Credit Union - Unauthorized Personal Loan Accounts Class Action Settlement",
-   "summary": "This settlement covers Navy Federal Credit Union members who had unauthorized accounts opened on their behalf between January 1, 2023 and January 31, 2025.",
-   "category": "Unauthorized Personal Loan Accounts",
-   "states": [],
-   "deadline": "2026-11-29",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$250",
-   "claim_url": "https://www.nfculoansettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#navy-federal-credit-union-unauthorized-personal-loan-accounts",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-11-30",
-   "keywords": [
-    "navy",
-    "federal",
-    "credit",
-    "union",
-    "unauthorized",
-    "personal",
-    "loan",
-    "account"
-   ]
-  },
-  {
-   "id": "oca-wayland-maricann-securities-class-action-settlement",
-   "title": "$8M CAD Wayland Group (Formerly Maricann) Securities Class Action Settlement",
-   "summary": "pro rata share of an $8M CAD fund, capped at $0.74, $0.17 or $0.03 a share by trade date · Wayland Group (formerly Maricann) investors still holding at the close on Aug 2, 2019",
-   "category": "Securities",
-   "states": [],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "pro rata share of an $8M CAD fund, capped at $0.74, $0.17 or $0.03 a share by trade date",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/wayland-maricann-securities-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-09-18",
-   "first_seen": "2026-09-18",
-   "keywords": [
-    "8m",
-    "cad",
-    "wayland",
-    "formerly",
-    "maricann",
-    "security"
-   ]
-  },
-  {
-   "id": "ca-settlements-guadalupe-credit-union-new-mexico",
-   "title": "Guadalupe Credit Union (New Mexico) Class Action Settlement",
-   "summary": "You may be included in this settlement if Guadalupe Credit Union filed a collection action against you in New Mexico Magistrate Court on or after October 7, 2015 without being represented by a licensed New Mexico attorney.",
-   "category": null,
-   "states": [],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "unknown",
-   "proof_label": "Proof requirement not verified",
-   "payout": "$1,000+",
-   "claim_url": "https://www.salasvgcusettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#guadalupe-credit-union-new-mexico",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-10-13",
-   "keywords": [
-    "guadalupe",
-    "credit",
-    "union",
-    "mexico"
-   ]
-  },
-  {
-   "id": "oca-healthport-datavant-pennsylvania-medical-records-fees-class-action-settlement",
-   "title": "HealthPort/Datavant Pennsylvania Medical Records Fee Class Action Settlement",
-   "summary": "A refund of 35% of the basic, search-and-retrieval and per-page fees paid to HealthPort for copies of Pennsylvania medical records between July 15, 2005 and September 3, 2012.",
-   "category": "Fees & Billing",
-   "states": [
-    "PA"
-   ],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/healthport-datavant-pennsylvania-medical-records-fees-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-09-20",
-   "first_seen": "2026-09-20",
-   "keywords": [
-    "healthport",
-    "datavant",
-    "pennsylvania",
-    "medical",
-    "record",
-    "fee"
-   ]
-  },
-  {
-   "id": "oca-hire-velocity-data-breach-settlement",
-   "title": "Hire Velocity Data Breach Settlement — $40 or Up to $2,000",
-   "summary": "a flat $40 with no documentation, or up to $2,000 in documented out-of-pocket losses instead, plus two years of three-bureau credit monitoring · people Hire Velocity notified in 2025 that their name and Social Security number may have been exposed in the February 2025 cyberattack · no fund cap, Hire Velocity pays all valid claims",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "a flat $40 with no documentation, or up to $2,000 in documented out-of-pocket losses instead, plus two years of three-bureau credit monitoring",
-   "claim_url": "https://hirevelocitysettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/hire-velocity-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#hire-velocity-data-breach"
-   ],
-   "added": "2026-09-19",
-   "first_seen": "2026-09-19",
-   "keywords": [
-    "hire",
-    "velocity",
-    "data",
-    "breach",
-    "40",
-    "2",
-    "000"
-   ]
-  },
-  {
-   "id": "oca-iod-datavant-pennsylvania-medical-records-fees-class-action-settlement",
-   "title": "IOD/Datavant Pennsylvania Medical Records Fee Class Action Settlement",
-   "summary": "A refund of 35% of the basic, search-and-retrieval and per-page fees paid to IOD for copies of Pennsylvania medical records between July 15, 2005 and September 3, 2012.",
-   "category": "Fees & Billing",
-   "states": [
-    "PA"
-   ],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/iod-datavant-pennsylvania-medical-records-fees-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-09-14",
-   "first_seen": "2026-09-14",
-   "keywords": [
-    "iod",
-    "datavant",
-    "pennsylvania",
-    "medical",
-    "record",
-    "fee"
-   ]
-  },
-  {
-   "id": "oca-jacks-family-restaurants-data-breach-settlement",
-   "title": "Jack’s Family Restaurants Data Breach Class Action Settlement",
-   "summary": "a flat $55 with no receipts, or instead up to $4,000 in documented losses plus $20 an hour for lost time, with three years of credit monitoring either way",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "a flat $55 with no receipts, or instead up to $4,000 in documented losses plus $20 an hour for lost time, with three years of credit monitoring either way",
-   "claim_url": "https://jacksdatabreachsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/jacks-family-restaurants-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#jacks-family-restaurants-data-breach"
-   ],
-   "added": "2026-09-14",
-   "first_seen": "2026-09-14",
-   "keywords": [
-    "jack",
-    "family",
-    "restaurant",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "oca-oregon-tax-foreclosure-surplus-proceeds-class-action-settlement",
-   "title": "Oregon Tax Foreclosure Surplus Settlements — 12 Counties",
-   "summary": "Surplus proceeds for former owners, lienholders and heirs of property taken for unpaid taxes in 12 Oregon counties · six counties close November 30, 2026; Lane County February 22, 2027; Clatsop, Deschutes, Douglas, Tillamook and Union March 23, 2027.",
-   "category": "Government",
-   "states": [
-    "OR"
-   ],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/real-estate/oregon-tax-foreclosure-surplus-proceeds-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-13",
-   "first_seen": "2026-10-13",
-   "keywords": [
-    "oregon",
-    "tax",
-    "foreclosure",
-    "surplus",
-    "12",
-    "county"
-   ]
-  },
-  {
-   "id": "oca-pulsz-social-casino-class-action-settlement",
-   "title": "Pulsz Social Casino Settlement — Free Gold Coins or 23% Cash in Six States",
-   "summary": "Gold Coins automatically, or a cash payment of 23% of net spending if elected, for people who spent money on Pulsz or Pulsz Bingo in AL, TN, KY, OH, NJ or MA.",
-   "category": "Consumer Products",
-   "states": [
-    "AL",
-    "OH",
-    "NJ",
-    "MA",
-    "TN",
-    "KY"
-   ],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Varies",
-   "claim_url": "https://www.ysisettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/pulsz-social-casino-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#pulsz-social-casino-games"
-   ],
-   "added": "2026-10-04",
-   "first_seen": "2026-10-04",
-   "keywords": [
-    "pulsz",
-    "social",
-    "casino",
-    "free",
-    "gold",
-    "coin",
-    "23",
-    "six",
-    "state"
-   ]
-  },
-  {
-   "id": "oca-texas-retina-associates-data-breach-settlement",
-   "title": "Texas Retina Data Breach Settlement — $45 or Up to $4,000",
-   "summary": "A flat $45, or up to $4,000 in documented losses, plus three years of identity theft protection, for patients and others affected by the 2024 Texas Retina Associates data incident.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A flat $45, or up to $4,000 in documented losses, plus three years of identity theft protection, for patients and others affected by the 2024 Texas Retina Asso…",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/texas-retina-associates-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-09-30",
-   "first_seen": "2026-09-30",
-   "keywords": [
-    "texa",
-    "retina",
-    "data",
-    "breach",
-    "45",
-    "4",
-    "000"
-   ]
-  },
-  {
-   "id": "oca-beef-purchasers-class-action",
-   "title": "Tyson $82.5M Beef Direct Purchaser Settlement",
-   "summary": "A pro rata share of $82.5M for businesses that bought beef directly from Tyson, JBS, Cargill or National Beef between 2015 and February 2020.",
-   "category": "Antitrust",
-   "states": [],
-   "deadline": "2026-11-30",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A pro rata share of $82.5M for businesses that bought beef directly from Tyson, JBS, Cargill or National Beef between 2015 and February 2020.",
-   "claim_url": "https://www.beefdirectpurchasersettlement.com/home",
-   "info_url": "https://openclassactions.com/settlements/beef-purchasers-class-action.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#tyson-beef-prices"
-   ],
-   "added": "2026-10-03",
-   "first_seen": "2026-10-03",
-   "keywords": [
-    "tyson",
-    "82",
-    "5m",
-    "beef",
-    "direct",
-    "purchaser"
    ]
   },
   {
@@ -2183,6 +1408,34 @@
     "service",
     "data",
     "breach"
+   ]
+  },
+  {
+   "id": "oca-rent-the-runway-securities-class-action-settlement",
+   "title": "Rent the Runway $9M IPO Securities Settlement (RENT) — About $1.41 a Share",
+   "summary": "Investors who bought RENT Class A stock traceable to the October 2021 IPO can claim about $1.41 a share before fees.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2026-12-01",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Investors who bought RENT Class A stock traceable to the October 2021 IPO can claim about $1.41 a share before fees.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/rent-the-runway-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "rent",
+    "runway",
+    "9m",
+    "ipo",
+    "security",
+    "1",
+    "41",
+    "share"
    ]
   },
   {
@@ -3359,6 +2612,7 @@
    "info_url": "https://openclassactions.com/settlements/bank-of-america-efta-dispute-denial-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
+    "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers",
     "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers"
    ],
    "added": "2026-10-29",
@@ -4472,10 +3726,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "An estimated $150, or up to $300 with documentation, for the 315 Clay County residents whose data was posted on the county health department's website.",
-   "claim_url": null,
+   "claim_url": "https://ccphcclassaction.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/clay-county-public-health-data-breach.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#clay-county-public-health-center-data-privacy"
+   ],
    "added": "2026-11-27",
    "first_seen": "2026-11-27",
    "keywords": [
@@ -4486,7 +3742,8 @@
     "data",
     "breach",
     "est",
-    "150"
+    "150",
+    "center"
    ]
   },
   {
@@ -4909,10 +4166,12 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "An equal share of a $2,925,000 fund, estimated at about $361, paid automatically to people who applied to Vera Whole Health or Castlight Health jobs in Washing…",
-   "claim_url": null,
+   "claim_url": "https://epoasettlementvwhi.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/vera-whole-health-washington-job-postings-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#vera-whole-health-job-postings-washington"
+   ],
    "added": "2026-11-23",
    "first_seen": "2026-11-23",
    "keywords": [
@@ -5000,10 +4259,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "$60 for California residents or $35 elsewhere, or up to $2,500 in documented losses, plus two years of credit monitoring, for people notified of the November 2…",
-   "claim_url": null,
+   "claim_url": "https://nevrocorpdataincidentsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/nevro-corp-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#nevro-corp-data-breach"
+   ],
    "added": "2026-11-24",
    "first_seen": "2026-11-24",
    "keywords": [
@@ -6553,12 +5814,10 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "$4.28M settlement fund (individual payout not stated)",
-   "claim_url": "https://unusedvacationsettlement.com/",
+   "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/bank-of-america-unused-vacation-pay-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#bank-of-america-unused-vacation"
-   ],
+   "also_listed_at": [],
    "added": "2026-10-09",
    "first_seen": "2026-10-09",
    "keywords": [
@@ -7365,10 +6624,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "A flat $50 with no documentation, or up to $4,500 in documented losses, plus two years of medical identity monitoring, for people notified of the March 2025 MM…",
-   "claim_url": null,
+   "claim_url": "https://midmichiganmedicaldatasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/mid-michigan-medical-billing-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#mid-michigan-medical-billing-service-data-breach"
+   ],
    "added": "2026-11-28",
    "first_seen": "2026-11-28",
    "keywords": [
@@ -7380,7 +6641,8 @@
     "breach",
     "50",
     "4",
-    "500"
+    "500",
+    "service"
    ]
   },
   {
@@ -7412,6 +6674,30 @@
     "50",
     "3",
     "580"
+   ]
+  },
+  {
+   "id": "oca-agent-grad-school-class-action-settlement",
+   "title": "Agent Grad School $350K Settlement — Automatic Payments",
+   "summary": "Automatic payments, averaging an estimated $651, for people who paid for Agent Grad School’s real estate agent training program from 2021 to 2025.",
+   "category": "Fees & Billing",
+   "states": [],
+   "deadline": "2027-01-19",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Automatic payments, averaging an estimated $651, for people who paid for Agent Grad School’s real estate agent training program from 2021 to 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/agent-grad-school-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "agent",
+    "grad",
+    "school",
+    "350k"
    ]
   },
   {
@@ -7592,10 +6878,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "A pro rata share of $2.925M per phone number for people who got RTR prerecorded calls on a cell number RTR found through a third party (Sept. 2021 – Oct. 2026).",
-   "claim_url": null,
+   "claim_url": "https://rtrtcpasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/tcpa/rtr-financial-services-tcpa-prerecorded-calls-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#rtr-financial-services-unwanted-calls"
+   ],
    "added": "2026-11-23",
    "first_seen": "2026-11-23",
    "keywords": [
@@ -7759,10 +7047,12 @@
    "proof": "documentation",
    "proof_label": "Documentation or proof of purchase required",
    "payout": "Direct 7Tabz buyers get $100 automatically",
-   "claim_url": null,
+   "claim_url": "https://www.7tabzsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/false-advertising/7tabz-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#7tabz"
+   ],
    "added": "2026-11-24",
    "first_seen": "2026-11-24",
    "keywords": [
@@ -7988,10 +7278,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "An estimated $75 or up to $5,000 in documented losses, plus three years of medical identity monitoring, for people notified of Gateway’s April 2025 breach.",
-   "claim_url": null,
+   "claim_url": "https://gatewaydataincidentsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/gateway-community-services-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#gateway-community-services-data-breach"
+   ],
    "added": "2026-11-13",
    "first_seen": "2026-11-13",
    "keywords": [
@@ -8017,10 +7309,12 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "$300K settlement fund (individual payout not stated)",
-   "claim_url": null,
+   "claim_url": "https://giffordfeessettlement.com/",
    "info_url": "https://openclassactions.com/settlements/overdraft-fees/mvb-bank-overdraft-nsf-fee-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#mvb-bank-overdraft-fees"
+   ],
    "added": "2026-11-23",
    "first_seen": "2026-11-23",
    "keywords": [
@@ -8173,11 +7467,13 @@
    "title": "BC Credit Union Overdraft Fee Settlement (Canada) — Refunds Plus Interest",
    "summary": "Refunds plus interest for members of eight B.C. credit unions charged overdraft fees over $5 between 1994 and 2003 · claim ID optional, no documents · Canada only",
    "category": "Fees & Billing",
-   "states": [],
+   "states": [
+    "ID"
+   ],
    "deadline": "2027-01-27",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
    "payout": "Refunds plus interest for members of eight B.C. credit unions charged overdraft fees over $5 between 1994 and 2003",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/overdraft-fees/bc-credit-union-overdraft-fee-class-action-settlement.php",
@@ -8195,6 +7491,30 @@
     "refund",
     "plus",
     "interest"
+   ]
+  },
+  {
+   "id": "ca-settlements-doordash-delivery-workers-nyc",
+   "title": "DoorDash Delivery Workers (NYC) Class Action Settlement",
+   "summary": "You may be included in this settlement if you worked as a delivery worker for DoorDash in New York City between April 22, 2022 and June 28, 2026.",
+   "category": null,
+   "states": [],
+   "deadline": "2027-01-27",
+   "deadline_type": "claim",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "Varies",
+   "claim_url": "https://www.nycdoordashsettlement.com/?lang=en",
+   "info_url": "https://www.classaction.org/settlements#doordash-delivery-workers-nyc",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-02",
+   "keywords": [
+    "doordash",
+    "delivery",
+    "worker",
+    "nyc"
    ]
   },
   {
@@ -8530,6 +7850,38 @@
    ]
   },
   {
+   "id": "oca-ups-washington-job-postings-class-action-settlement",
+   "title": "UPS Washington Job Postings Settlement — Est. $1,142.75 to $5,000",
+   "summary": "An equal share, estimated at $1,142.75 to $5,000, for people who applied to one of nine UPS job postings in Washington between 2023 and 2025.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An equal share, estimated at $1,142.75 to $5,000, for people who applied to one of nine UPS job postings in Washington between 2023 and 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/ups-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "ups",
+    "washington",
+    "job",
+    "posting",
+    "est",
+    "1",
+    "142",
+    "75",
+    "5",
+    "000"
+   ]
+  },
+  {
    "id": "oca-vna-of-texas-data-breach-settlement",
    "title": "VNA of Texas Data Breach Settlement — $50 Cash or Up to $4,000",
    "summary": "$50 with no documents or up to $4,000 in documented losses, plus two years of credit monitoring, for people affected by the July 2025 VNA of Texas data incident.",
@@ -8537,8 +7889,8 @@
    "states": [],
    "deadline": "2027-02-01",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
    "payout": "$50 with no documents or up to $4,000 in documented losses, plus two years of credit monitoring, for people affected by the July 2025 VNA of Texas data inciden…",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/data-breaches/vna-of-texas-data-breach-settlement.php",
@@ -8696,6 +8048,35 @@
    ]
   },
   {
+   "id": "oca-gunton-corporation-tcpa-robocall-class-action-settlement",
+   "title": "Gunton Corporation $5.2M TCPA Settlement — An Estimated $35",
+   "summary": "An estimated $35 for people who got prerecorded calls, or repeated calls or texts on a Do Not Call number, from or for Gunton Corporation.",
+   "category": "TCPA",
+   "states": [
+    "ID"
+   ],
+   "deadline": "2027-02-04",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $35 for people who got prerecorded calls, or repeated calls or texts on a Do Not Call number, from or for Gunton Corporation.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/tcpa/gunton-corporation-tcpa-robocall-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "gunton",
+    "corporation",
+    "5",
+    "2m",
+    "tcpa",
+    "estimated",
+    "35"
+   ]
+  },
+  {
    "id": "oca-winix-true-hepa-air-purifier-class-action-settlement",
    "title": "Winix “True HEPA” Air Purifier Settlement — Up to $12",
    "summary": "A digital payment of up to $12 for anyone in the U.S. who bought a Winix air purifier or replacement filter marketed as “True HEPA” or “HEPA” from Sept. 19 2020 through Oct. 7 2026 · one claim per person · $11,000,000 cap, reduced pro rata · LoginID & PIN from the email notice, or an uploaded receipt without one",
@@ -8706,10 +8087,12 @@
    "proof": "documentation",
    "proof_label": "Documentation or proof of purchase required",
    "payout": "A digital payment of up to $12 for anyone in the U.S. who bought a Winix air purifier or replacement filter marketed as “True HEPA” or “HEPA” from Sept. 19 202…",
-   "claim_url": null,
+   "claim_url": "https://hepaairfiltersettlement.com/",
    "info_url": "https://openclassactions.com/settlements/false-advertising/winix-true-hepa-air-purifier-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#winix-air-purifiers"
+   ],
    "added": "2026-11-27",
    "first_seen": "2026-11-27",
    "keywords": [
@@ -8922,6 +8305,33 @@
    ]
   },
   {
+   "id": "oca-millcreek-pediatrics-data-breach-settlement",
+   "title": "Millcreek Pediatrics Data Breach Settlement — $50 or Up to $5,000",
+   "summary": "An estimated $50 with no documents, or up to $5,000 in documented losses, plus three years of medical identity monitoring, for people notified of the February 2025 breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-08",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $50 with no documents, or up to $5,000 in documented losses, plus three years of medical identity monitoring, for people notified of the February…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/millcreek-pediatrics-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "millcreek",
+    "pediatric",
+    "data",
+    "breach",
+    "50",
+    "5",
+    "000"
+   ]
+  },
+  {
    "id": "oca-amgen-securities-class-action-settlement",
    "title": "$74M Amgen Securities Settlement (AMGN)",
    "summary": "A pro rata share of $74 million for investors who bought Amgen (AMGN) common stock from July 29, 2020 through April 27, 2022.",
@@ -8958,10 +8368,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "A pro rata share of a $200,000 fund, never more than the ticket price, for the roughly 2,600 people who paid for one or more of six Philly Pops concerts schedu…",
-   "claim_url": null,
+   "claim_url": "https://www.phillypopsclassaction.com/default.aspx",
    "info_url": "https://openclassactions.com/news/philly-pops-cancelled-concerts-ticket-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#the-philly-pops-canceled-shows"
+   ],
    "added": "2026-11-27",
    "first_seen": "2026-11-27",
    "keywords": [
@@ -9371,6 +8783,34 @@
    ]
   },
   {
+   "id": "oca-access-sports-medicine-data-breach-settlement",
+   "title": "Access Sports Medicine Data Breach Settlement — $50 or Up to $2,500",
+   "summary": "$50 with no documents, or up to $2,500 in documented losses, plus a year of credit monitoring, for people exposed in the May 2024 breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-22",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$50 with no documents, or up to $2,500 in documented losses, plus a year of credit monitoring, for people exposed in the May 2024 breach.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/access-sports-medicine-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "access",
+    "sport",
+    "medicine",
+    "data",
+    "breach",
+    "50",
+    "2",
+    "500"
+   ]
+  },
+  {
    "id": "oca-indian-boarding-homes-class-action-settlement",
    "title": "Indian Boarding Homes Class Action Settlement (Canada)",
    "summary": "$10,000 for placement in the Indian Boarding Homes Program, plus $10,000–$200,000 for abuse on a five-level scale · not a fixed pool, so payments do not shrink · placement by Canada in a private home to attend school (Sept 1, 1951 – Jun 30, 1992), alive on or after July 24, 2016",
@@ -9731,6 +9171,32 @@
    ]
   },
   {
+   "id": "oca-united-natural-foods-unfi-securities-class-action-settlement",
+   "title": "$39M United Natural Foods Securities Settlement (UNFI)",
+   "summary": "A pro rata share of $39 million for investors who bought UNFI stock or call options, or wrote UNFI puts, from December 8, 2021 to September 25, 2023.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-16",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $39 million for investors who bought UNFI stock or call options, or wrote UNFI puts, from December 8, 2021 to September 25, 2023.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/united-natural-foods-unfi-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "keywords": [
+    "39m",
+    "united",
+    "natural",
+    "food",
+    "security",
+    "unfi"
+   ]
+  },
+  {
    "id": "oca-crestwyn-acadia-data-breach-settlement",
    "title": "Crestwyn & Acadia Data Breach Settlement — $40 or Up to $4,000",
    "summary": "A $40 cash payment with no documents, documented losses up to $4,000, and two years of medical identity monitoring for people notified of the January 2024 Crestwyn Behavioral Health email breach.",
@@ -9769,7 +9235,7 @@
    "deadline_type": "claim",
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
-   "payout": "$25 - $500",
+   "payout": "Varies",
    "claim_url": "https://meridiandepreciationsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/meridian-security-texas-depreciation-class-action-settlement.php",
    "source": "openclassactions",
@@ -9865,6 +9331,34 @@
     "cad",
     "cae",
     "security"
+   ]
+  },
+  {
+   "id": "oca-oregon-tax-foreclosure-surplus-proceeds-class-action-settlement",
+   "title": "Oregon Tax Foreclosure Surplus Settlements — 12 Counties",
+   "summary": "Surplus proceeds for former owners, lienholders and heirs of property taken for unpaid taxes in 12 Oregon counties · six counties close November 30, 2026; Lane County February 22, 2027; Clatsop, Deschutes, Douglas, Tillamook and Union March 23, 2027.",
+   "category": "Government",
+   "states": [
+    "OR"
+   ],
+   "deadline": "2027-03-23",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/oregon-tax-foreclosure-surplus-proceeds-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-10-13",
+   "first_seen": "2026-10-13",
+   "keywords": [
+    "oregon",
+    "tax",
+    "foreclosure",
+    "surplus",
+    "12",
+    "county"
    ]
   },
   {
@@ -10256,6 +9750,32 @@
    ]
   },
   {
+   "id": "oca-family-dollar-gift-card-settlement",
+   "title": "Family Dollar Settlement — $5 Gift Card, No Proof",
+   "summary": "A $5 Family Dollar store gift card for customers who bought anything at Family Dollar from Jan. 2023 through Oct. 1, 2026.",
+   "category": "Fees & Billing",
+   "states": [],
+   "deadline": "2027-05-31",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "A $5 Family Dollar store gift card for customers who bought anything at Family Dollar from Jan. 2023 through Oct. 1, 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/deceptive-pricing/family-dollar-gift-card-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "family",
+    "dollar",
+    "5",
+    "gift",
+    "card",
+    "proof"
+   ]
+  },
+  {
    "id": "oca-ile-a-la-crosse-school-class-action-settlement",
    "title": "Île-à-la-Crosse School Settlement — Up to $15,000 CAD Plus Abuse Compensation",
    "summary": "Up to $15,000 CAD per former student alive on December 9, 2003, plus separate abuse compensation of up to $235,000 CAD, for Île-à-la-Crosse School Survivors. Experience Payment claims are due June 1, 2027; abuse compensation claims by June 1, 2028.",
@@ -10417,6 +9937,34 @@
    ]
   },
   {
+   "id": "oca-providence-homeowners-association-housing-voucher-settlement",
+   "title": "Providence HOA Housing Voucher Settlement — About $2,024",
+   "summary": "About $2,024 each for Housing Choice Voucher holders who lived in the Providence HOA in Providence Village, Texas, on May 31, 2022.",
+   "category": "Fees & Billing",
+   "states": [
+    "TX"
+   ],
+   "deadline": "2027-11-12",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "About $2,024 each for Housing Choice Voucher holders who lived in the Providence HOA in Providence Village, Texas, on May 31, 2022.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/providence-homeowners-association-housing-voucher-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "keywords": [
+    "providence",
+    "hoa",
+    "housing",
+    "voucher",
+    "2",
+    "024"
+   ]
+  },
+  {
    "id": "ca-settlements-breckenridge-duloxetine",
    "title": "Breckenridge - Duloxetine Future Refund Program Class Action Settlement",
    "summary": "This website is for those who wish to make a claim to receive compensation for out-of-pocket costs paid for unused, returned Breckenridge duloxetine that is subject to a product recall occurring after May 22, 2025.",
@@ -10521,6 +10069,29 @@
     "warranty",
     "plus",
     "refund"
+   ]
+  },
+  {
+   "id": "ca-settlements-toyota-lexus-connectors",
+   "title": "Toyota, Lexus - Connectors Class Action Settlement",
+   "summary": "You may be included in this settlement if you owned, bought or leased certain Toyota or Lexus vehicles equipped with connectors that affix the hybrid system power cables to the vehicles’ rear motor generators.",
+   "category": "Connectors",
+   "states": [],
+   "deadline": "2028-03-28",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Varies",
+   "claim_url": "https://toyotaconnectorsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#toyota-lexus-connectors",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-02",
+   "keywords": [
+    "toyota",
+    "lexus",
+    "connector"
    ]
   },
   {
