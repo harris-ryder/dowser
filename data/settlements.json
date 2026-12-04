@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T11:40:25.524Z",
+ "generated_at": "2026-12-04T18:03:09.837Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 479,
+ "count": 487,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1488,156 +1488,77 @@
    ]
   },
   {
-   "id": "oca-fertility-centers-of-illinois-pixel-tracking-class-action-settlement",
-   "title": "Fertility Centers of Illinois $375K Website Tracking Settlement — Est. $30 to $60",
-   "summary": "An estimated $30 to $60 for people in the U.S. who used the Fertility Centers of Illinois website, fcionline.com, from September 2020 through 2024.",
-   "category": "Privacy",
+   "id": "ca-settlements-fertility-centers-of-illinois-data-privacy",
+   "title": "Fertility Centers of Illinois - Data Privacy Class Action Settlement",
+   "summary": "You may be covered by this settlement if you used Fertility Centers of Illinois' website between September 1, 2020 and December 31, 2024.",
+   "category": "Data Privacy",
    "states": [],
    "deadline": "2026-12-03",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $30 to $60 for people in the U.S. who used the Fertility Centers of Illinois website, fcionline.com, from September 2020 through 2024.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$30 - $60",
    "claim_url": "https://fcionlinesettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/pixel-tracking/fertility-centers-of-illinois-pixel-tracking-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#fertility-centers-of-illinois-data-privacy"
-   ],
-   "added": "2026-10-23",
-   "first_seen": "2026-10-23",
+   "info_url": "https://www.classaction.org/settlements#fertility-centers-of-illinois-data-privacy",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-04",
    "keywords": [
     "fertility",
     "center",
     "illinois",
-    "375k",
-    "website",
-    "tracking",
-    "est",
-    "30",
-    "60"
+    "data",
+    "privacy"
    ]
   },
   {
-   "id": "oca-jackson-county-missouri-property-tax-reassessment-class-action-settlement",
-   "title": "Jackson County, Missouri Property Tax Reassessment Settlement — Credits for 2023 Increases Over 15%",
-   "summary": "Credits for the extra 2023–2024 taxes paid on residential reassessment increases above 15%, applied automatically to current owners’ 2026–2028 bills; former owners and appraisal or legal fee claims must file.",
-   "category": "Government",
-   "states": [
-    "MO"
-   ],
-   "deadline": "2026-12-03",
-   "deadline_type": "claim",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/real-estate/jackson-county-missouri-property-tax-reassessment-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-20",
-   "first_seen": "2026-10-20",
-   "keywords": [
-    "jackson",
-    "county",
-    "missouri",
-    "property",
-    "tax",
-    "reassessment",
-    "credit",
-    "2023",
-    "increase",
-    "15"
-   ]
-  },
-  {
-   "id": "oca-long-beach-city-college-adjunct-faculty-18-million-settlement",
-   "title": "Long Beach City College $18M Adjunct Faculty Settlement — Paid Automatically",
-   "summary": "Automatic payments, based on credited weekly hours, for part-time hourly faculty who taught for the Long Beach Community College District from April 2019 to August 2025.",
-   "category": "Other",
+   "id": "ca-settlements-long-beach-community-college-district-faculty-wages",
+   "title": "Long Beach Community College District - Faculty Wages Class Action Settlement",
+   "summary": "This settlement covers part-time hourly instructional faculty members who worked for Long Beach Community College District between April 5, 2019 and August 25, 2025.",
+   "category": "Faculty Wages",
    "states": [],
    "deadline": "2026-12-03",
    "deadline_type": "claim",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "$18M settlement fund (individual payout not stated)",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "Varies",
    "claim_url": "https://robertslbccdclassaction.com/",
-   "info_url": "https://openclassactions.com/news/long-beach-city-college-adjunct-faculty-18-million-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#long-beach-community-college-district-faculty-wages"
-   ],
-   "added": "2026-10-25",
-   "first_seen": "2026-10-25",
+   "info_url": "https://www.classaction.org/settlements#long-beach-community-college-district-faculty-wages",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-04",
    "keywords": [
     "long",
     "beach",
-    "city",
-    "college",
-    "18m",
-    "adjunct",
-    "faculty",
-    "paid",
-    "automatically",
     "community",
-    "district"
+    "college",
+    "district",
+    "faculty",
+    "wage"
    ]
   },
   {
-   "id": "oca-sequoia-equities-security-deposit-class-action-settlement",
-   "title": "Sequoia Equities $3.1M Security Deposit Settlement — About 25% of Kept Deposits",
-   "summary": "A share of about $1.8 million in cash for tenants of Sequoia-managed California apartments who had more than $125 kept from their security deposits.",
-   "category": "Fees & Billing",
-   "states": [
-    "CA"
-   ],
-   "deadline": "2026-12-03",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A share of about $1.8 million in cash for tenants of Sequoia-managed California apartments who had more than $125 kept from their security deposits.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/real-estate/sequoia-equities-security-deposit-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-12",
-   "first_seen": "2026-11-12",
-   "keywords": [
-    "sequoia",
-    "equity",
-    "3",
-    "1m",
-    "security",
-    "deposit",
-    "25",
-    "kept"
-   ]
-  },
-  {
-   "id": "oca-sps-technologies-abington-fire-class-action-settlement",
-   "title": "SPS Technologies Abington Fire Settlement",
-   "summary": "Cash for residents, workers and businesses inside the Abington Township area affected by the February 2025 plant fire, from a $5 million fund.",
-   "category": "Environmental",
-   "states": [
-    "PA"
-   ],
+   "id": "ca-settlements-sps-technologies-fire",
+   "title": "SPS Technologies Fire Class Action Settlement",
+   "summary": "You may be included in this settlement if you were impacted by the February 2025 SPS Technologies fire.",
+   "category": null,
+   "states": [],
    "deadline": "2026-12-03",
    "deadline_type": "claim",
    "proof": "documentation",
    "proof_label": "Documentation or proof of purchase required",
-   "payout": "Cash for residents, workers and businesses inside the Abington Township area affected by the February 2025 plant fire, from a $5 million fund.",
+   "payout": "Varies",
    "claim_url": "https://www.sps-settlement.com/",
-   "info_url": "https://openclassactions.com/settlements/environmental/sps-technologies-abington-fire-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#sps-technologies-fire"
-   ],
-   "added": "2026-09-08",
-   "first_seen": "2026-09-08",
+   "info_url": "https://www.classaction.org/settlements#sps-technologies-fire",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-04",
    "keywords": [
     "sps",
     "technology",
-    "abington",
     "fire"
    ]
   },
@@ -6328,6 +6249,34 @@
    ]
   },
   {
+   "id": "oca-wioss-bakersfield-california-wage-paga-class-action-settlement",
+   "title": "Wioss Bakersfield $325K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $325,000, split by workweeks, for hourly non-exempt employees who worked for Wioss Bakersfield LP in California from May 3, 2023 through May 27, 2025. No claim form; January 15, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-15",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $325,000, split by workweeks, for hourly non-exempt employees who worked for Wioss Bakersfield LP in California from May 3, 2023 through…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/wioss-bakersfield-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "keywords": [
+    "wioss",
+    "bakersfield",
+    "325k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-honda-acura-denso-fuel-pump-class-action-settlement",
    "title": "Honda & Acura Fuel Pump Settlement — 15-Year Warranty + Repair Reimbursement",
    "summary": "",
@@ -7681,6 +7630,43 @@
    ]
   },
   {
+   "id": "oca-spokeo-teaser-profile-class-action-settlement",
+   "title": "Spokeo $10M Teaser Profile Settlement — Est. $8 to $748",
+   "summary": "An estimated $8 to $748, depending on state, for residents of nine states whose Spokeo teaser profile was viewed right before someone bought a subscription.",
+   "category": "Privacy",
+   "states": [
+    "AL",
+    "CA",
+    "IL",
+    "IN",
+    "LA",
+    "NV",
+    "OH",
+    "SD",
+    "WA"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $8 to $748, depending on state, for residents of nine states whose Spokeo teaser profile was viewed right before someone bought a subscription.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/privacy/spokeo-teaser-profile-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "keywords": [
+    "spokeo",
+    "10m",
+    "teaser",
+    "profile",
+    "est",
+    "8",
+    "748"
+   ]
+  },
+  {
    "id": "oca-ups-washington-job-postings-class-action-settlement",
    "title": "UPS Washington Job Postings Settlement — Est. $1,142.75 to $5,000",
    "summary": "An equal share, estimated at $1,142.75 to $5,000, for people who applied to one of nine UPS job postings in Washington between 2023 and 2025.",
@@ -8830,6 +8816,32 @@
    ]
   },
   {
+   "id": "oca-daedong-usa-data-breach-settlement",
+   "title": "Daedong-USA Data Breach Settlement — $100 or Up to $5,000",
+   "summary": "$100 cash with no documents, or up to $5,000 in documented losses, plus two years of credit monitoring, for people affected by the January 2024 Daedong-USA cyberattack.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$100 cash with no documents, or up to $5,000 in documented losses, plus two years of credit monitoring, for people affected by the January 2024 Daedong-USA cyb…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/daedong-usa-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "keywords": [
+    "daedongusa",
+    "data",
+    "breach",
+    "100",
+    "5",
+    "000"
+   ]
+  },
+  {
    "id": "oca-bofa-securities-treasury-restitution-fund",
    "title": "BofA Securities $3.6M Treasury Restitution Fund",
    "summary": "A share of a $3.6 million BofA Securities fund for parties that traded eligible U.S. Treasury securities or futures from about Nov. 2014 to April 2020.",
@@ -9193,6 +9205,34 @@
    ]
   },
   {
+   "id": "oca-charge-enterprises-securities-class-action-settlement",
+   "title": "Charge Enterprises $4M Securities Settlement (CRGE) — About $0.04 a Share",
+   "summary": "Investors who bought Charge Enterprises (CRGE) common stock from Oct. 28, 2021 to Feb. 28, 2024 can claim about $0.04 a share before fees.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-25",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Investors who bought Charge Enterprises (CRGE) common stock from Oct. 28, 2021 to Feb. 28, 2024 can claim about $0.04 a share before fees.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/charge-enterprises-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "keywords": [
+    "charge",
+    "enterprise",
+    "4m",
+    "security",
+    "crge",
+    "0",
+    "04",
+    "share"
+   ]
+  },
+  {
    "id": "oca-beef-and-pork-wages-class-action-settlement",
    "title": "Beef & Pork Processing Workers $202.7M Wage-Fixing Settlement",
    "summary": "pro rata cash from ~$202.7M in settlements (Tyson, JBS, Cargill, Hormel, National Beef & others) · anyone who worked at a defendant beef or pork processing plant (Jan 1, 2000 – Feb 27, 2024) · noticed class members are paid automatically; others file with a photo ID or paystub",
@@ -9241,6 +9281,32 @@
     "lynch",
     "retirement",
     "account"
+   ]
+  },
+  {
+   "id": "oca-prageru-vppa-video-privacy-class-action-settlement",
+   "title": "PragerU $600K Video Privacy Settlement — Est. $250",
+   "summary": "An equal share of a $600,000 fund, estimated at about $250, for PragerU account holders who watched videos on PragerU’s website from May 2023 to May 2025.",
+   "category": "Privacy",
+   "states": [],
+   "deadline": "2027-03-30",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An equal share of a $600,000 fund, estimated at about $250, for PragerU account holders who watched videos on PragerU’s website from May 2023 to May 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/vppa/prageru-vppa-video-privacy-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "keywords": [
+    "prageru",
+    "600k",
+    "video",
+    "privacy",
+    "est",
+    "250"
    ]
   },
   {
@@ -9548,6 +9614,36 @@
     "test",
     "billing",
     "testing"
+   ]
+  },
+  {
+   "id": "oca-chi-chis-margarita-malt-beverage-class-action-settlement",
+   "title": "Chi-Chi’s Malt Margarita $1.1M Settlement — $4 and Up per Household",
+   "summary": "$4 for the first bottle, plus $1.25 per extra 6.3 oz and $2.50 per extra 50.7 oz bottle, for NY and PA store buyers of Chi-Chi’s malt margaritas from March 24, 2021 to Oct. 29, 2026. Receipts optional.",
+   "category": "Consumer Products",
+   "states": [
+    "NY",
+    "PA"
+   ],
+   "deadline": "2027-05-12",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$4 for the first bottle, plus $1.25 per extra 6.3 oz and $2.50 per extra 50.7 oz bottle, for NY and PA store buyers of Chi-Chi’s malt margaritas from March 24,…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/false-advertising/chi-chis-margarita-malt-beverage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "keywords": [
+    "chichi",
+    "malt",
+    "margarita",
+    "1",
+    "1m",
+    "4",
+    "household"
    ]
   },
   {
@@ -10722,6 +10818,32 @@
     "bowflex",
     "adjustable",
     "dumbbell"
+   ]
+  },
+  {
+   "id": "oca-brainstorm-cell-therapeutics-securities-class-action-settlement",
+   "title": "Brainstorm Cell $13M Securities Settlement (BCLI) — Claims Not Open Yet",
+   "summary": "A pro rata share of a proposed $13 million fund for anyone who bought Brainstorm securities on Nasdaq from Feb. 18 2020 through Sept. 27 2023 · est. $0.13 a share after fees · no claim form yet",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of a proposed $13 million fund for anyone who bought Brainstorm securities on Nasdaq from Feb. 18 2020 through Sept. 27 2023",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/brainstorm-cell-therapeutics-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "keywords": [
+    "brainstorm",
+    "cell",
+    "13m",
+    "security",
+    "bcli",
+    "yet"
    ]
   },
   {
@@ -11970,6 +12092,34 @@
    ]
   },
   {
+   "id": "oca-liberty-mutual-california-homeowners-nonrenewal-class-action-settlement",
+   "title": "Liberty Mutual $9.9M California Nonrenewal Settlement — Automatic Payment",
+   "summary": "Automatic payments, averaging about $215 before fees and scaled to the premium paid, for California homeowners Liberty Mutual declined to renew over a property condition since Dec. 1, 2023.",
+   "category": "Insurance",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Automatic payments, averaging about $215 before fees and scaled to the premium paid, for California homeowners Liberty Mutual declined to renew over a property…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/liberty-mutual-california-homeowners-nonrenewal-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "keywords": [
+    "liberty",
+    "mutual",
+    "9",
+    "9m",
+    "california",
+    "nonrenewal"
+   ]
+  },
+  {
    "id": "ca-settlements-lincoln-university-covid-tuition",
    "title": "Lincoln University - COVID Tuition Class Action Settlement",
    "summary": "If you were a student enrolled at Lincoln University for the Spring 2020 semester, did not withdraw by March 12, 2020 and were not fully refunded for tuition or fees, you may be included in this settlement.",
@@ -12640,6 +12790,61 @@
     "magazine",
     "lifetime",
     "subscriber"
+   ]
+  },
+  {
+   "id": "oca-roundup-settlement-claim-forms-open-december-7-2026",
+   "title": "Roundup Settlement Claim Forms Open Monday, Dec. 7",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/roundup-settlement-claim-forms-open-december-7-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-04",
+   "keywords": [
+    "roundup",
+    "monday",
+    "dec",
+    "7"
+   ]
+  },
+  {
+   "id": "oca-salesloft-appfolio-data-breach-settlement",
+   "title": "Salesloft and AppFolio $1.89M Data Breach Settlement — Up to $5,000 or Est. $75 (Claims Not Open Yet)",
+   "summary": "Up to $5,000 in documented losses or an estimated $75, plus credit monitoring, for about 75,545 people whose AppFolio-held data was in the August 2025 incident.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Up to $5,000 in documented losses or an estimated $75, plus credit monitoring, for about 75,545 people whose AppFolio-held data was in the August 2025 incident.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/salesloft-appfolio-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "keywords": [
+    "salesloft",
+    "appfolio",
+    "1",
+    "89m",
+    "data",
+    "breach",
+    "5",
+    "000",
+    "est",
+    "75",
+    "yet"
    ]
   },
   {
