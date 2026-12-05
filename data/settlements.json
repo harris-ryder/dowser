@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T18:03:09.837Z",
+ "generated_at": "2026-12-05T18:03:39.360Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 487,
+ "count": 495,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1563,131 +1563,128 @@
    ]
   },
   {
-   "id": "oca-aramark-capital-one-arena-venue-fee-class-action-settlement",
-   "title": "Aramark Capital One Arena $4.5M Venue Fee Settlement",
-   "summary": "An equal share of a $4.5 million fund, with no receipt, for anyone who paid Aramark’s 3% venue fee on food, drinks or other purchases at Capital One Arena from October 1, 2024 to December 31, 2025.",
-   "category": "Fees & Billing",
-   "states": [
-    "DC"
-   ],
+   "id": "ca-settlements-assa-abloy-entrance-systems-job-postings-washington",
+   "title": "Assa Abloy Entrance Systems - Job Postings (Washington) Class Action Settlement",
+   "summary": "You may be included in this settlement if you applied for a job opening with Assa Abloy in Washington between January 1, 2023 and July 26, 2025.",
+   "category": "Job Postings (Washington)",
+   "states": [],
    "deadline": "2026-12-04",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share of a $4.5 million fund, with no receipt, for anyone who paid Aramark’s 3% venue fee on food, drinks or other purchases at Capital One Arena from…",
-   "claim_url": "https://www.venuefeesettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/deceptive-pricing/aramark-capital-one-arena-venue-fee-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#capital-one-arena-concessions",
-    "https://www.classaction.org/settlements#capital-one-arena-concessions"
-   ],
-   "added": "2026-10-03",
-   "first_seen": "2026-10-03",
-   "keywords": [
-    "aramark",
-    "capital",
-    "one",
-    "arena",
-    "4",
-    "5m",
-    "venue",
-    "fee"
-   ]
-  },
-  {
-   "id": "oca-assa-abloy-washington-job-postings-class-action-settlement",
-   "title": "Assa Abloy Washington Job Postings Settlement — Est. $1,588",
-   "summary": "An equal share, estimated at about $1,588, for people who applied to Assa Abloy and related companies’ Washington jobs whose postings left out the pay range (Jan 2023 – July 2025).",
-   "category": "Employment",
-   "states": [
-    "WA"
-   ],
-   "deadline": "2026-12-04",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share, estimated at about $1,588, for people who applied to Assa Abloy and related companies’ Washington jobs whose postings left out the pay range (J…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://epoasettlementaa.com/",
-   "info_url": "https://openclassactions.com/settlements/wage-and-hours/assa-abloy-washington-job-postings-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#assa-abloy-entrance-systems-job-postings-washington"
-   ],
-   "added": "2026-10-22",
-   "first_seen": "2026-10-22",
+   "info_url": "https://www.classaction.org/settlements#assa-abloy-entrance-systems-job-postings-washington",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-05",
    "keywords": [
     "assa",
     "abloy",
-    "washington",
+    "entrance",
+    "system",
     "job",
     "posting",
-    "est",
-    "1",
-    "588",
-    "entrance",
-    "system"
+    "washington"
    ]
   },
   {
-   "id": "oca-belcan-washington-job-postings-class-action-settlement",
-   "title": "Belcan Washington Job Postings Settlement — Est. $1,292.77",
-   "summary": "An equal share, estimated at $1,292.77, for people who applied to a Belcan job opening in Washington whose posting left out the pay range (Jan 2023 – Aug 2026).",
-   "category": "Employment",
-   "states": [
-    "WA"
-   ],
+   "id": "ca-settlements-belcan-engineering-job-postings-washington",
+   "title": "Belcan Engineering - Job Postings (Washington) Class Action Settlement",
+   "summary": "You may be included in this settlement if you applied for a job opening with Belcan Engineering in Washington between January 1, 2023 and August 21, 2026.",
+   "category": "Job Postings (Washington)",
+   "states": [],
    "deadline": "2026-12-04",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share, estimated at $1,292.77, for people who applied to a Belcan job opening in Washington whose posting left out the pay range (Jan 2023 – Aug 2026).",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://epoasettlementbeg.com/",
-   "info_url": "https://openclassactions.com/settlements/wage-and-hours/belcan-washington-job-postings-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#belcan-engineering-job-postings-washington"
-   ],
-   "added": "2026-10-10",
-   "first_seen": "2026-10-10",
+   "info_url": "https://www.classaction.org/settlements#belcan-engineering-job-postings-washington",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-05",
    "keywords": [
     "belcan",
-    "washington",
+    "engineering",
     "job",
     "posting",
-    "est",
-    "1",
-    "292",
-    "77",
-    "engineering"
+    "washington"
    ]
   },
   {
-   "id": "oca-its-technologies-logistics-bipa-class-action-settlement",
-   "title": "ITS Technologies & Logistics BIPA Settlement — About $964",
-   "summary": "An estimated $964 for Illinois ITS Technologies & Logistics workers who clocked in with a hand or fingerprint scan from 2017 to 2024.",
-   "category": "Privacy",
-   "states": [
-    "IL"
-   ],
+   "id": "ca-settlements-capital-one-arena-concessions",
+   "title": "Capital One Arena - Concessions Class Action Settlement",
+   "summary": "You may be included in this settlement if you made a purchase from food and beverage concessions at Capital One Arena, which are operated by Aramark, and paid a 3% venue fee between October 1, 2024 and December 31, 2025.",
+   "category": "Concessions",
+   "states": [],
    "deadline": "2026-12-04",
    "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "An estimated $964 for Illinois ITS Technologies & Logistics workers who clocked in with a hand or fingerprint scan from 2017 to 2024.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
+   "claim_url": "https://www.venuefeesettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#capital-one-arena-concessions",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "capital",
+    "one",
+    "arena",
+    "concession"
+   ]
+  },
+  {
+   "id": "ca-settlements-capital-one-arena-concessions",
+   "title": "Capital One Arena - Concessions Class Action Settlement",
+   "summary": "You may be included in this settlement if you made a purchase from food and beverage concessions at Capital One Arena, which are operated by Aramark, and paid a 3% venue fee between October 1, 2024 and December 31, 2025.",
+   "category": "Concessions",
+   "states": [],
+   "deadline": "2026-12-04",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
+   "claim_url": "https://www.venuefeesettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#capital-one-arena-concessions",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "capital",
+    "one",
+    "arena",
+    "concession"
+   ]
+  },
+  {
+   "id": "ca-settlements-its-technologies-and-logistics-biometric-privacy-illinois",
+   "title": "ITS Technologies and Logistics - Biometric Privacy (Illinois) Class Action Settlement",
+   "summary": "If you used a partial handprint or fingerprint scan timeclock while employed by ITS Technologies & Logistics between September 8, 2017 and August 29, 2024, you may be covered by this settlement.",
+   "category": "Biometric Privacy (Illinois)",
+   "states": [],
+   "deadline": "2026-12-04",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$964.48",
    "claim_url": "https://itsbipasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/privacy/its-technologies-logistics-bipa-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#its-technologies-and-logistics-biometric-privacy-illinois"
-   ],
-   "added": "2026-10-06",
-   "first_seen": "2026-10-06",
+   "info_url": "https://www.classaction.org/settlements#its-technologies-and-logistics-biometric-privacy-illinois",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-05",
    "keywords": [
     "technology",
     "logistic",
-    "bipa",
-    "964"
+    "biometric",
+    "privacy",
+    "illinois"
    ]
   },
   {
@@ -5176,6 +5173,34 @@
    ]
   },
   {
+   "id": "oca-paxon-energy-infrastructure-california-wage-paga-class-action-settlement",
+   "title": "Paxon Energy $415K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $415,000, split by workweeks, for non-exempt Paxon Energy & Infrastructure Services employees in California from June 21, 2020 through March 30, 2025. No claim form; January 4, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $415,000, split by workweeks, for non-exempt Paxon Energy & Infrastructure Services employees in California from June 21, 2020 through Ma…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/paxon-energy-infrastructure-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "paxon",
+    "energy",
+    "415k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-riverside-resort-casino-data-breach-settlement",
    "title": "Riverside Resort & Casino Data Breach Settlement — $50 or Up to $3,000",
    "summary": "$50 ($75 for California residents), or up to $3,000 in documented losses and lost time, for people notified of the July 2024 Riverside data incident.",
@@ -5829,6 +5854,61 @@
     "950k",
     "security",
     "mrx"
+   ]
+  },
+  {
+   "id": "oca-rwj-barnabas-health-payroll-rounding-wage-settlement",
+   "title": "RWJ Barnabas Health $34M Payroll Rounding Settlement — Automatic Payment",
+   "summary": "An automatic share of $34 million, by workdays and pay rate, for non-exempt RWJ Barnabas Health employees who worked from August 2019 to October 2026.",
+   "category": "Employment",
+   "states": [],
+   "deadline": "2027-01-11",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $34 million, by workdays and pay rate, for non-exempt RWJ Barnabas Health employees who worked from August 2019 to October 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/rwj-barnabas-health-payroll-rounding-wage-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "rwj",
+    "barnaba",
+    "health",
+    "34m",
+    "payroll",
+    "rounding"
+   ]
+  },
+  {
+   "id": "oca-san-benito-foods-hollister-odor-class-action-settlement",
+   "title": "San Benito Foods $950K Odor Settlement (Hollister, CA)",
+   "summary": "An equal per-household share of a $950,000 fund for people who owned, occupied or rented a home within about 1.5 miles of the San Benito Foods cannery or the Hollister wastewater plant.",
+   "category": "Environmental",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-11",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "An equal per-household share of a $950,000 fund for people who owned, occupied or rented a home within about 1.5 miles of the San Benito Foods cannery or the H…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/environmental/san-benito-foods-hollister-odor-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "san",
+    "benito",
+    "food",
+    "950k",
+    "odor",
+    "hollister",
+    "ca"
    ]
   },
   {
@@ -6812,6 +6892,36 @@
    ]
   },
   {
+   "id": "oca-sally-beauty-washington-job-postings-class-action-settlement",
+   "title": "Sally Beauty $254K Washington Job Postings Settlement — Est. $624, Automatic",
+   "summary": "An equal share of $254,500, estimated at about $624, paid automatically to the 231 people who applied to 11 Sally Beauty job openings in Washington whose postings omitted pay.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": "2027-01-22",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An equal share of $254,500, estimated at about $624, paid automatically to the 231 people who applied to 11 Sally Beauty job openings in Washington whose posti…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/sally-beauty-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "sally",
+    "beauty",
+    "254k",
+    "washington",
+    "job",
+    "posting",
+    "est",
+    "624"
+   ]
+  },
+  {
    "id": "oca-upgrade-website-tracking-class-action-settlement",
    "title": "Upgrade $5.25M Website Tracking Settlement — Up to $15",
    "summary": "Up to $15 for anyone in the U.S. who created an account and submitted an application through Upgrade, Uplift, Universal Credit or Boost Money between February 1, 2024 and October 30, 2026.",
@@ -7325,6 +7435,31 @@
     "est",
     "45",
     "15"
+   ]
+  },
+  {
+   "id": "oca-mitsubishi-chemical-america-401k-erisa-settlement",
+   "title": "Mitsubishi Chemical 401(k) $190K ERISA Settlement — Automatic Payment",
+   "summary": "A pro rata share of $190,000, based on account balances, for Mitsubishi Chemical America Employees’ Savings Plan participants from 2017 to 2026.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": "2027-01-27",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A pro rata share of $190,000, based on account balances, for Mitsubishi Chemical America Employees’ Savings Plan participants from 2017 to 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/mitsubishi-chemical-america-401k-erisa-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "mitsubishi",
+    "chemical",
+    "401",
+    "190k",
+    "erisa"
    ]
   },
   {
@@ -8373,6 +8508,35 @@
     "75",
     "5",
     "000"
+   ]
+  },
+  {
+   "id": "oca-greater-mental-health-of-new-york-data-breach-settlement",
+   "title": "Greater Mental Health of NY Data Breach Settlement — $65 Cash or Up to $2,500",
+   "summary": "$65 with no documents or up to $2,500 in documented losses, plus two years of medical identity monitoring, for people affected by the October 2025 Greater Mental Health of New York data incident.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-15",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$65 with no documents or up to $2,500 in documented losses, plus two years of medical identity monitoring, for people affected by the October 2025 Greater Ment…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/greater-mental-health-of-new-york-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "greater",
+    "mental",
+    "health",
+    "ny",
+    "data",
+    "breach",
+    "65",
+    "2",
+    "500"
    ]
   },
   {
@@ -9441,6 +9605,35 @@
     "sec",
     "fair",
     "dnkey"
+   ]
+  },
+  {
+   "id": "oca-maison-solutions-securities-class-action-settlement",
+   "title": "Maison Solutions $2.65M Securities Settlement (MSS) — About $0.95 a Share",
+   "summary": "Investors who bought Maison Solutions (MSS) Class A stock in or traceable to the October 2023 IPO, or from Oct. 5 to Dec. 15, 2023, can claim a pro rata share of $2.65 million · est. $0.95 a share before fees · brokerage records required",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-04-09",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Investors who bought Maison Solutions (MSS) Class A stock in or traceable to the October 2023 IPO, or from Oct. 5 to Dec. 15, 2023, can claim a pro rata share…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/maison-solutions-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "keywords": [
+    "maison",
+    "solution",
+    "2",
+    "65m",
+    "security",
+    "mss",
+    "0",
+    "95",
+    "share"
    ]
   },
   {
