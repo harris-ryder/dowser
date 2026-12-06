@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T18:03:39.360Z",
+ "generated_at": "2026-12-06T17:55:43.082Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 495,
+ "count": 496,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1688,59 +1688,27 @@
    ]
   },
   {
-   "id": "oca-google-csupo-california-android-cellular-data-350-million-settlement",
-   "title": "Google $350M California Android Cellular Data Settlement (Csupo v. Google)",
-   "summary": "A pro rata share, capped at $100, for California residents who used an Android phone with a cellular data plan since Aug. 9, 2016; payment is automatic, and an optional form picks the payment method by Dec. 5, 2026.",
-   "category": "Privacy",
-   "states": [
-    "CA"
-   ],
-   "deadline": "2026-12-05",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A pro rata share, capped at $100, for California residents who used an Android phone with a cellular data plan since Aug. 9, 2016",
-   "claim_url": "https://www.cellulardataclassaction.com/home",
-   "info_url": "https://openclassactions.com/news/google-csupo-california-android-cellular-data-350-million-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#google-android-os-california"
-   ],
-   "added": "2026-11-20",
-   "first_seen": "2026-11-20",
-   "keywords": [
-    "google",
-    "350m",
-    "california",
-    "android",
-    "cellular",
-    "data",
-    "csupo"
-   ]
-  },
-  {
-   "id": "oca-hut-8-securities-class-action-settlement",
-   "title": "Hut 8 $2.35M Securities Settlement (HUT)",
-   "summary": "A pro rata share of $2.35 million for Hut 8 shares traceable to the 2023 US Bitcoin Corp merger that were sold at a loss before June 14, 2024.",
-   "category": "Securities",
+   "id": "ca-settlements-google-android-os-california",
+   "title": "Google - Android OS (California) Class Action Settlement",
+   "summary": "This settlement covers California residents who used a mobile phone running a Google-licensed version of the Android operating system with a cellular data plan anytime between August 9, 2016 and the present.",
+   "category": "Android OS (California)",
    "states": [],
    "deadline": "2026-12-05",
    "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "A pro rata share of $2.35 million for Hut 8 shares traceable to the 2023 US Bitcoin Corp merger that were sold at a loss before June 14, 2024.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/hut-8-securities-class-action-settlement.php",
-   "source": "openclassactions",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "Varies",
+   "claim_url": "https://www.cellulardataclassaction.com/home",
+   "info_url": "https://www.classaction.org/settlements#google-android-os-california",
+   "source": "classaction.org",
    "also_listed_at": [],
-   "added": "2026-10-03",
-   "first_seen": "2026-10-03",
+   "added": null,
+   "first_seen": "2026-12-06",
    "keywords": [
-    "hut",
-    "8",
-    "2",
-    "35m",
-    "security"
+    "google",
+    "android",
+    "os",
+    "california"
    ]
   },
   {
@@ -7098,6 +7066,36 @@
    ]
   },
   {
+   "id": "oca-con-edison-flagger-wage-class-action-settlement",
+   "title": "Con Edison $615K Flagger Wage Settlement — Est. $276 Average",
+   "summary": "A share of $615,000, by weeks worked, for Griffin flaggers on Con Edison worksites in New York from 2012 to 2023; claims by mail.",
+   "category": "Employment",
+   "states": [
+    "NY"
+   ],
+   "deadline": "2027-01-25",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A share of $615,000, by weeks worked, for Griffin flaggers on Con Edison worksites in New York from 2012 to 2023",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/con-edison-flagger-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "con",
+    "edison",
+    "615k",
+    "flagger",
+    "wage",
+    "est",
+    "276",
+    "average"
+   ]
+  },
+  {
    "id": "oca-cornwell-quality-tools-2024-data-breach-settlement",
    "title": "Cornwell Tools Data Breach Settlement — $50 or Up to $5,000",
    "summary": "$50 with no documents, or up to $5,000 in documented losses and lost time, plus two years of identity monitoring, for people notified of the December 2024 Cornwell breach.",
@@ -9003,6 +9001,35 @@
     "100",
     "5",
     "000"
+   ]
+  },
+  {
+   "id": "oca-nyc-third-party-transfer-tpt-round-10-class-action-settlement",
+   "title": "NYC Third Party Transfer Settlement — $60M, $25K Minimum",
+   "summary": "At least $25,000 per property, up to a pro rata share of lost equity, for former owners, HDFC co-ops and HDFC shareholders of the 64 NYC properties taken in Round 10 of the Third Party Transfer program; ownership documents required.",
+   "category": "Government",
+   "states": [
+    "NY"
+   ],
+   "deadline": "2027-03-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "At least $25,000 per property, up to a pro rata share of lost equity, for former owners, HDFC co-ops and HDFC shareholders of the 64 NYC properties taken in Ro…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/nyc-third-party-transfer-tpt-round-10-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "keywords": [
+    "nyc",
+    "third",
+    "party",
+    "transfer",
+    "60m",
+    "25k",
+    "minimum"
    ]
   },
   {
