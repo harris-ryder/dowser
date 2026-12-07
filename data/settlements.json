@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T17:55:43.082Z",
+ "generated_at": "2026-12-07T22:56:01.341Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 496,
+ "count": 501,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -6217,6 +6217,34 @@
    ]
   },
   {
+   "id": "oca-san-francisco-black-employees-discrimination-class-action-settlement",
+   "title": "San Francisco $8M Black City Employees Settlement — Automatic Payment",
+   "summary": "A pro rata share of about $5.1 million, by weeks worked and pay rate, for Black employees in certain CCSF civil service jobs from Nov. 2017 to Dec. 2023.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-14",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A pro rata share of about $5.1 million, by weeks worked and pay rate, for Black employees in certain CCSF civil service jobs from Nov. 2017 to Dec. 2023.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/employment-law/san-francisco-black-employees-discrimination-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "keywords": [
+    "san",
+    "francisco",
+    "8m",
+    "black",
+    "city",
+    "employee"
+   ]
+  },
+  {
    "id": "oca-swinerton-401k-erisa-class-action-settlement",
    "title": "Swinerton $497,500 401(k) Fee Settlement — Automatic Payment",
    "summary": "automatic payment, no claim form — a share of $497,500, by account balance, for Swinerton retirement plan participants and beneficiaries over alleged excessive plan fees.",
@@ -7673,6 +7701,33 @@
     "0",
     "13",
     "share"
+   ]
+  },
+  {
+   "id": "oca-dennys-new-york-unpaid-wages-settlement",
+   "title": "Denny’s New York $440K Unpaid Wages Settlement",
+   "summary": "Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises.",
+   "category": "Employment",
+   "states": [
+    "NY"
+   ],
+   "deadline": "2027-01-31",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$440K settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-09-07",
+   "first_seen": "2026-09-07",
+   "keywords": [
+    "denny",
+    "york",
+    "440k",
+    "unpaid",
+    "wage"
    ]
   },
   {
@@ -9368,34 +9423,6 @@
    ]
   },
   {
-   "id": "oca-oregon-tax-foreclosure-surplus-proceeds-class-action-settlement",
-   "title": "Oregon Tax Foreclosure Surplus Settlements — 12 Counties",
-   "summary": "Surplus proceeds for former owners, lienholders and heirs of property taken for unpaid taxes in 12 Oregon counties · six counties close November 30, 2026; Lane County February 22, 2027; Clatsop, Deschutes, Douglas, Tillamook and Union March 23, 2027.",
-   "category": "Government",
-   "states": [
-    "OR"
-   ],
-   "deadline": "2027-03-23",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/real-estate/oregon-tax-foreclosure-surplus-proceeds-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-13",
-   "first_seen": "2026-10-13",
-   "keywords": [
-    "oregon",
-    "tax",
-    "foreclosure",
-    "surplus",
-    "12",
-    "county"
-   ]
-  },
-  {
    "id": "oca-charge-enterprises-securities-class-action-settlement",
    "title": "Charge Enterprises $4M Securities Settlement (CRGE) — About $0.04 a Share",
    "summary": "Investors who bought Charge Enterprises (CRGE) common stock from Oct. 28, 2021 to Feb. 28, 2024 can claim about $0.04 a share before fees.",
@@ -9775,6 +9802,37 @@
     "student",
     "citation",
     "refund"
+   ]
+  },
+  {
+   "id": "oca-oregon-tax-foreclosure-surplus-proceeds-class-action-settlement",
+   "title": "Oregon Tax Foreclosure Surplus Settlements — Josephine, Klamath and 6 More Counties",
+   "summary": "Surplus proceeds for former owners, lienholders and heirs of property taken for unpaid taxes in eight Oregon counties · Lane County February 22, 2027; Clatsop, Deschutes, Douglas, Tillamook and Union March 23, 2027; Josephine and Klamath April 22, 2027.",
+   "category": "Government",
+   "states": [
+    "OR"
+   ],
+   "deadline": "2027-04-22",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/oregon-tax-foreclosure-surplus-proceeds-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-10-13",
+   "first_seen": "2026-10-13",
+   "keywords": [
+    "oregon",
+    "tax",
+    "foreclosure",
+    "surplus",
+    "josephine",
+    "klamath",
+    "6",
+    "more",
+    "county"
    ]
   },
   {
@@ -10651,6 +10709,31 @@
    ]
   },
   {
+   "id": "oca-roundup-settlement-claim-form-opens-tomorrow-december-7",
+   "title": "$7.25B Roundup Claim Form Opens Tomorrow, Dec. 7",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "$7.25B settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/roundup-settlement-claim-form-opens-tomorrow-december-7.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-07",
+   "keywords": [
+    "7",
+    "25b",
+    "roundup",
+    "tomorrow",
+    "dec"
+   ]
+  },
+  {
    "id": "oca-hormel-seaboard-pork-class-action-settlement",
    "title": "$7.3M Commercial Pork Class Action Settlement",
    "summary": "Status pending",
@@ -11383,6 +11466,31 @@
     "facility",
     "fee",
     "refund"
+   ]
+  },
+  {
+   "id": "oca-class-action-settlements-claims-open-deadlines-week-of-december-7-2026",
+   "title": "Class Actions This Week: Dec. 7 Deadlines & New Cases",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-settlements-claims-open-deadlines-week-of-december-7-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-07",
+   "keywords": [
+    "week",
+    "dec",
+    "7",
+    "deadline",
+    "case"
    ]
   },
   {
@@ -13034,6 +13142,30 @@
     "monday",
     "dec",
     "7"
+   ]
+  },
+  {
+   "id": "oca-roundup-settlement-claims-now-open-how-to-file-december-7-2026",
+   "title": "Roundup Settlement Claims Now Open: How to File",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/roundup-settlement-claims-now-open-how-to-file-december-7-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-07",
+   "keywords": [
+    "roundup",
+    "now",
+    "how",
+    "file"
    ]
   },
   {
