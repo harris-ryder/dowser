@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T22:56:01.341Z",
+ "generated_at": "2026-12-08T21:24:44.082Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 501,
+ "count": 503,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1615,54 +1615,6 @@
    ]
   },
   {
-   "id": "ca-settlements-capital-one-arena-concessions",
-   "title": "Capital One Arena - Concessions Class Action Settlement",
-   "summary": "You may be included in this settlement if you made a purchase from food and beverage concessions at Capital One Arena, which are operated by Aramark, and paid a 3% venue fee between October 1, 2024 and December 31, 2025.",
-   "category": "Concessions",
-   "states": [],
-   "deadline": "2026-12-04",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.venuefeesettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#capital-one-arena-concessions",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-05",
-   "keywords": [
-    "capital",
-    "one",
-    "arena",
-    "concession"
-   ]
-  },
-  {
-   "id": "ca-settlements-capital-one-arena-concessions",
-   "title": "Capital One Arena - Concessions Class Action Settlement",
-   "summary": "You may be included in this settlement if you made a purchase from food and beverage concessions at Capital One Arena, which are operated by Aramark, and paid a 3% venue fee between October 1, 2024 and December 31, 2025.",
-   "category": "Concessions",
-   "states": [],
-   "deadline": "2026-12-04",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://www.venuefeesettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#capital-one-arena-concessions",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-05",
-   "keywords": [
-    "capital",
-    "one",
-    "arena",
-    "concession"
-   ]
-  },
-  {
    "id": "ca-settlements-its-technologies-and-logistics-biometric-privacy-illinois",
    "title": "ITS Technologies and Logistics - Biometric Privacy (Illinois) Class Action Settlement",
    "summary": "If you used a partial handprint or fingerprint scan timeclock while employed by ITS Technologies & Logistics between September 8, 2017 and August 29, 2024, you may be covered by this settlement.",
@@ -1712,33 +1664,6 @@
    ]
   },
   {
-   "id": "oca-koppers-cicero-odor-class-action-settlement",
-   "title": "Koppers $625K Cicero Odor Settlement (Cicero, IL)",
-   "summary": "An equal per-household share of a $625,000 fund for people who owned or rented a home within one mile of the Koppers facility in Cicero, Illinois.",
-   "category": "Environmental",
-   "states": [
-    "IL"
-   ],
-   "deadline": "2026-12-07",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "An equal per-household share of a $625,000 fund for people who owned or rented a home within one mile of the Koppers facility in Cicero, Illinois.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/environmental/koppers-cicero-odor-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-06",
-   "first_seen": "2026-11-06",
-   "keywords": [
-    "kopper",
-    "625k",
-    "cicero",
-    "odor",
-    "il"
-   ]
-  },
-  {
    "id": "oca-laz-parking-california-wage-hour-paga-class-action-settlement",
    "title": "LAZ Parking $2.5M California Wage & PAGA Settlement — No Claim Form",
    "summary": "automatic payment, no claim form — a pro rata share of $2,500,000 scaled to workweeks worked · non-exempt LAZ Parking employees in California, June 26, 2019 to October 12, 2025 · opt-out and dispute deadline December 7, 2026",
@@ -1768,91 +1693,53 @@
    ]
   },
   {
-   "id": "oca-pillsbury-data-breach-settlement",
-   "title": "Pillsbury Law Firm Data Breach Settlement — Cash + Up to $3,000",
-   "summary": "Pro rata cash with no documentation, plus up to $3,000 for documented losses and a year of medical data monitoring, for people notified of the April 2025 breach.",
-   "category": "Data Breach",
+   "id": "ca-settlements-usc-arcadia-hospital-data-privacy",
+   "title": "USC Arcadia Hospital - Data Privacy Class Action Settlement",
+   "summary": "You may be included in this settlement if you completed a form on the USC Arcadia Hospital website to sign up for email or event updates between February 1, 2022 and January 31, 2023.",
+   "category": "Data Privacy",
    "states": [],
    "deadline": "2026-12-07",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Pro rata cash with no documentation, plus up to $3,000 for documented losses and a year of medical data monitoring, for people notified of the April 2025 breac…",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/pillsbury-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-08",
-   "first_seen": "2026-10-08",
-   "keywords": [
-    "pillsbury",
-    "law",
-    "firm",
-    "data",
-    "breach",
-    "3",
-    "000"
-   ]
-  },
-  {
-   "id": "oca-usc-arcadia-hospital-pixel-tracking-class-action-settlement",
-   "title": "USC Arcadia Hospital $200K Pixel Tracking Settlement — Cash for Email Sign-Ups",
-   "summary": "An equal share of a $200,000 fund plus a year of CyEx Privacy Shield Pro for people who signed up for email or event updates on the USC Arcadia Hospital website in 2022–2023.",
-   "category": "Privacy",
-   "states": [],
-   "deadline": "2026-12-07",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share of a $200,000 fund plus a year of CyEx Privacy Shield Pro for people who signed up for email or event updates on the USC Arcadia Hospital websit…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://uscarcadiahospitalsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/pixel-tracking/usc-arcadia-hospital-pixel-tracking-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#usc-arcadia-hospital-data-privacy"
-   ],
-   "added": "2026-10-24",
-   "first_seen": "2026-10-24",
+   "info_url": "https://www.classaction.org/settlements#usc-arcadia-hospital-data-privacy",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-08",
    "keywords": [
     "usc",
     "arcadia",
     "hospital",
-    "200k",
-    "pixel",
-    "tracking",
-    "email",
-    "signup"
+    "data",
+    "privacy"
    ]
   },
   {
-   "id": "oca-wayne-memorial-hospital-data-breach-settlement",
-   "title": "Wayne Memorial Hospital Data Breach Settlement — An Estimated $25 or Up to $5,000",
-   "summary": "An estimated $25 with no documentation, or up to $5,000 for documented losses instead, plus two years of credit monitoring, for people notified of the June 2024 incident at the Georgia hospital.",
+   "id": "ca-settlements-wayne-memorial-hospital-data-breach",
+   "title": "Wayne Memorial Hospital - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your private information was potentially involved in the June 2024 Wayne Memorial Hospital data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-07",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $25 with no documentation, or up to $5,000 for documented losses instead, plus two years of credit monitoring, for people notified of the June 202…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$25 - $5,000",
    "claim_url": "https://www.wmhdatasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/wayne-memorial-hospital-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#wayne-memorial-hospital-data-breach"
-   ],
-   "added": "2026-09-14",
-   "first_seen": "2026-09-14",
+   "info_url": "https://www.classaction.org/settlements#wayne-memorial-hospital-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-08",
    "keywords": [
     "wayne",
     "memorial",
     "hospital",
     "data",
-    "breach",
-    "estimated",
-    "25",
-    "5",
-    "000"
+    "breach"
    ]
   },
   {
@@ -3065,12 +2952,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "$500K settlement fund (individual payout not stated)",
-   "claim_url": "https://www.prestigenoticeclass.com/",
+   "claim_url": "https://servicespotsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
-    "https://www.classaction.org/settlements#prestige-financial-services-vehicle-repossession",
-    "https://www.classaction.org/settlements#service-spot-parking-reservation-fees"
+    "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
+    "https://www.classaction.org/settlements#prestige-financial-services-vehicle-repossession"
    ],
    "added": null,
    "first_seen": "2026-11-05",
@@ -5964,6 +5851,38 @@
    ]
   },
   {
+   "id": "oca-legacy-professionals-data-breach-settlement",
+   "title": "Legacy Professionals $3.3M Data Breach Settlement — Est. $75 or Up to $5,000",
+   "summary": "An estimated $75 with no documents or up to $5,000 in documented losses, plus two years of credit monitoring, for people notified of the 2024 Legacy Professionals breach.",
+   "category": "Data Breach",
+   "states": [
+    "ID"
+   ],
+   "deadline": "2027-01-12",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $75 with no documents or up to $5,000 in documented losses, plus two years of credit monitoring, for people notified of the 2024 Legacy Profession…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/legacy-professionals-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "keywords": [
+    "legacy",
+    "professional",
+    "3",
+    "3m",
+    "data",
+    "breach",
+    "est",
+    "75",
+    "5",
+    "000"
+   ]
+  },
+  {
    "id": "ca-settlements-new-york-school-of-interior-design-data-breach",
    "title": "New York School of Interior Design - Data Breach Class Action Settlement",
    "summary": "You may be included in this settlement if your private information was compromised in the November 2023 New York School of Interior Design data breach.",
@@ -6284,6 +6203,7 @@
    "info_url": "https://openclassactions.com/settlements/automotive/ford-transit-trail-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
+    "https://www.classaction.org/settlements#ford-transit-trail",
     "https://www.classaction.org/settlements#ford-transit-trail"
    ],
    "added": "2026-10-24",
@@ -7181,6 +7101,37 @@
     "privacy",
     "pro",
     "rata"
+   ]
+  },
+  {
+   "id": "oca-disa-global-solutions-data-breach-settlement",
+   "title": "DISA Global Solutions $5M Data Breach Settlement — Cash Share or Up to $2,500",
+   "summary": "An equal share of $2.5 million with no documents and up to $2,500 in documented losses, plus a year of credit monitoring, for people notified of DISA’s 2024 breach.",
+   "category": "Data Breach",
+   "states": [
+    "ID"
+   ],
+   "deadline": "2027-01-25",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An equal share of $2.5 million with no documents and up to $2,500 in documented losses, plus a year of credit monitoring, for people notified of DISA’s 2024 br…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/disa-global-solutions-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "keywords": [
+    "disa",
+    "global",
+    "solution",
+    "5m",
+    "data",
+    "breach",
+    "share",
+    "2",
+    "500"
    ]
   },
   {
@@ -8082,6 +8033,36 @@
    ]
   },
   {
+   "id": "oca-north-county-oral-facial-surgery-center-california-wage-paga-class-action-settlement",
+   "title": "North County Oral & Facial Surgery $244K California Wage Settlement — Automatic",
+   "summary": "automatic payment, no claim form — A pro rata share of $244,439.30, by workweek, for hourly North County Oral & Facial Surgery Center employees in California from Feb. 2021 to Nov. 2026.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "automatic payment, no claim form — A pro rata share of $244,439.30, by workweek, for hourly North County Oral & Facial Surgery Center employees in California f…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/north-county-oral-facial-surgery-center-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "keywords": [
+    "north",
+    "county",
+    "oral",
+    "facial",
+    "surgery",
+    "244k",
+    "california",
+    "wage"
+   ]
+  },
+  {
    "id": "oca-winix-true-hepa-air-purifier-class-action-settlement",
    "title": "Winix “True HEPA” Air Purifier Settlement — Up to $12",
    "summary": "A digital payment of up to $12 for anyone in the U.S. who bought a Winix air purifier or replacement filter marketed as “True HEPA” or “HEPA” from Sept. 19 2020 through Oct. 7 2026 · one claim per person · $11,000,000 cap, reduced pro rata · LoginID & PIN from the email notice, or an uploaded receipt without one",
@@ -8107,6 +8088,40 @@
     "air",
     "purifier",
     "12"
+   ]
+  },
+  {
+   "id": "oca-lx-hausys-tn-visa-workers-class-action-settlement",
+   "title": "LX Hausys TN Visa Worker Settlement — $2.73M, Est. $6,896 to $17,572",
+   "summary": "An estimated $6,896 to $17,572 each, plus a small supplemental payment, for TN visa workers at the LX Hausys plant in Gordon County, Georgia, since March 25, 2018. No claim form now; February 5, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "GA"
+   ],
+   "deadline": "2027-02-05",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $6,896 to $17,572 each, plus a small supplemental payment, for TN visa workers at the LX Hausys plant in Gordon County, Georgia, since March 25, 2…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/employment-law/lx-hausys-tn-visa-workers-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "keywords": [
+    "lx",
+    "hausy",
+    "tn",
+    "visa",
+    "worker",
+    "2",
+    "73m",
+    "est",
+    "6",
+    "896",
+    "17",
+    "572"
    ]
   },
   {
@@ -11469,6 +11484,32 @@
    ]
   },
   {
+   "id": "oca-class-action-news-today-december-8-2026",
+   "title": "Class Action News Dec. 8: 5 Deadlines Today, New Cases",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-news-today-december-8-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-08",
+   "keywords": [
+    "dec",
+    "8",
+    "5",
+    "deadline",
+    "today",
+    "case"
+   ]
+  },
+  {
    "id": "oca-class-action-settlements-claims-open-deadlines-week-of-december-7-2026",
    "title": "Class Actions This Week: Dec. 7 Deadlines & New Cases",
    "summary": "",
@@ -12936,6 +12977,33 @@
     "caregiver",
     "wage",
     "680"
+   ]
+  },
+  {
+   "id": "oca-pradaxa-quebec-class-action-settlement",
+   "title": "Pradaxa Québec Settlement — $899,400 CAD for Families (Claims Not Open Yet)",
+   "summary": "Pro rata payments of $9,000 CAD to the estate, $15,000 CAD to the spouse and $2,850 CAD to each child of a Pradaxa user who died in Québec by April 29, 2016 in a death involving bleeding; records required.",
+   "category": "Mass Tort",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Pro rata payments of $9,000 CAD to the estate, $15,000 CAD to the spouse and $2,850 CAD to each child of a Pradaxa user who died in Québec by April 29, 2016 in…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/pharmaceuticals/pradaxa-quebec-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "keywords": [
+    "pradaxa",
+    "quebec",
+    "899",
+    "400",
+    "cad",
+    "family",
+    "yet"
    ]
   },
   {
