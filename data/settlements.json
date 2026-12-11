@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T00:08:15.235Z",
+ "generated_at": "2026-12-11T02:40:17.765Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 486,
+ "count": 497,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1326,88 +1326,73 @@
    ]
   },
   {
-   "id": "oca-bath-fitter-employee-data-breach-settlement",
-   "title": "Bath Fitter Employee Data Breach Settlement — ~$75 or Up to $4,000",
-   "summary": "An estimated $75, up to $4,000 in documented losses or attested time, plus two years of credit monitoring, for U.S. Bath Fitter employees whose data may have been exposed in the 2024 and 2026 incidents · mail-in claim form only.",
-   "category": "Other",
-   "states": [],
-   "deadline": "2026-12-09",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $75, up to $4,000 in documented losses or attested time, plus two years of credit monitoring, for U.S.",
-   "claim_url": "https://www.nbssettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/bath-fitter-employee-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#national-bath-systems-data-breach"
-   ],
-   "added": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "keywords": [
-    "bath",
-    "fitter",
-    "employee",
-    "data",
-    "breach",
-    "75",
-    "4",
-    "000",
-    "national",
-    "system"
-   ]
-  },
-  {
-   "id": "oca-harvard-morgue-donor-families-class-action-settlement",
-   "title": "Harvard $53M Morgue Settlement for Donor Families",
-   "summary": "$53 million across two funds for relatives of Harvard Anatomical Gift Program donors; claims due December 9, 2026 with relationship documents.",
-   "category": "Healthcare",
+   "id": "ca-settlements-harvard-morgue",
+   "title": "Harvard Morgue Class Action Settlement",
+   "summary": "You may be included in this settlement if you are a spouse, child, grandchild, parent, or sibling of an individual who donated their body to the Harvard Anatomical Gift Program.",
+   "category": null,
    "states": [],
    "deadline": "2026-12-09",
    "deadline_type": "claim",
    "proof": "documentation",
    "proof_label": "Documentation or proof of purchase required",
-   "payout": "$53 million across two funds for relatives of Harvard Anatomical Gift Program donors",
+   "payout": "Varies",
    "claim_url": "https://harvardmorguesettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/harvard-morgue-donor-families-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#harvard-morgue"
-   ],
-   "added": "2026-09-07",
-   "first_seen": "2026-09-07",
+   "info_url": "https://www.classaction.org/settlements#harvard-morgue",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-11",
    "keywords": [
     "harvard",
-    "53m",
-    "morgue",
-    "donor",
-    "family"
+    "morgue"
    ]
   },
   {
-   "id": "oca-indegene-tcpa-junk-fax-class-action-settlement",
-   "title": "Indegene Junk Fax Settlement — Up to $250 Per Fax",
-   "summary": "Up to $250 for owners of fax numbers sent Indegene’s February 2020 fax about a Parkinson’s medication record review.",
-   "category": "TCPA",
+   "id": "ca-settlements-indegene-unwanted-faxes",
+   "title": "Indegene - Unwanted Faxes Class Action Settlement",
+   "summary": "You may be included in this settlement if you were sent a fax on or about February 7, 2020 stating \"Medical Record Review of the Impact of Adverse Events Associated with the Use of Current anti-Parkinson’s Disease Medications on Patient Clinical Therapeutics and Outcomes Trajectories in the U.S.\"",
+   "category": "Unwanted Faxes",
    "states": [],
    "deadline": "2026-12-09",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $250 for owners of fax numbers sent Indegene’s February 2020 fax about a Parkinson’s medication record review.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Up to $250",
    "claim_url": "https://indegenetcpasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/tcpa/indegene-tcpa-junk-fax-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#indegene-unwanted-faxes"
-   ],
-   "added": "2026-10-10",
-   "first_seen": "2026-10-10",
+   "info_url": "https://www.classaction.org/settlements#indegene-unwanted-faxes",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-11",
    "keywords": [
     "indegene",
-    "junk",
-    "fax",
-    "250"
+    "unwanted",
+    "fax"
+   ]
+  },
+  {
+   "id": "ca-settlements-national-bath-systems-data-breach",
+   "title": "National Bath Systems - Data Breach Class Action Settlement",
+   "summary": "This settlement covers those who were employed by Bath Fitter or one of its affiliates on or before May 13, 2026 and received notice about a December 2024 or May 2026 data breach involving Bath Fitter.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2026-12-09",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$75 - $4,450",
+   "claim_url": "https://www.nbssettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#national-bath-systems-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-11",
+   "keywords": [
+    "national",
+    "bath",
+    "system",
+    "data",
+    "breach"
    ]
   },
   {
@@ -1657,6 +1642,32 @@
     "sec",
     "fair",
     "bdx"
+   ]
+  },
+  {
+   "id": "oca-cbot-wheat-futures-class-action-settlement",
+   "title": "$10M CBOT Wheat Futures Settlement — Cargill & The Andersons",
+   "summary": "A pro rata share of $10 million for traders in December 2017 and March 2018 CBOT wheat futures and options who closed positions Nov. 30–Dec. 14, 2017.",
+   "category": "Antitrust",
+   "states": [],
+   "deadline": "2026-12-14",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $10 million for traders in December 2017 and March 2018 CBOT wheat futures and options who closed positions Nov. 30–Dec. 14, 2017.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/antitrust/cbot-wheat-futures-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "10m",
+    "cbot",
+    "wheat",
+    "future",
+    "cargill",
+    "anderson"
    ]
   },
   {
@@ -2873,6 +2884,35 @@
    ]
   },
   {
+   "id": "oca-big-joe-california-north-wage-paga-class-action-settlement",
+   "title": "Big Joe California North $350K Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $350,000, split by workweeks, for hourly and non-exempt Big Joe California North employees in California since May 13, 2021. No claim form; December 21, 2026 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-21",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $350,000, split by workweeks, for hourly and non-exempt Big Joe California North employees in California since May 13, 2021.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/big-joe-california-north-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "big",
+    "joe",
+    "california",
+    "north",
+    "350k",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-connectamerica-tcpa-prerecorded-calls-class-action-settlement",
    "title": "ConnectAmerica Robocall Settlement — An Estimated $275",
    "summary": "An estimated $275 for people who got ConnectAmerica.com prerecorded calls on a cell number they never gave the company.",
@@ -4007,6 +4047,33 @@
    ]
   },
   {
+   "id": "oca-tennessee-mariner-finance-restitution-settlement",
+   "title": "Tennessee Mariner Finance $1M Restitution — Automatic Payment",
+   "summary": "A share of $1 million, paid automatically, for Tennessee Mariner Finance borrowers whose 2018–2022 loans carried five or more add-on products; Mariner also cancels $10.1 million of covered debt. December 30, 2026 is the payment-method deadline.",
+   "category": "Banking & Credit",
+   "states": [
+    "TN"
+   ],
+   "deadline": "2026-12-30",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A share of $1 million, paid automatically, for Tennessee Mariner Finance borrowers whose 2018–2022 loans carried five or more add-on products",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/tennessee-mariner-finance-restitution-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "tennessee",
+    "mariner",
+    "finance",
+    "1m",
+    "restitution"
+   ]
+  },
+  {
    "id": "oca-marqeta-securities-class-action-settlement",
    "title": "$13M Marqeta Securities Settlement (MQ)",
    "summary": "A pro rata share of $13 million for investors who bought Marqeta stock or call options, or wrote puts, from February 28 to November 4, 2024.",
@@ -4571,6 +4638,33 @@
     "5m",
     "bradby",
     "vivus"
+   ]
+  },
+  {
+   "id": "oca-veryable-illinois-attorney-general-misclassification-settlement",
+   "title": "Veryable $320K Illinois Overtime Settlement — Late Claims Open",
+   "summary": "A set share of $320,000 in unpaid overtime for the 874 Illinois workers named in the Attorney General’s consent decree with the Veryable app.",
+   "category": "Employment",
+   "states": [
+    "IL"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A set share of $320,000 in unpaid overtime for the 874 Illinois workers named in the Attorney General’s consent decree with the Veryable app.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/veryable-illinois-attorney-general-misclassification-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "veryable",
+    "320k",
+    "illinois",
+    "overtime",
+    "late"
    ]
   },
   {
@@ -7335,6 +7429,33 @@
    ]
   },
   {
+   "id": "oca-midland-credit-management-pennsylvania-fdcpa-class-action-settlement",
+   "title": "Midland Credit Management $25 FDCPA Settlement — Automatic Payment",
+   "summary": "$25 paid automatically to Pennsylvania residents sent a Midland settlement-offer letter warning that a judgment could be entered before the offer expired.",
+   "category": "Banking & Credit",
+   "states": [
+    "PA"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$25 paid automatically to Pennsylvania residents sent a Midland settlement-offer letter warning that a judgment could be entered before the offer expired.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/midland-credit-management-pennsylvania-fdcpa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "midland",
+    "credit",
+    "management",
+    "25",
+    "fdcpa"
+   ]
+  },
+  {
    "id": "oca-spokeo-teaser-profile-class-action-settlement",
    "title": "Spokeo $10M Teaser Profile Settlement — Est. $8 to $748",
    "summary": "An estimated $8 to $748, depending on state, for residents of nine states whose Spokeo teaser profile was viewed right before someone bought a subscription.",
@@ -7869,6 +7990,37 @@
     "10",
     "without",
     "receipt",
+    "california"
+   ]
+  },
+  {
+   "id": "oca-designed-receivable-solutions-data-breach-settlement",
+   "title": "Designed Receivable Solutions $1.2M Data Breach Settlement — $50 Cash, $150 More in California",
+   "summary": "An estimated $50 with no documents, $150 more for California residents, up to $2,500 in documented losses and a year of credit monitoring over DRSI’s January 2024 data incident.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-08",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $50 with no documents, $150 more for California residents, up to $2,500 in documented losses and a year of credit monitoring over DRSI’s January 2…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/designed-receivable-solutions-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "designed",
+    "receivable",
+    "solution",
+    "1",
+    "2m",
+    "data",
+    "breach",
+    "50",
+    "150",
+    "more",
     "california"
    ]
   },
@@ -8769,6 +8921,35 @@
     "consumer",
     "96",
     "5m"
+   ]
+  },
+  {
+   "id": "oca-bcny-business-council-new-york-data-breach-settlement",
+   "title": "Business Council of New York State Data Breach Settlement — $40 or Up to $5,000",
+   "summary": "A flat $40 with no documents or up to $5,000 in documented losses, plus two years of credit monitoring, for people BCNY notified of its February 2025 breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-09",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A flat $40 with no documents or up to $5,000 in documented losses, plus two years of credit monitoring, for people BCNY notified of its February 2025 breach.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/bcny-business-council-new-york-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "business",
+    "council",
+    "york",
+    "state",
+    "data",
+    "breach",
+    "40",
+    "5",
+    "000"
    ]
   },
   {
@@ -10495,6 +10676,37 @@
    ]
   },
   {
+   "id": "oca-alliance-ground-international-newark-airport-back-wage-settlement",
+   "title": "Alliance Ground International $1.67M Newark Airport Back Wage Settlement",
+   "summary": "$1,666,099.17 in back wages paid directly to 135 Alliance Ground International workers at Newark Airport under an NJDOL Healthy Terminals Act settlement. No claim form.",
+   "category": "Employment",
+   "states": [
+    "NJ"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$1,666,099.17 in back wages paid directly to 135 Alliance Ground International workers at Newark Airport under an NJDOL Healthy Terminals Act settlement.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/alliance-ground-international-newark-airport-back-wage-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "alliance",
+    "ground",
+    "international",
+    "1",
+    "67m",
+    "newark",
+    "airport",
+    "back",
+    "wage"
+   ]
+  },
+  {
    "id": "oca-amazon-pennsylvania-unpaid-wages-class-action-settlement",
    "title": "Amazon $3M Pennsylvania Unpaid-Wages Settlement — Automatic Payments",
    "summary": "",
@@ -10596,6 +10808,35 @@
     "unit",
     "free",
     "replacement"
+   ]
+  },
+  {
+   "id": "oca-majco-big-brand-tire-california-wage-paga-class-action-settlement",
+   "title": "Big Brand Tire $2.3M Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $2.3 million, by workweek, for non-exempt Big Brand Tire & Service and American Tire Depot workers in California, 2020 to 2026. No claim form; February 8, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $2.3 million, by workweek, for non-exempt Big Brand Tire & Service and American Tire Depot workers in California, 2020 to 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/majco-big-brand-tire-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "big",
+    "brand",
+    "tire",
+    "2",
+    "3m",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -12081,6 +12322,35 @@
    ]
   },
   {
+   "id": "oca-kindercare-oregon-boli-wage-settlement",
+   "title": "KinderCare Oregon Wage Settlement — $850 Each to 156 Workers",
+   "summary": "$850 each, paid through the Oregon Bureau of Labor and Industries, for the 156 employees of four Oregon KinderCare centers from April 1 to June 30, 2024. No claim form.",
+   "category": "Employment",
+   "states": [
+    "OR"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$850 each, paid through the Oregon Bureau of Labor and Industries, for the 156 employees of four Oregon KinderCare centers from April 1 to June 30, 2024.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/kindercare-oregon-boli-wage-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "kindercare",
+    "oregon",
+    "wage",
+    "850",
+    "each",
+    "156",
+    "worker"
+   ]
+  },
+  {
    "id": "oca-liberty-mutual-california-homeowners-nonrenewal-class-action-settlement",
    "title": "Liberty Mutual $9.9M California Nonrenewal Settlement — Automatic Payment",
    "summary": "Automatic payments, averaging about $215 before fees and scaled to the premium paid, for California homeowners Liberty Mutual declined to renew over a property condition since Dec. 1, 2023.",
@@ -12236,6 +12506,34 @@
     "14m",
     "ftc",
     "com"
+   ]
+  },
+  {
+   "id": "oca-mechanics-bank-california-wage-paga-class-action-settlement",
+   "title": "Mechanics Bank $3.05M California Wage Settlement — Automatic Payment",
+   "summary": "An automatic share of $3.05 million, by workweek, for non-exempt Mechanics Bank and Rabobank, N.A. employees in California from Oct. 20, 2018 to Nov. 12, 2024. Final approval granted; no claim form.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $3.05 million, by workweek, for non-exempt Mechanics Bank and Rabobank, N.A. employees in California from Oct. 20, 2018 to Nov. 12, 2024.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/mechanics-bank-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "keywords": [
+    "mechanic",
+    "bank",
+    "3",
+    "05m",
+    "california",
+    "wage"
    ]
   },
   {
