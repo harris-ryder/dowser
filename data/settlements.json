@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T02:40:17.765Z",
+ "generated_at": "2026-12-12T02:31:48.301Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 497,
+ "count": 499,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1243,6 +1243,34 @@
    ]
   },
   {
+   "id": "oca-uk-car-delivery-charges-settlement",
+   "title": "UK Car Delivery Charges Settlement — £25 GBP or More Per Vehicle Claim",
+   "summary": "£25 GBP or more for people and businesses that bought or leased a new car or van in the UK from 2006 to 2015, from a £55.87 million GBP fund paid first come, first served.",
+   "category": "Antitrust",
+   "states": [],
+   "deadline": "2026-12-03",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/antitrust/uk-car-delivery-charges-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "keywords": [
+    "uk",
+    "car",
+    "delivery",
+    "charge",
+    "25",
+    "gbp",
+    "more",
+    "vehicle"
+   ]
+  },
+  {
    "id": "oca-laz-parking-california-wage-hour-paga-class-action-settlement",
    "title": "LAZ Parking $2.5M California Wage & PAGA Settlement — No Claim Form",
    "summary": "automatic payment, no claim form — a pro rata share of $2,500,000 scaled to workweeks worked · non-exempt LAZ Parking employees in California, June 26, 2019 to October 12, 2025 · opt-out and dispute deadline December 7, 2026",
@@ -1396,83 +1424,28 @@
    ]
   },
   {
-   "id": "oca-stanford-federal-credit-union-overdraft-nsf-fee-settlement",
-   "title": "$450K Stanford Federal Credit Union Overdraft & NSF Fee Settlement",
-   "summary": "Automatic payment · no claim form · repeat NSF & overdraft fees on the same item (Jun 2016 – Sep 2025)",
-   "category": "Banking & Credit",
-   "states": [],
-   "deadline": "2026-12-10",
-   "deadline_type": "automatic",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "$450K settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/overdraft-fees/stanford-federal-credit-union-overdraft-nsf-fee-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-07-16",
-   "first_seen": "2026-07-16",
-   "keywords": [
-    "450k",
-    "stanford",
-    "federal",
-    "credit",
-    "union",
-    "overdraft",
-    "nsf",
-    "fee"
-   ]
-  },
-  {
-   "id": "oca-kornit-digital-securities-class-action-settlement",
-   "title": "Kornit Digital Securities Class Action Settlement ($19.5M)",
-   "summary": "a share of a $19.5 million fund for investors who bought Kornit Digital (NASDAQ: KRNT) ordinary shares, estimated at about $0.53 per eligible share before fees",
-   "category": "Securities",
-   "states": [],
-   "deadline": "2026-12-10",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "a share of a $19.5 million fund for investors who bought Kornit Digital (NASDAQ: KRNT) ordinary shares, estimated at about $0.53 per eligible share before fees",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/kornit-digital-securities-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-08-24",
-   "first_seen": "2026-08-24",
-   "keywords": [
-    "kornit",
-    "digital",
-    "security",
-    "19",
-    "5m"
-   ]
-  },
-  {
-   "id": "oca-mclean-mortgage-data-breach-settlement",
-   "title": "McLean Mortgage Data Breach Class Action Settlement",
-   "summary": "A one-time $45 with no documentation, or up to $4,000 in documented losses, plus three years of credit monitoring for people affected by the October 2024 McLean Mortgage breach.",
+   "id": "ca-settlements-mclean-mortgage-corporation-data-breach",
+   "title": "McLean Mortgage Corporation - Data Breach Class Action Settlement",
+   "summary": "If your private information was compromised in the October 2024 McLean Mortgage Corporation data breach, you may be able to claim a piece of this settlement.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-10",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A one-time $45 with no documentation, or up to $4,000 in documented losses, plus three years of credit monitoring for people affected by the October 2024 McLea…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$45 - $4,000",
    "claim_url": "https://mcleandatasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/mclean-mortgage-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#mclean-mortgage-corporation-data-breach"
-   ],
-   "added": "2026-10-02",
-   "first_seen": "2026-10-02",
+   "info_url": "https://www.classaction.org/settlements#mclean-mortgage-corporation-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-12",
    "keywords": [
     "mclean",
     "mortgage",
+    "corporation",
     "data",
-    "breach",
-    "corporation"
+    "breach"
    ]
   },
   {
@@ -1516,7 +1489,6 @@
    "info_url": "https://openclassactions.com/settlements/bank-of-america-efta-dispute-denial-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
-    "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers",
     "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers"
    ],
    "added": "2026-10-29",
@@ -7775,6 +7747,7 @@
    "info_url": "https://openclassactions.com/settlements/false-advertising/winix-true-hepa-air-purifier-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
+    "https://www.classaction.org/settlements#winix-air-purifiers",
     "https://www.classaction.org/settlements#winix-air-purifiers"
    ],
    "added": "2026-11-27",
@@ -8422,6 +8395,33 @@
    ]
   },
   {
+   "id": "oca-food-for-the-poor-data-breach-settlement",
+   "title": "Food for the Poor Data Breach Settlement — $75 Cash or Up to $2,500",
+   "summary": "$75 cash or up to $2,500 in documented losses, plus a year of credit monitoring, for people whose data was exposed in the September 2024 Food for the Poor breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-17",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "$75 cash or up to $2,500 in documented losses, plus a year of credit monitoring, for people whose data was exposed in the September 2024 Food for the Poor brea…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/food-for-the-poor-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "keywords": [
+    "food",
+    "poor",
+    "data",
+    "breach",
+    "75",
+    "2",
+    "500"
+   ]
+  },
+  {
    "id": "oca-xarelto-canada-bleeding-settlement-claims-open",
    "title": "Xarelto Canada Bleeding Settlement — $4.5 Million to $5.25 Million CAD",
    "summary": "",
@@ -8561,6 +8561,35 @@
     "25",
     "million",
     "cad"
+   ]
+  },
+  {
+   "id": "oca-new-mexico-unemployment-overpayment-settlement",
+   "title": "New Mexico Pandemic Unemployment Overpayment Settlement — Debt Waivers and Refunds",
+   "summary": "Forgiveness of federal pandemic unemployment overpayments, plus refunds of amounts already repaid, for New Mexico workers billed after receiving 2020–2021 benefits.",
+   "category": "Government",
+   "states": [
+    "NM"
+   ],
+   "deadline": "2027-02-21",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/new-mexico-unemployment-overpayment-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "keywords": [
+    "mexico",
+    "pandemic",
+    "unemployment",
+    "overpayment",
+    "debt",
+    "waiver",
+    "refund"
    ]
   },
   {
@@ -10494,6 +10523,34 @@
     "pegasus",
     "virginia",
     "rental",
+    "fee"
+   ]
+  },
+  {
+   "id": "oca-stanford-federal-credit-union-overdraft-nsf-fee-settlement",
+   "title": "$450K Stanford Federal Credit Union Overdraft & NSF Fee Settlement — Automatic Payments",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$450K settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/overdraft-fees/stanford-federal-credit-union-overdraft-nsf-fee-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-07-16",
+   "first_seen": "2026-07-16",
+   "keywords": [
+    "450k",
+    "stanford",
+    "federal",
+    "credit",
+    "union",
+    "overdraft",
+    "nsf",
     "fee"
    ]
   },
