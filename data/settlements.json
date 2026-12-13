@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T02:31:48.301Z",
+ "generated_at": "2026-12-13T01:13:33.415Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 499,
+ "count": 509,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1271,6 +1271,32 @@
    ]
   },
   {
+   "id": "oca-birth-alerts-bc-class-action-settlement",
+   "title": "Birth Alerts B.C. Settlement: $66M CAD, $2,000+ Per Claim",
+   "summary": "At least $2,000 CAD for people who were the subject of a B.C. Birth Alert from 1980 to 2026, with more for Indigenous class members.",
+   "category": "Government",
+   "states": [],
+   "deadline": "2026-12-04",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "At least $2,000 CAD for people who were the subject of a B.C.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/birth-alerts-bc-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "birth",
+    "alert",
+    "66m",
+    "cad",
+    "2",
+    "000"
+   ]
+  },
+  {
    "id": "oca-laz-parking-california-wage-hour-paga-class-action-settlement",
    "title": "LAZ Parking $2.5M California Wage & PAGA Settlement — No Claim Form",
    "summary": "automatic payment, no claim form — a pro rata share of $2,500,000 scaled to workweeks worked · non-exempt LAZ Parking employees in California, June 26, 2019 to October 12, 2025 · opt-out and dispute deadline December 7, 2026",
@@ -1449,71 +1475,40 @@
    ]
   },
   {
-   "id": "oca-airbit-club-doj-victim-fund-remission",
-   "title": "AirBit Club Victim Fund — DOJ Remission Petitions",
-   "summary": "Compensation for net cash or crypto losses from the AirBit Club scheme, paid from more than $400 million in assets the U.S. forfeited.",
-   "category": "Government",
+   "id": "ca-settlements-bank-of-america-electronic-fund-transfers",
+   "title": "Bank of America - Electronic Fund Transfers Class Action Settlement",
+   "summary": "You may be included in this settlement if you submitted a dispute to Bank of America of an unauthorized electronic fund transfer related to an ATM or debit card transaction and Bank of America denied that claim between May 6, 2023 and July 14, 2026.",
+   "category": "Electronic Fund Transfers",
    "states": [],
    "deadline": "2026-12-11",
    "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "Compensation for net cash or crypto losses from the AirBit Club scheme, paid from more than $400 million in assets the U.S. forfeited.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/airbit-club-doj-victim-fund-remission.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-22",
-   "first_seen": "2026-11-22",
-   "keywords": [
-    "airbit",
-    "club",
-    "victim",
-    "doj",
-    "remission",
-    "petition"
-   ]
-  },
-  {
-   "id": "oca-bank-of-america-efta-dispute-denial-class-action-settlement",
-   "title": "Bank of America $2M Debit Card & ATM Dispute Settlement",
-   "summary": "An equal share of $2 million for Bank of America customers whose unauthorized debit card or ATM transaction claim was denied May 6, 2023 – July 14, 2026.",
-   "category": "Other",
-   "states": [],
-   "deadline": "2026-12-11",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share of $2 million for Bank of America customers whose unauthorized debit card or ATM transaction claim was denied May 6, 2023 – July 14, 2026.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://www.eftabankingsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/bank-of-america-efta-dispute-denial-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers"
-   ],
-   "added": "2026-10-29",
-   "first_seen": "2026-10-29",
+   "info_url": "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-13",
    "keywords": [
     "bank",
     "america",
-    "2m",
-    "debit",
-    "card",
-    "atm",
-    "dispute"
+    "electronic",
+    "transfer"
    ]
   },
   {
    "id": "oca-brighthouse-life-insurance-universal-life-class-action-settlement",
    "title": "Brighthouse Life Insurance $9.25M Settlement — Automatic Payments",
-   "summary": "Automatic payments from a $9.25 million fund for owners of Brighthouse ULX and ULXP universal life policies over cost of insurance rates.",
-   "category": "Insurance",
+   "summary": "",
+   "category": null,
    "states": [],
    "deadline": "2026-12-11",
    "deadline_type": "opt_out",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "Automatic payments from a $9.25 million fund for owners of Brighthouse ULX and ULXP universal life policies over cost of insurance rates.",
+   "payout": "$9.25M settlement fund (individual payout not stated)",
    "claim_url": "https://brighthouseinsurancecase.com/",
    "info_url": "https://openclassactions.com/settlements/brighthouse-life-insurance-universal-life-class-action-settlement.php",
    "source": "openclassactions",
@@ -1560,9 +1555,9 @@
   },
   {
    "id": "oca-groundlight-washington-job-postings-class-action-settlement",
-   "title": "Groundlight $460,000 Washington Job Postings Settlement — Est. $207, Automatic",
-   "summary": "An equal share of a $460,000 fund, estimated at about $207, paid automatically to people who applied to a Groundlight job opening in Washington whose posting omitted pay and benefits.",
-   "category": "Employment",
+   "title": "Groundlight $460,000 Washington Job Postings Settlement — Est. $207, Automatic Payment",
+   "summary": "",
+   "category": "Job Postings (Washington)",
    "states": [
     "WA"
    ],
@@ -1570,7 +1565,7 @@
    "deadline_type": "opt_out",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "An equal share of a $460,000 fund, estimated at about $207, paid automatically to people who applied to a Groundlight job opening in Washington whose posting o…",
+   "payout": "Varies",
    "claim_url": "https://epoasettlementgli.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/groundlight-washington-job-postings-class-action-settlement.php",
    "source": "openclassactions",
@@ -6489,6 +6484,33 @@
    ]
   },
   {
+   "id": "oca-surge-labs-dataannotation-california-wage-paga-class-action-settlement",
+   "title": "DataAnnotation $6.45M California Worker Settlement — No Claim Form",
+   "summary": "automatic payment, no claim form — a pro rata share of $6,450,000 scaled to workweeks · California residents classified as independent contractors who worked as DataAnnotation data annotators, May 20, 2021 to October 19, 2026 · opt-out and dispute deadline January 23, 2027",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-23",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "automatic payment, no claim form — a pro rata share of $6,450,000 scaled to workweeks",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/surge-labs-dataannotation-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "dataannotation",
+    "6",
+    "45m",
+    "california",
+    "worker"
+   ]
+  },
+  {
    "id": "oca-weee-dc-attorney-general-delivery-driver-misclassification-settlement",
    "title": "Weee! DC Driver Misclassification Settlement — Share of $47,500",
    "summary": "A pro rata share of $47,500, split by workweeks, for people who drove deliveries for Weee! in Washington DC as independent contractors between July 31, 2023 and July 31, 2026. The claim form arrives by mail; there is no settlement website.",
@@ -7070,6 +7092,34 @@
    ]
   },
   {
+   "id": "oca-mosquito-squad-tcpa-prerecorded-voicemail-class-action-settlement",
+   "title": "Mosquito Squad $765K Voicemail TCPA Settlement — An Estimated $300 or More",
+   "summary": "An estimated $300 or more for people who got a prerecorded marketing voicemail from or for Mosquito Squad of Fairfield and Westchester County.",
+   "category": "TCPA",
+   "states": [],
+   "deadline": "2027-01-27",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $300 or more for people who got a prerecorded marketing voicemail from or for Mosquito Squad of Fairfield and Westchester County.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/tcpa/mosquito-squad-tcpa-prerecorded-voicemail-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "mosquito",
+    "squad",
+    "765k",
+    "voicemail",
+    "tcpa",
+    "estimated",
+    "300",
+    "more"
+   ]
+  },
+  {
    "id": "oca-pohns-pediatric-ent-data-breach-settlement",
    "title": "POHNS Pediatric ENT Data Breach Settlement — $25 or Up to $2,000",
    "summary": "An estimated $25, or up to $2,000 in documented losses, plus medical or minor identity monitoring, for people in the February 2025 POHNS cyberattack.",
@@ -7102,6 +7152,32 @@
     "neck",
     "surgery",
     "associate"
+   ]
+  },
+  {
+   "id": "oca-jennmar-virginia-wage-class-action-settlement",
+   "title": "Jennmar $3M Virginia Wage Settlement — Automatic Payment",
+   "summary": "An automatic pro rata share of $3 million, about $2,190 on average, for hourly Jennmar workers in Virginia from 2016 or 2018 to Feb. 2026; final approval granted Aug. 26, 2026.",
+   "category": "Employment",
+   "states": [
+    "VA"
+   ],
+   "deadline": "2027-01-28",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic pro rata share of $3 million, about $2,190 on average, for hourly Jennmar workers in Virginia from 2016 or 2018 to Feb. 2026",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/jennmar-virginia-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "jennmar",
+    "3m",
+    "virginia",
+    "wage"
    ]
   },
   {
@@ -8252,6 +8328,37 @@
    ]
   },
   {
+   "id": "oca-baltimore-medical-system-data-breach-settlement",
+   "title": "Baltimore Medical System Data Breach Settlement — Up to $2,000 Plus Medical Monitoring",
+   "summary": "Up to $2,000 in documented losses from fraud or identity theft, plus one year of medical data monitoring, for people notified of Baltimore Medical System’s September 2025 cyberattack. Online filing needs the Class Member ID from the notice.",
+   "category": "Data Breach",
+   "states": [
+    "ID"
+   ],
+   "deadline": "2027-02-11",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Up to $2,000 in documented losses from fraud or identity theft, plus one year of medical data monitoring, for people notified of Baltimore Medical System’s Sep…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/baltimore-medical-system-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "baltimore",
+    "medical",
+    "system",
+    "data",
+    "breach",
+    "2",
+    "000",
+    "plus",
+    "monitoring"
+   ]
+  },
+  {
    "id": "oca-covenant-health-data-breach-settlement",
    "title": "Covenant Health $2M Data Breach Class Action Settlement — Est. $75 or Up to $5,000",
    "summary": "An estimated $75 pro rata cash and up to $5,000 in documented losses, plus two years of credit monitoring, for about 502,606 people notified of the May 2025 Covenant Health cyberattack.",
@@ -9035,6 +9142,32 @@
     "est",
     "51",
     "102"
+   ]
+  },
+  {
+   "id": "oca-tofurky-protein-class-action-settlement",
+   "title": "Tofurky $4.6M Protein Settlement — Up to $15 With No Receipt",
+   "summary": "$1 a product for Tofurky deli slices, sausages, chick’n, burgers, crumbles or pockets bought in the U.S. since 2020 — up to $15 with no receipt, $50 with receipts.",
+   "category": "Consumer Products",
+   "states": [],
+   "deadline": "2027-03-12",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$1 a product for Tofurky deli slices, sausages, chick’n, burgers, crumbles or pockets bought in the U.S. since 2020 — up to $15 with no receipt, $50 with recei…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/false-advertising/tofurky-protein-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "tofurky",
+    "4",
+    "6m",
+    "protein",
+    "15",
+    "receipt"
    ]
   },
   {
@@ -10839,6 +10972,35 @@
    ]
   },
   {
+   "id": "oca-attractive-gems-jewelers-california-credit-line-settlement",
+   "title": "Attractive Gems Jewelers $500K California Credit Line Settlement",
+   "summary": "A pro rata share of $400,000 in restitution for people who bought the A G Jewelers (Attractive Gems) $10,000 store credit line; no claim form announced yet.",
+   "category": "Banking & Credit",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of $400,000 in restitution for people who bought the A G Jewelers (Attractive Gems) $10,000 store credit line",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/attractive-gems-jewelers-california-credit-line-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "attractive",
+    "gem",
+    "jeweler",
+    "500k",
+    "california",
+    "credit",
+    "line"
+   ]
+  },
+  {
    "id": "oca-baby-brezza-superfast-sterilizer-dryer-recall",
    "title": "Baby Brezza Sterilizer Dryer Recall — 29,000 Units, Free Replacement",
    "summary": "",
@@ -11684,6 +11846,32 @@
     "800",
     "free",
     "replacement"
+   ]
+  },
+  {
+   "id": "oca-edward-jones-gender-pay-class-action-settlement",
+   "title": "Edward Jones $22.75M Gender Pay Settlement — Automatic Payment",
+   "summary": "At least $200, about $2,700 on average, paid automatically to women in Edward Jones home office grade 7–15 roles from Aug. 2021 to Sept. 2026.",
+   "category": "Employment",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "At least $200, about $2,700 on average, paid automatically to women in Edward Jones home office grade 7–15 roles from Aug. 2021 to Sept. 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/employment-law/edward-jones-gender-pay-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "edward",
+    "jone",
+    "22",
+    "75m",
+    "gender",
+    "pay"
    ]
   },
   {
@@ -13240,6 +13428,65 @@
    ]
   },
   {
+   "id": "oca-select-portfolio-servicing-california-attorney-general-settlement",
+   "title": "Select Portfolio Servicing $4.6M California Mortgage Settlement — Automatic Payment",
+   "summary": "Automatic restitution from a $3 million fund for California SPS borrowers identified in the Attorney General’s investigation of COVID-era forbearance and loan modification handling.",
+   "category": "Banking & Credit",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Automatic restitution from a $3 million fund for California SPS borrowers identified in the Attorney General’s investigation of COVID-era forbearance and loan…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/select-portfolio-servicing-california-attorney-general-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "select",
+    "portfolio",
+    "servicing",
+    "4",
+    "6m",
+    "california",
+    "mortgage"
+   ]
+  },
+  {
+   "id": "oca-servicelink-california-wage-paga-class-action-settlement",
+   "title": "ServiceLink $1.26M California Wage & PAGA Settlement — Paid Automatically",
+   "summary": "Automatic payments from a $1,260,000 fund, split by workweeks, for non-exempt hourly employees who worked for ServiceLink in California between September 19, 2020 and November 26, 2025. No claim form; final approval hearing December 14, 2026.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Automatic payments from a $1,260,000 fund, split by workweeks, for non-exempt hourly employees who worked for ServiceLink in California between September 19, 2…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/servicelink-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "servicelink",
+    "1",
+    "26m",
+    "california",
+    "wage",
+    "paga",
+    "paid",
+    "automatically"
+   ]
+  },
+  {
    "id": "oca-sharper-image-tabletop-fire-pit-recall",
    "title": "Sharper Image Fire Pit Recall — Full Refund",
    "summary": "",
@@ -13498,6 +13745,33 @@
     "blood",
     "testing",
     "service"
+   ]
+  },
+  {
+   "id": "oca-transamerica-handorf-cost-of-insurance-class-action-settlement",
+   "title": "Transamerica $57M Universal Life COI Settlement — $200 Minimum, Automatic",
+   "summary": "Automatic payments from a $57,000,000 fund, at least $200 per policy, for owners and former owners of Transamerica universal life policies that received the 2022/23 monthly deduction rate increases. No claim form; final approval ruling pending.",
+   "category": "Insurance",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Automatic payments from a $57,000,000 fund, at least $200 per policy, for owners and former owners of Transamerica universal life policies that received the 20…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/transamerica-handorf-cost-of-insurance-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "keywords": [
+    "transamerica",
+    "57m",
+    "universal",
+    "life",
+    "coi",
+    "200",
+    "minimum"
    ]
   },
   {
