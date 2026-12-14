@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T01:13:33.415Z",
+ "generated_at": "2026-12-14T00:59:43.864Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 509,
+ "count": 510,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -13425,6 +13425,35 @@
     "est",
     "75",
     "yet"
+   ]
+  },
+  {
+   "id": "oca-san-francisco-hilton-banquet-service-charge-class-action-settlement",
+   "title": "San Francisco Hilton $12M Banquet Service Charge Settlement — Automatic Payment",
+   "summary": "Banquet servers and bussers at the San Francisco Union Square Hilton share $12 million automatically, by service charges received; final approval granted Aug. 14, 2026.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Banquet servers and bussers at the San Francisco Union Square Hilton share $12 million automatically, by service charges received",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/san-francisco-hilton-banquet-service-charge-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "keywords": [
+    "san",
+    "francisco",
+    "hilton",
+    "12m",
+    "banquet",
+    "service",
+    "charge"
    ]
   },
   {
