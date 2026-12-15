@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T00:59:43.864Z",
+ "generated_at": "2026-12-15T06:42:52.947Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 510,
+ "count": 518,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1586,32 +1586,6 @@
    ]
   },
   {
-   "id": "oca-becton-dickinson-sec-fair-fund",
-   "title": "Becton Dickinson $175M SEC Fair Fund (BDX)",
-   "summary": "A share of the SEC's $175,000,000 Becton Fair Fund for investors who bought BDX common stock between February 5, 2019 and February 5, 2020.",
-   "category": "Securities",
-   "states": [],
-   "deadline": "2026-12-13",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "A share of the SEC's $175,000,000 Becton Fair Fund for investors who bought BDX common stock between February 5, 2019 and February 5, 2020.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/becton-dickinson-sec-fair-fund.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-09-30",
-   "first_seen": "2026-09-30",
-   "keywords": [
-    "becton",
-    "dickinson",
-    "175m",
-    "sec",
-    "fair",
-    "bdx"
-   ]
-  },
-  {
    "id": "oca-cbot-wheat-futures-class-action-settlement",
    "title": "$10M CBOT Wheat Futures Settlement — Cargill & The Andersons",
    "summary": "A pro rata share of $10 million for traders in December 2017 and March 2018 CBOT wheat futures and options who closed positions Nov. 30–Dec. 14, 2017.",
@@ -2469,14 +2443,14 @@
   {
    "id": "oca-exabeam-stockholder-class-action-settlement",
    "title": "Exabeam $7M Stockholder Settlement — Paid Automatically",
-   "summary": "A pro rata share of $7 million cash plus contingent equity units for holders whose Exabeam common shares were cancelled for nothing in the 2024 LogRhythm merger.",
+   "summary": "A pro rata share of $7 million cash, equity units dropped, for holders whose Exabeam common shares were cancelled for nothing in the 2024 LogRhythm merger.",
    "category": "Securities",
    "states": [],
    "deadline": "2026-12-17",
    "deadline_type": "claim",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "A pro rata share of $7 million cash plus contingent equity units for holders whose Exabeam common shares were cancelled for nothing in the 2024 LogRhythm merge…",
+   "payout": "A pro rata share of $7 million cash, equity units dropped, for holders whose Exabeam common shares were cancelled for nothing in the 2024 LogRhythm merger.",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/securities/exabeam-stockholder-class-action-settlement.php",
    "source": "openclassactions",
@@ -4779,6 +4753,34 @@
    ]
   },
   {
+   "id": "oca-pacific-parks-landscaping-california-wage-paga-class-action-settlement",
+   "title": "Pacific Parks Landscaping $630K Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $630,000, split by workweeks, for non-exempt hourly Pacific Parks Landscaping employees in California from April 16, 2020 through January 30, 2026. No claim form; January 6, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-06",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $630,000, split by workweeks, for non-exempt hourly Pacific Parks Landscaping employees in California from April 16, 2020 through January…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/pacific-parks-landscaping-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "keywords": [
+    "pacific",
+    "park",
+    "landscaping",
+    "630k",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-wilcac-life-insurance-lapse-notice-class-action-settlement",
    "title": "Wilcac Life $21M Lapse-Notice Settlement — California Life Insurance Policies",
    "summary": "A pro rata share of a $21 million fund, capped at 70% of the death benefit, for beneficiaries of a California life insurance policy that lapsed for nonpayment between January 1, 2013 and July 31, 2026 without the grace period and lapse notice California Insurance Code sections 10113.71 and 10113.72 require. Where the insured is still living there is no cash — the owner may instead reinstate the policy without new underwriting by paying 90% of the unpaid premiums plus three months forward. The Notice ID and Confirmation Code from the mailed postcard are needed to reach the form.",
@@ -4918,6 +4920,35 @@
     "28m",
     "unused",
     "vacation"
+   ]
+  },
+  {
+   "id": "oca-credit-suisse-vtb-mozambique-bond-sec-fair-fund",
+   "title": "Credit Suisse $105.5M Mozambique Bond SEC Fair Fund — Claims Not Open Yet",
+   "summary": "A share of a $105.5 million SEC Fair Fund for buyers of the Mozambique 10.5% notes (XS1391003529 / XS1391003446), Apr. 1 to May 2, 2016 · plan proposed, comments due Jan. 7, 2027 · no claim form yet",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-01-07",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A share of a $105.5 million SEC Fair Fund for buyers of the Mozambique 10.5% notes (XS1391003529 / XS1391003446), Apr. 1 to May 2, 2016",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/credit-suisse-vtb-mozambique-bond-sec-fair-fund.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "keywords": [
+    "credit",
+    "suisse",
+    "105",
+    "5m",
+    "mozambique",
+    "bond",
+    "sec",
+    "fair",
+    "yet"
    ]
   },
   {
@@ -8272,6 +8303,32 @@
    ]
   },
   {
+   "id": "oca-fried-frank-data-breach-settlement",
+   "title": "Fried Frank Data Breach Settlement — Cash or Up to $2,500",
+   "summary": "People notified of the October 2025 Fried Frank law firm breach can claim a pro rata cash payment or up to $2,500 in losses, plus a year of credit monitoring.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-10",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "People notified of the October 2025 Fried Frank law firm breach can claim a pro rata cash payment or up to $2,500 in losses, plus a year of credit monitoring.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/fried-frank-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "keywords": [
+    "fried",
+    "frank",
+    "data",
+    "breach",
+    "2",
+    "500"
+   ]
+  },
+  {
    "id": "oca-north-memorial-health-pixel-privacy-settlement",
    "title": "North Memorial Health Pixel Privacy Settlement — $21 for MyChart Users",
    "summary": "A $21 payment and/or a year of privacy monitoring for North Memorial MyChart users who logged in from 2017 to April 2026.",
@@ -8805,6 +8862,33 @@
    ]
   },
   {
+   "id": "oca-wear-howell-data-breach-settlement",
+   "title": "Wear Howell Data Breach Settlement — $50 or Up to $4,000",
+   "summary": "People notified of the February 2025 Wear, Howell, Strickland, Quinn & Law breach can claim $50 or up to $4,000 in losses, plus two years of credit monitoring.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-24",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "People notified of the February 2025 Wear, Howell, Strickland, Quinn & Law breach can claim $50 or up to $4,000 in losses, plus two years of credit monitoring.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/wear-howell-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "keywords": [
+    "wear",
+    "howell",
+    "data",
+    "breach",
+    "50",
+    "4",
+    "000"
+   ]
+  },
+  {
    "id": "oca-elanco-advantix-pet-flea-tick-antitrust-settlement-news",
    "title": "Petco, PetSmart & Chewy Flea & Tick Settlement (Elanco $9.275M) — $10 per Purchase",
    "summary": "$10 per purchase of Elanco imidacloprid flea and tick topicals such as K9 Advantix II and Advantage II from Chewy, Petco, PetSmart, PetMed Express or Petsense (Jan 1, 2016 – Sept 17, 2026); up to $40 per household with no receipts. The claim form opens by January 8, 2027; claims are due February 25, 2027.",
@@ -9032,6 +9116,35 @@
    ]
   },
   {
+   "id": "oca-community-counseling-bristol-county-data-breach-settlement",
+   "title": "Community Counseling of Bristol County Data Breach Settlement — $45 or Up to $3,750",
+   "summary": "People affected by the May 2024 cyberattack on Community Counseling of Bristol County can claim $45 or up to $3,750 in losses, plus three years of monitoring.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-03",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "People affected by the May 2024 cyberattack on Community Counseling of Bristol County can claim $45 or up to $3,750 in losses, plus three years of monitoring.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/community-counseling-bristol-county-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "keywords": [
+    "community",
+    "counseling",
+    "bristol",
+    "county",
+    "data",
+    "breach",
+    "45",
+    "3",
+    "750"
+   ]
+  },
+  {
    "id": "oca-generic-drugs-state-ag-consumer-settlement",
    "title": "State Attorneys General Generic Drug Consumer Settlement ($96.5M)",
    "summary": "A pro rata share of about $96.5 million recovered by 48 state attorneys general from Apotex, Heritage, Lannett, Bausch and Glenmark, for consumers who bought covered generic drugs from 2009 to 2019.",
@@ -9250,6 +9363,38 @@
     "40",
     "4",
     "000"
+   ]
+  },
+  {
+   "id": "oca-liberty-mutual-safeco-texas-depreciation-class-action-settlement",
+   "title": "Liberty Mutual & Safeco Texas Depreciation Settlement — 51.5% Back Plus Interest",
+   "summary": "Texas Liberty Mutual and Safeco policyholders with structural claims from May 2020 to May 2025 can claim 51.5% of withheld labor depreciation plus interest.",
+   "category": "Insurance",
+   "states": [
+    "TX"
+   ],
+   "deadline": "2027-03-17",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/liberty-mutual-safeco-texas-depreciation-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "keywords": [
+    "liberty",
+    "mutual",
+    "safeco",
+    "texa",
+    "depreciation",
+    "51",
+    "5",
+    "back",
+    "plus",
+    "interest"
    ]
   },
   {
@@ -9776,6 +9921,34 @@
    ]
   },
   {
+   "id": "oca-gkn-aerospace-garden-grove-evacuation-claims-program",
+   "title": "GKN Garden Grove Evacuation Claims Program — Up to $100M",
+   "summary": "Lodging, meals, transportation, lost wages, business losses and a flat $500 per household for those in the May 21–26, 2026 Garden Grove mandatory evacuation zone. ID, residency and evacuation proof required.",
+   "category": "Environmental",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-04-19",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Lodging, meals, transportation, lost wages, business losses and a flat $500 per household for those in the May 21–26, 2026 Garden Grove mandatory evacuation zo…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/gkn-aerospace-garden-grove-evacuation-claims-program.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "keywords": [
+    "gkn",
+    "garden",
+    "grove",
+    "evacuation",
+    "program",
+    "100m"
+   ]
+  },
+  {
    "id": "oca-oregon-tax-foreclosure-surplus-proceeds-class-action-settlement",
    "title": "Oregon Tax Foreclosure Surplus Settlements — Josephine, Klamath and 6 More Counties",
    "summary": "Surplus proceeds for former owners, lienholders and heirs of property taken for unpaid taxes in eight Oregon counties · Lane County February 22, 2027; Clatsop, Deschutes, Douglas, Tillamook and Union March 23, 2027; Josephine and Klamath April 22, 2027.",
@@ -10174,6 +10347,33 @@
     "coffee",
     "maker",
     "descaling"
+   ]
+  },
+  {
+   "id": "oca-hc-concrete-workers-compensation-deduction-class-action-settlement",
+   "title": "HC Concrete $1.2M Workers’ Comp Deduction Settlement",
+   "summary": "Hourly HC Concrete construction workers paid as contractors who had workers’ comp premiums taken from their pay since April 2019 can claim from a $1.2M fund.",
+   "category": "Employment",
+   "states": [],
+   "deadline": "2027-10-01",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Hourly HC Concrete construction workers paid as contractors who had workers’ comp premiums taken from their pay since April 2019 can claim from a $1.2M fund.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/hc-concrete-workers-compensation-deduction-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "keywords": [
+    "hc",
+    "concrete",
+    "1",
+    "2m",
+    "worker",
+    "comp",
+    "deduction"
    ]
   },
   {
@@ -10863,6 +11063,33 @@
     "pilot",
     "military",
     "leave"
+   ]
+  },
+  {
+   "id": "oca-aldi-australia-unpaid-work-class-action-settlement",
+   "title": "ALDI Australia $55.2M AUD Unpaid Work Settlement",
+   "summary": "Store and warehouse workers covered by ALDI enterprise agreements from 2017 to 2023 share about $55.2 million AUD in total remediation, calculated from ALDI records; former staff must register through an invitation-only portal.",
+   "category": "Employment",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Store and warehouse workers covered by ALDI enterprise agreements from 2017 to 2023 share about $55.2 million AUD in total remediation, calculated from ALDI re…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/employment-law/aldi-australia-unpaid-work-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "keywords": [
+    "aldi",
+    "australia",
+    "55",
+    "2m",
+    "aud",
+    "unpaid",
+    "work"
    ]
   },
   {
