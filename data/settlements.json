@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T04:21:56.465Z",
+ "generated_at": "2026-12-16T19:29:02.413Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 521,
+ "count": 544,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -810,36 +810,6 @@
    ]
   },
   {
-   "id": "oca-essex-property-trust-california-security-deposit-class-action-settlement",
-   "title": "Essex Property Trust $19.25M California Security Deposit Settlement",
-   "summary": "Pro rata cash for former Essex tenants in California with deposit deductions since Sept. 27, 2018, plus $8.7M in automatic move-out debt forgiveness · preliminary approval hearing Nov. 13, 2026 · claim deadline not set",
-   "category": "Fees & Billing",
-   "states": [
-    "CA"
-   ],
-   "deadline": "2026-11-13",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "Pro rata cash for former Essex tenants in California with deposit deductions since Sept. 27, 2018, plus $8.7M in automatic move-out debt forgiveness",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/real-estate/essex-property-trust-california-security-deposit-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-02",
-   "first_seen": "2026-11-02",
-   "keywords": [
-    "essex",
-    "property",
-    "trust",
-    "19",
-    "25m",
-    "california",
-    "security",
-    "deposit"
-   ]
-  },
-  {
    "id": "oca-jimmy-johns-sandwich-sc-washington-job-postings-class-action-settlement",
    "title": "Jimmy John’s (Sandwich SC) Washington Job Postings Settlement — Est. $393, Automatic Payment",
    "summary": "",
@@ -1633,33 +1603,6 @@
    ]
   },
   {
-   "id": "oca-al-piemonte-nissan-tcpa-class-action-settlement",
-   "title": "Al Piemonte Nissan TCPA Settlement: $100 Voucher or $20 Cash",
-   "summary": "A $100 voucher or $20 cash for people on the Do Not Call Registry who got more than one marketing text or call from the dealership in 12 months.",
-   "category": "Other",
-   "states": [],
-   "deadline": "2026-12-15",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A $100 voucher or $20 cash for people on the Do Not Call Registry who got more than one marketing text or call from the dealership in 12 months.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/tcpa/al-piemonte-nissan-tcpa-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-27",
-   "first_seen": "2026-10-27",
-   "keywords": [
-    "al",
-    "piemonte",
-    "nissan",
-    "tcpa",
-    "100",
-    "voucher",
-    "20"
-   ]
-  },
-  {
    "id": "oca-caliber-collision-401k-forfeiture-class-action-settlement",
    "title": "Caliber Collision $750K 401(k) Forfeiture Settlement — Automatic",
    "summary": "Automatic payments, no claim form and no opt-out, from a $750,000 fund for Caliber Collision 401(k) participants from September 2019 to September 2026.",
@@ -1687,91 +1630,50 @@
    ]
   },
   {
-   "id": "oca-florence-bank-overdraft-nsf-fee-settlement",
-   "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement",
-   "summary": "Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024)",
-   "category": "Banking & Credit",
-   "states": [],
-   "deadline": "2026-12-15",
-   "deadline_type": "automatic",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-30",
-   "first_seen": "2026-10-30",
-   "keywords": [
-    "florence",
-    "bank",
-    "390",
-    "881",
-    "overdraft",
-    "nsf",
-    "fee"
-   ]
-  },
-  {
-   "id": "oca-kimco-staffing-data-breach-settlement",
-   "title": "Kimco Staffing Data Breach Settlement — Up to $5,000 Plus $50 in CA",
-   "summary": "Up to $5,000 in documented losses, a pro rata cash share and two years of credit monitoring, plus $50 for California residents, after the June 2023 incident.",
-   "category": "Other",
+   "id": "ca-settlements-kimco-staffing-data-breach",
+   "title": "Kimco Staffing - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your personal information was exposed in the June 2023 Kimco Staffing data breach.",
+   "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-15",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $5,000 in documented losses, a pro rata cash share and two years of credit monitoring, plus $50 for California residents, after the June 2023 incident.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Up to $5,000",
    "claim_url": "https://kimcodatasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/kimco-staffing-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#kimco-staffing-data-breach"
-   ],
-   "added": "2026-10-02",
-   "first_seen": "2026-10-02",
+   "info_url": "https://www.classaction.org/settlements#kimco-staffing-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-16",
    "keywords": [
     "kimco",
     "staffing",
     "data",
-    "breach",
-    "5",
-    "000",
-    "plus",
-    "50",
-    "ca"
+    "breach"
    ]
   },
   {
-   "id": "oca-simplilearn-vppa-video-privacy-class-action-settlement",
-   "title": "Simplilearn $3M Video Privacy Settlement — Equal Share, Claim by Dec. 15",
-   "summary": "An equal share of a $3 million fund for U.S. Simplilearn account holders who watched a pre-recorded video on the website or app from February 26, 2023 to September 16, 2026.",
-   "category": "Other",
+   "id": "ca-settlements-simplilearn-data-privacy",
+   "title": "Simplilearn - Data Privacy Class Action Settlement",
+   "summary": "You may be included in this settlement if you accessed or used the Simplilearn platform between February 26, 2023 and September 16, 2026.",
+   "category": "Data Privacy",
    "states": [],
    "deadline": "2026-12-15",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share of a $3 million fund for U.S.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://simplilearnprivacysettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/vppa/simplilearn-vppa-video-privacy-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#simplilearn-data-privacy"
-   ],
-   "added": "2026-10-22",
-   "first_seen": "2026-10-22",
+   "info_url": "https://www.classaction.org/settlements#simplilearn-data-privacy",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-16",
    "keywords": [
     "simplilearn",
-    "3m",
-    "video",
-    "privacy",
-    "equal",
-    "share",
-    "dec",
-    "15"
+    "data",
+    "privacy"
    ]
   },
   {
@@ -2935,6 +2837,31 @@
     "99",
     "voucher",
     "service"
+   ]
+  },
+  {
+   "id": "oca-lhc-group-tobacco-surcharge-erisa-class-action-settlement",
+   "title": "LHC Group $800K Tobacco Surcharge ERISA Settlement — Automatic Payment",
+   "summary": "An automatic share of $800,000, in proportion to net tobacco surcharges paid, for LHC Group Benefits Plan participants and beneficiaries who paid a tobacco or nicotine surcharge from March 3, 2019 through the September 2026 preliminary approval order and were not fully reimbursed. No claim form and no opt-out; December 24, 2026 is the objection date.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": "2026-12-24",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $800,000, in proportion to net tobacco surcharges paid, for LHC Group Benefits Plan participants and beneficiaries who paid a tobacco or…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/lhc-group-tobacco-surcharge-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "lhc",
+    "800k",
+    "tobacco",
+    "surcharge",
+    "erisa"
    ]
   },
   {
@@ -4144,6 +4071,33 @@
    ]
   },
   {
+   "id": "oca-thistle-health-new-jersey-overtime-misclassification-settlement",
+   "title": "Thistle Health $430K New Jersey Overtime Settlement — Automatic Payment",
+   "summary": "An automatic $10 base payment plus a pro rata share of $430,000, by shifts and hours worked, for workers employed as independent contractors at Thistle Health’s Burlington, New Jersey production facility from October 17, 2022 through March 31, 2025. No claim form; January 4, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "NJ"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic $10 base payment plus a pro rata share of $430,000, by shifts and hours worked, for workers employed as independent contractors at Thistle Health’…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/thistle-health-new-jersey-overtime-misclassification-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "thistle",
+    "health",
+    "430k",
+    "jersey",
+    "overtime"
+   ]
+  },
+  {
    "id": "oca-veryable-illinois-attorney-general-misclassification-settlement",
    "title": "Veryable $320K Illinois Overtime Settlement — Late Claims Open",
    "summary": "A set share of $320,000 in unpaid overtime for the 874 Illinois workers named in the Attorney General’s consent decree with the Veryable app.",
@@ -4168,6 +4122,33 @@
     "illinois",
     "overtime",
     "late"
+   ]
+  },
+  {
+   "id": "oca-huntington-hospitality-financial-data-breach-settlement",
+   "title": "Huntington Hospitality Data Breach Settlement — $50 or Up to $4,500",
+   "summary": "$50 cash or up to $4,500 in documented losses plus two years of credit monitoring for people notified of Huntington Hospitality Financial’s December 2024 data incident.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-01-05",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$50 cash or up to $4,500 in documented losses plus two years of credit monitoring for people notified of Huntington Hospitality Financial’s December 2024 data…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/huntington-hospitality-financial-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "huntington",
+    "hospitality",
+    "data",
+    "breach",
+    "50",
+    "4",
+    "500"
    ]
   },
   {
@@ -6164,6 +6145,35 @@
    ]
   },
   {
+   "id": "oca-masala-art-dc-restaurant-wage-overtime-class-action-settlement",
+   "title": "Masala Art $50K DC Restaurant Wage & Overtime Settlement — Automatic Payment",
+   "summary": "An automatic share of $50,000, estimated at $10.23 per week worked, for non-exempt employees of Masala Art – Waterfront and Masala Art – Tenleytown in Washington, DC from August 31, 2016 through March 25, 2024. No claim form; January 23, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "DC"
+   ],
+   "deadline": "2027-01-23",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $50,000, estimated at $10.23 per week worked, for non-exempt employees of Masala Art – Waterfront and Masala Art – Tenleytown in Washingt…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/masala-art-dc-restaurant-wage-overtime-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "masala",
+    "art",
+    "50k",
+    "dc",
+    "restaurant",
+    "wage",
+    "overtime"
+   ]
+  },
+  {
    "id": "ca-settlements-surge-labs-employee-wages",
    "title": "Surge Labs - Employee Wages Class Action Settlement",
    "summary": "You may be included in this settlement if you worked for Surge Labs as a data annotator and were classified as an independent contractor.",
@@ -6371,6 +6381,31 @@
     "average",
     "consolidated",
     "york"
+   ]
+  },
+  {
+   "id": "oca-newcloud-contract-diagnostics-contract-review-class-action-settlement",
+   "title": "Contract Diagnostics $1.1M Contract Review Settlement — Automatic Payment",
+   "summary": "An automatic pro rata share of $1.1 million, based on the amount paid, for people who paid NewCloud Medical (Contract Diagnostics) for contract or partnership reviews from Feb. 6, 2024 to Sept. 9, 2026. No claim form; January 25, 2027 is the opt-out date.",
+   "category": "Fees & Billing",
+   "states": [],
+   "deadline": "2027-01-25",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic pro rata share of $1.1 million, based on the amount paid, for people who paid NewCloud Medical (Contract Diagnostics) for contract or partnership…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/newcloud-contract-diagnostics-contract-review-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "contract",
+    "diagnostic",
+    "1",
+    "1m",
+    "review"
    ]
   },
   {
@@ -6831,6 +6866,35 @@
    ]
   },
   {
+   "id": "oca-multi-craft-contractors-missouri-wage-overtime-settlement",
+   "title": "Multi-Craft Contractors $350K Missouri Overtime Settlement — FLSA Consent Form",
+   "summary": "Hourly Multi-Craft Contractors employees in the Springfield, Missouri Electrical and Mechanical divisions, Aug. 5, 2022 to March 1, 2026, share up to $350,000 by hours worked: 25% automatic, 75% only with an FLSA Consent Form due Jan. 27, 2027.",
+   "category": "Employment",
+   "states": [
+    "MO"
+   ],
+   "deadline": "2027-01-27",
+   "deadline_type": "opt_out",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Hourly Multi-Craft Contractors employees in the Springfield, Missouri Electrical and Mechanical divisions, Aug. 5, 2022 to March 1, 2026, share up to $350,000…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/multi-craft-contractors-missouri-wage-overtime-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "multicraft",
+    "contractor",
+    "350k",
+    "missouri",
+    "overtime",
+    "flsa",
+    "consent"
+   ]
+  },
+  {
    "id": "oca-pohns-pediatric-ent-data-breach-settlement",
    "title": "POHNS Pediatric ENT Data Breach Settlement — $25 or Up to $2,000",
    "summary": "An estimated $25, or up to $2,000 in documented losses, plus medical or minor identity monitoring, for people in the February 2025 POHNS cyberattack.",
@@ -7185,6 +7249,37 @@
    ]
   },
   {
+   "id": "oca-cb-pacific-washington-job-postings-class-action-settlement",
+   "title": "CB Pacific $250K Washington Job Postings Settlement — Est. $1,062, Automatic",
+   "summary": "An equal share of a $250,000 fund, estimated at $1,061.83, paid automatically to people who applied to CB Pacific or FFI Holdings III jobs in Washington from January 1, 2023 through July 26, 2025 whose postings omitted pay or benefits. No claim form; February 1, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An equal share of a $250,000 fund, estimated at $1,061.83, paid automatically to people who applied to CB Pacific or FFI Holdings III jobs in Washington from J…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/cb-pacific-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "cb",
+    "pacific",
+    "250k",
+    "washington",
+    "job",
+    "posting",
+    "est",
+    "1",
+    "062"
+   ]
+  },
+  {
    "id": "oca-johnson-controls-data-breach-settlement",
    "title": "Johnson Controls $5.475M Data Breach Settlement — Est. $50 or Up to $5,000",
    "summary": "An estimated $50, or up to $5,000 in documented losses, plus two years of credit monitoring, for people notified of the 2023 Johnson Controls data incident.",
@@ -7240,6 +7335,35 @@
     "management",
     "25",
     "fdcpa"
+   ]
+  },
+  {
+   "id": "oca-plan-benefit-services-contractors-trust-erisa-class-action-settlement",
+   "title": "Plan Benefit Services $8.75M Contractors Trust ERISA Fee Settlement — Automatic Payment",
+   "summary": "An automatic share of $8.75 million, split by months of participation, for participants and beneficiaries of employer plans that provided benefits through the Contractors Plan Trust (July 6, 2011 to June 30, 2026) or the Contractors and Employees Retirement Trust (August 31, 2014 to June 30, 2026). No claim form; February 1, 2027 is the opt-out and objection date.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": "2027-02-01",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $8.75 million, split by months of participation, for participants and beneficiaries of employer plans that provided benefits through the…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/plan-benefit-services-contractors-trust-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "plan",
+    "benefit",
+    "service",
+    "8",
+    "75m",
+    "contractor",
+    "trust",
+    "erisa",
+    "fee"
    ]
   },
   {
@@ -7376,6 +7500,35 @@
    ]
   },
   {
+   "id": "oca-elite-diners-california-restaurant-wage-paga-class-action-settlement",
+   "title": "Elite Diners $675K California Restaurant Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $675,000, split by work weeks, for hourly non-exempt restaurant employees of Elite Diners and four related companies in California from January 1, 2016 through December 31, 2024. No claim form; February 2, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-02",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $675,000, split by work weeks, for hourly non-exempt restaurant employees of Elite Diners and four related companies in California from J…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/elite-diners-california-restaurant-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "elite",
+    "diner",
+    "675k",
+    "california",
+    "restaurant",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-methodist-homes-alabama-data-breach-settlement",
    "title": "Methodist Homes of Alabama Data Breach Settlement — $52.50 or Up to $5,000",
    "summary": "A $52.50 cash payment with no documents, or up to $3,500 and $5,000 in documented losses, plus credit monitoring, for people notified of the 2024 and 2025 Methodist Homes data incidents.",
@@ -7402,6 +7555,35 @@
     "50",
     "5",
     "000"
+   ]
+  },
+  {
+   "id": "oca-nintex-washington-job-postings-class-action-settlement",
+   "title": "Nintex $5M Washington Job Postings Settlement — Est. $892, Automatic",
+   "summary": "An equal share of a $5,000,000 fund, estimated at $891.92, paid automatically to people who applied to Nintex USA jobs in Washington from January 1, 2023 through July 26, 2025 whose postings omitted pay and benefits. No claim form; February 2, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": "2027-02-02",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An equal share of a $5,000,000 fund, estimated at $891.92, paid automatically to people who applied to Nintex USA jobs in Washington from January 1, 2023 throu…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/nintex-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "nintex",
+    "5m",
+    "washington",
+    "job",
+    "posting",
+    "est",
+    "892"
    ]
   },
   {
@@ -8199,6 +8381,65 @@
    ]
   },
   {
+   "id": "oca-essex-property-trust-california-security-deposit-class-action-settlement",
+   "title": "Essex Property Trust $19.25M California Security Deposit Settlement",
+   "summary": "Pro rata cash for former Essex tenants in California with deposit deductions since Sept. 27, 2018, plus $8.7M in automatic move-out debt forgiveness · CPT ID and Passcode from the notice to file online",
+   "category": "Fees & Billing",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-12",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Pro rata cash for former Essex tenants in California with deposit deductions since Sept. 27, 2018, plus $8.7M in automatic move-out debt forgiveness",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/essex-property-trust-california-security-deposit-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-11-02",
+   "first_seen": "2026-11-02",
+   "keywords": [
+    "essex",
+    "property",
+    "trust",
+    "19",
+    "25m",
+    "california",
+    "security",
+    "deposit"
+   ]
+  },
+  {
+   "id": "oca-krave-kratom-7-oh-class-action-settlement",
+   "title": "Krave Kratom & 7-OH Settlement — $50 With No Receipt or Up to $1,000",
+   "summary": "$50 per household on a sworn statement, or up to $1,000 with receipts, for U.S. buyers of Krave, Se7en or Krave Hydroxy kratom or 7-OH products.",
+   "category": "Consumer Products",
+   "states": [
+    "OH"
+   ],
+   "deadline": "2027-02-12",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$50 per household on a sworn statement, or up to $1,000 with receipts, for U.S. buyers of Krave, Se7en or Krave Hydroxy kratom or 7-OH products.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/false-advertising/krave-kratom-7-oh-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "krave",
+    "kratom",
+    "7oh",
+    "50",
+    "receipt",
+    "1",
+    "000"
+   ]
+  },
+  {
    "id": "oca-oceanfirst-bank-overdraft-fees-class-action-settlement",
    "title": "OceanFirst Bank $842K Overdraft Fee Settlement — Automatic Payments",
    "summary": "Automatic pro rata account credits or checks for OceanFirst Bank customers charged certain overdraft and sustained overdraft fees from 2018 to 2026.",
@@ -8279,6 +8520,39 @@
    ]
   },
   {
+   "id": "oca-aecon-washington-job-postings-class-action-settlement",
+   "title": "Aecon $1.63M–$2.5M WA Job Postings Settlement — Est. $1,693.04",
+   "summary": "An equal share, estimated at $1,693.04 (capped at $5,000), for people who applied to Aecon Pacific Northwest jobs in Washington whose postings left out the pay range (Jan 2023 – July 2025).",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": "2027-02-16",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An equal share, estimated at $1,693.04 (capped at $5,000), for people who applied to Aecon Pacific Northwest jobs in Washington whose postings left out the pay…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/aecon-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "aecon",
+    "1",
+    "63m",
+    "2",
+    "5m",
+    "wa",
+    "job",
+    "posting",
+    "est",
+    "693",
+    "04"
+   ]
+  },
+  {
    "id": "oca-buyalerts-tcpa-text-message-class-action-settlement",
    "title": "BuyAlerts Text Message Settlement — Up to $42.16",
    "summary": "Up to $42.16 for people who kept getting BuyAlerts marketing texts after replying “stop” or while on the Do Not Call Registry.",
@@ -8333,6 +8607,35 @@
     "5",
     "000",
     "lp"
+   ]
+  },
+  {
+   "id": "oca-meriel-marina-bay-quincy-tenant-class-action-settlement",
+   "title": "Meriel Marina Bay $1.25M Quincy Tenant Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.25 million, about $121 per month of tenancy, for tenants under a written lease at the Meriel Marina Bay apartments in Quincy, Massachusetts from November 1, 2022 through September 30, 2024. No claim form and no opt-out; February 16, 2027 is the objection date.",
+   "category": "Fees & Billing",
+   "states": [
+    "MA"
+   ],
+   "deadline": "2027-02-16",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.25 million, about $121 per month of tenancy, for tenants under a written lease at the Meriel Marina Bay apartments in Quincy, Massachu…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/meriel-marina-bay-quincy-tenant-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "meriel",
+    "marina",
+    "bay",
+    "1",
+    "25m",
+    "quincy",
+    "tenant"
    ]
   },
   {
@@ -8447,6 +8750,32 @@
    ]
   },
   {
+   "id": "oca-intelliloan-data-breach-class-action-settlement",
+   "title": "Intelliloan Data Breach Settlement — $65 Cash or Up to $4,000",
+   "summary": "$65 cash or up to $4,000 in documented losses, plus three years of credit monitoring, for people affected by the March 2025 Intelliloan cyberattack.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-17",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$65 cash or up to $4,000 in documented losses, plus three years of credit monitoring, for people affected by the March 2025 Intelliloan cyberattack.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/intelliloan-data-breach-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "intelliloan",
+    "data",
+    "breach",
+    "65",
+    "4",
+    "000"
+   ]
+  },
+  {
    "id": "oca-xarelto-canada-bleeding-settlement-claims-open",
    "title": "Xarelto Canada Bleeding Settlement — $4.5 Million to $5.25 Million CAD",
    "summary": "",
@@ -8472,6 +8801,35 @@
     "million",
     "25",
     "cad"
+   ]
+  },
+  {
+   "id": "oca-buddy-bear-car-wash-auto-renewal-class-action-settlement",
+   "title": "Buddy Bear Car Wash Auto-Renewal Settlement — $4 Voucher or Free Upgrade",
+   "summary": "A $4 voucher for former Buddy Bear Car Wash members who file a claim; current members get a one-month upgrade or $4 off automatically.",
+   "category": "Fees & Billing",
+   "states": [],
+   "deadline": "2027-02-18",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A $4 voucher for former Buddy Bear Car Wash members who file a claim",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/buddy-bear-car-wash-auto-renewal-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "buddy",
+    "bear",
+    "car",
+    "wash",
+    "autorenewal",
+    "4",
+    "voucher",
+    "free",
+    "upgrade"
    ]
   },
   {
@@ -8976,6 +9334,33 @@
    ]
   },
   {
+   "id": "oca-insight-venture-management-data-breach-settlement",
+   "title": "Insight Partners Data Breach Settlement — $45 Cash or Up to $4,000",
+   "summary": "$45 cash or up to $4,000 in documented losses, plus two years of credit monitoring, for people affected by the January 2025 Insight Partners cyberattack.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$45 cash or up to $4,000 in documented losses, plus two years of credit monitoring, for people affected by the January 2025 Insight Partners cyberattack.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/insight-venture-management-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "insight",
+    "partner",
+    "data",
+    "breach",
+    "45",
+    "4",
+    "000"
+   ]
+  },
+  {
    "id": "oca-nyc-third-party-transfer-tpt-round-10-class-action-settlement",
    "title": "NYC Third Party Transfer Settlement — $60M, $25K Minimum",
    "summary": "At least $25,000 per property, up to a pro rata share of lost equity, for former owners, HDFC co-ops and HDFC shareholders of the 64 NYC properties taken in Round 10 of the Third Party Transfer program; ownership documents required.",
@@ -9002,6 +9387,35 @@
     "60m",
     "25k",
     "minimum"
+   ]
+  },
+  {
+   "id": "oca-ontrac-lasership-data-breach-class-action-settlement",
+   "title": "OnTrac (LaserShip) Data Breach Settlement — $45 Cash or Up to $4,000",
+   "summary": "A flat $45 or up to $4,000 in documented losses, plus three years of credit monitoring, for people notified of the April 2025 OnTrac (LaserShip) data incident.",
+   "category": "Data Breach",
+   "states": [
+    "ID"
+   ],
+   "deadline": "2027-03-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A flat $45 or up to $4,000 in documented losses, plus three years of credit monitoring, for people notified of the April 2025 OnTrac (LaserShip) data incident.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/ontrac-lasership-data-breach-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "ontrac",
+    "lasership",
+    "data",
+    "breach",
+    "45",
+    "4",
+    "000"
    ]
   },
   {
@@ -9123,6 +9537,32 @@
    ]
   },
   {
+   "id": "oca-kronick-moskovitz-tiedemann-girard-data-breach-settlement",
+   "title": "Kronick Data Breach Settlement — $25 Cash or Up to $5,000",
+   "summary": "$25 cash, $50 for Californians, or up to $5,000 in documented losses, plus credit monitoring, for people affected by the July 2024 Kronick law firm data incident.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-08",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$25 cash, $50 for Californians, or up to $5,000 in documented losses, plus credit monitoring, for people affected by the July 2024 Kronick law firm data incide…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/kronick-moskovitz-tiedemann-girard-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "kronick",
+    "data",
+    "breach",
+    "25",
+    "5",
+    "000"
+   ]
+  },
+  {
    "id": "oca-generic-drugs-state-ag-consumer-settlement",
    "title": "State Attorneys General Generic Drug Consumer Settlement ($96.5M)",
    "summary": "A pro rata share of about $96.5 million recovered by 48 state attorneys general from Apotex, Heritage, Lannett, Bausch and Glenmark, for consumers who bought covered generic drugs from 2009 to 2019.",
@@ -9233,6 +9673,34 @@
     "est",
     "51",
     "102"
+   ]
+  },
+  {
+   "id": "oca-memorial-hermann-retirement-savings-plan-erisa-class-action-settlement",
+   "title": "Memorial Hermann $1.025M Retirement Plan ERISA Settlement — Automatic Payment, No Opt-Out",
+   "summary": "A pro rata share of $1,025,000 for anyone in the Memorial Hermann Health System Employees’ Retirement Savings Plan from June 4, 2018 through November 4, 2026. No claim form and no opt-out; March 12, 2027 is the objection date.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": "2027-03-12",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A pro rata share of $1,025,000 for anyone in the Memorial Hermann Health System Employees’ Retirement Savings Plan from June 4, 2018 through November 4, 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/memorial-hermann-retirement-savings-plan-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "memorial",
+    "hermann",
+    "1",
+    "025m",
+    "retirement",
+    "plan",
+    "erisa",
+    "optout"
    ]
   },
   {
@@ -9565,6 +10033,36 @@
    ]
   },
   {
+   "id": "oca-caesars-401k-russell-investments-erisa-class-action-settlement",
+   "title": "Caesars 401(k) $14.8M Russell Investments ERISA Settlement — Pending Final Approval",
+   "summary": "A share of a reported $14.8 million settlement for Caesars Entertainment Corporation Savings & Retirement Plan participants and beneficiaries from August 1, 2017 to December 17, 2021; no opt-out, objections by March 26, 2027.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": "2027-03-26",
+   "deadline_type": "claim",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "A share of a reported $14.8 million settlement for Caesars Entertainment Corporation Savings & Retirement Plan participants and beneficiaries from August 1, 20…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/caesars-401k-russell-investments-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "caesar",
+    "401",
+    "14",
+    "8m",
+    "russell",
+    "investment",
+    "erisa",
+    "pending",
+    "final",
+    "approval"
+   ]
+  },
+  {
    "id": "ca-settlements-merrill-lynch-retirement-accounts",
    "title": "Merrill Lynch - Retirement Accounts Class Action Settlement",
    "summary": "If you had a Merrill Edge retirement account any time between December 15, 2016 and March 15, 2020, you may be entitled to a piece of this settlement.",
@@ -9702,6 +10200,33 @@
    ]
   },
   {
+   "id": "oca-rick-case-401k-stable-value-erisa-class-action-settlement",
+   "title": "Rick Case 401(k) $209K Stable Value Fund ERISA Settlement — Automatic Payment",
+   "summary": "A pro rata share of $209,000, by market value adjustment loss, for Rick Case Enterprises 401(k) Plan participants whose MassMutual SAGIC Diversified II Fund money was reduced after the December 2022 recordkeeper change. No claim form; April 1, 2027 is the opt-out and objection date.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": "2027-04-01",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A pro rata share of $209,000, by market value adjustment loss, for Rick Case Enterprises 401(k) Plan participants whose MassMutual SAGIC Diversified II Fund mo…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/rick-case-401k-stable-value-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "rick",
+    "case",
+    "401",
+    "209k",
+    "stable",
+    "value",
+    "erisa"
+   ]
+  },
+  {
    "id": "oca-mindgeek-aylo-120-million-survivor-settlement",
    "title": "MindGeek (Aylo) $120M Survivor Settlement",
    "summary": "An equal share of $120 million for people who were under 18 when abuse content depicting them was viewable on MindGeek websites from 2011 to 2024.",
@@ -9726,6 +10251,34 @@
     "120m",
     "survivor",
     "website"
+   ]
+  },
+  {
+   "id": "oca-iheartmedia-data-breach-settlement",
+   "title": "iHeartMedia $750K Data Breach Settlement — Est. $100 or Up to $5,000",
+   "summary": "An estimated $100 or up to $5,000 in documented losses, plus $100 more for California residents and two years of credit monitoring, for people iHeart notified.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-04-06",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $100 or up to $5,000 in documented losses, plus $100 more for California residents and two years of credit monitoring, for people iHeart notified.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/iheartmedia-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "iheartmedia",
+    "750k",
+    "data",
+    "breach",
+    "est",
+    "100",
+    "5",
+    "000"
    ]
   },
   {
@@ -9755,6 +10308,31 @@
     "airbag",
     "control",
     "unit"
+   ]
+  },
+  {
+   "id": "oca-cognizant-bench-termination-discrimination-class-action",
+   "title": "Cognizant Discrimination Class Action — Claim Form Due April 9, 2027",
+   "summary": "Non-Indian, non-South Asian former Cognizant workers fired from the U.S. bench, 2013–2022, can seek damages after a jury discrimination verdict.",
+   "category": "Employment",
+   "states": [],
+   "deadline": "2027-04-09",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/employment-law/cognizant-bench-termination-discrimination-class-action.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "cognizant",
+    "discrimination",
+    "april",
+    "9",
+    "2027"
    ]
   },
   {
@@ -11956,6 +12534,35 @@
    ]
   },
   {
+   "id": "oca-crystal-chrysler-dealership-california-wage-paga-class-action-settlement",
+   "title": "Crystal Chrysler $437.5K Dealership Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $437,500 for non-exempt employees of Crystal Chrysler Dodge Jeep Ram, Torre Nissan and I-10 Chrysler Dodge Jeep Ram in California from Dec. 13, 2019 to Jan. 11, 2025. Final approval granted; no claim form. OCA estimates the average at about $500 before any withholdings; actual payments vary by person.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $437,500 for non-exempt employees of Crystal Chrysler Dodge Jeep Ram, Torre Nissan and I-10 Chrysler Dodge Jeep Ram in California from De…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/crystal-chrysler-dealership-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "crystal",
+    "chrysler",
+    "437",
+    "5k",
+    "dealership",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-devon-energy-oklahoma-gas-royalty-class-action-settlement",
    "title": "Devon Energy $52.5M Oklahoma Gas Royalty Settlement",
    "summary": "Royalty owners paid by Devon on gas from Oklahoma wells between 2013 and 2025 share a $52.5 million fund automatically; final approval granted September 21, 2026.",
@@ -12273,6 +12880,33 @@
     "military",
     "lending",
     "act"
+   ]
+  },
+  {
+   "id": "oca-florence-bank-overdraft-nsf-fee-settlement",
+   "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement — Automatic Payments",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-10-30",
+   "first_seen": "2026-10-30",
+   "keywords": [
+    "florence",
+    "bank",
+    "390",
+    "881",
+    "overdraft",
+    "nsf",
+    "fee"
    ]
   },
   {
