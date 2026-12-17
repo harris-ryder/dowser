@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T19:29:02.413Z",
+ "generated_at": "2026-12-17T15:50:26.495Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 544,
+ "count": 547,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -838,6 +838,35 @@
     "posting",
     "est",
     "393"
+   ]
+  },
+  {
+   "id": "oca-williams-furnace-california-wage-paga-class-action-settlement",
+   "title": "Williams Furnace $1.4M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.4 million, split by workweeks, for non-exempt employees of Williams Furnace Co. in California from Jan. 24, 2019 to July 22, 2024. No claim form; the opt-out and objection deadline passed Nov. 13, 2026, and the final approval hearing is Feb. 8, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-11-13",
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.4 million, split by workweeks, for non-exempt employees of Williams Furnace Co. in California from Jan. 24, 2019 to July 22, 2024.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/williams-furnace-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "william",
+    "furnace",
+    "1",
+    "4m",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -1700,57 +1729,6 @@
     "center",
     "data",
     "breach"
-   ]
-  },
-  {
-   "id": "oca-hr-block-la-county-tax-data-pixel-settlement",
-   "title": "H&R Block LA County Tax Data Settlement — Up to $70",
-   "summary": "Up to $70 from a $367,540 fund for H&R Block online Do-It-Yourself customers from 2019 to 2022 who used education-credit or HSA forms and received an emailed notice.",
-   "category": "Privacy",
-   "states": [],
-   "deadline": "2026-12-16",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $70 from a $367,540 fund for H&R Block online Do-It-Yourself customers from 2019 to 2022 who used education-credit or HSA forms and received an emailed n…",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/pixel-tracking/hr-block-la-county-tax-data-pixel-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "keywords": [
-    "h&r",
-    "block",
-    "la",
-    "county",
-    "tax",
-    "data",
-    "70"
-   ]
-  },
-  {
-   "id": "oca-national-holdings-stockholder-class-action-settlement",
-   "title": "National Holdings $4.35M Stockholder Settlement",
-   "summary": "About $0.60 a share before fees for stockholders cashed out at $3.25 a share in the February 2021 B. Riley buyout of National Holdings.",
-   "category": "Securities",
-   "states": [],
-   "deadline": "2026-12-16",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "About $0.60 a share before fees for stockholders cashed out at $3.25 a share in the February 2021 B.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/national-holdings-stockholder-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-02",
-   "first_seen": "2026-10-02",
-   "keywords": [
-    "national",
-    "4",
-    "35m",
-    "stockholder"
    ]
   },
   {
@@ -3947,6 +3925,36 @@
    ]
   },
   {
+   "id": "oca-jacobs-farm-del-cabo-california-wage-paga-class-action-settlement",
+   "title": "Jacobs Farm/Del Cabo $400K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $400,000, split by workweeks, for hourly non-exempt employees who worked at Jacobs Farm/Del Cabo’s Vernon, California location from February 28, 2018 through October 15, 2026. No claim form; January 4, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $400,000, split by workweeks, for hourly non-exempt employees who worked at Jacobs Farm/Del Cabo’s Vernon, California location from Febru…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/jacobs-farm-del-cabo-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "jacob",
+    "farm",
+    "del",
+    "cabo",
+    "400k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-multicare-dreyer-spine-surgery-class-action-settlement",
    "title": "MultiCare $55.5M Spine Surgery Settlement — $2,000 or More",
    "summary": "$2,000, or more after expert review, for patients Dr. Jason Dreyer operated on at MultiCare Deaconess or Valley Hospital in 2019–2021.",
@@ -4945,6 +4953,35 @@
     "3m",
     "odor",
     "ri"
+   ]
+  },
+  {
+   "id": "oca-california-freight-sales-california-wage-paga-class-action-settlement",
+   "title": "California Freight Sales $1.845M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.845 million, split by workweeks, for non-exempt Sandair (California Freight Sales) employees in California from July 7, 2021 through June 6, 2026. No claim form; January 12, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-12",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.845 million, split by workweeks, for non-exempt Sandair (California Freight Sales) employees in California from July 7, 2021 through J…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/california-freight-sales-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "california",
+    "freight",
+    "sale",
+    "1",
+    "845m",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -6174,10 +6211,10 @@
    ]
   },
   {
-   "id": "ca-settlements-surge-labs-employee-wages",
-   "title": "Surge Labs - Employee Wages Class Action Settlement",
-   "summary": "You may be included in this settlement if you worked for Surge Labs as a data annotator and were classified as an independent contractor.",
-   "category": "Employee Wages",
+   "id": "ca-settlements-surge-labs-wages",
+   "title": "Surge Labs - Wages Class Action Settlement",
+   "summary": "You may be included in this settlement if you worked for Surge Labs as a data annotator, were classified as an independent contractor and resided in California.",
+   "category": "Wages",
    "states": [],
    "deadline": "2027-01-23",
    "deadline_type": "claim",
@@ -6185,15 +6222,14 @@
    "proof_label": "Proof requirement not verified",
    "payout": "Varies",
    "claim_url": "https://cavalierdatechsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#surge-labs-employee-wages",
+   "info_url": "https://www.classaction.org/settlements#surge-labs-wages",
    "source": "classaction.org",
    "also_listed_at": [],
    "added": null,
-   "first_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
    "keywords": [
     "surge",
     "lab",
-    "employee",
     "wage"
    ]
   },
@@ -7405,6 +7441,34 @@
     "748",
     "name",
     "search"
+   ]
+  },
+  {
+   "id": "oca-us-venture-autoforce-tire-delivery-driver-misclassification-settlement",
+   "title": "U.S. AutoForce $2M California Tire Delivery Driver Settlement — Automatic Payment",
+   "summary": "An automatic share of $2 million, split by workweeks, for drivers classified as independent contractors who delivered tires in California for U.S. Venture and Tire’s Warehouse (U.S. AutoForce) from Dec. 13, 2020 to Jan. 8, 2026. No claim form; opt-out and objection deadline Feb. 1, 2027, final approval hearing Mar. 15, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $2 million, split by workweeks, for drivers classified as independent contractors who delivered tires in California for U.S.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/us-venture-autoforce-tire-delivery-driver-misclassification-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "autoforce",
+    "2m",
+    "california",
+    "tire",
+    "delivery",
+    "driver"
    ]
   },
   {
@@ -8664,6 +8728,36 @@
     "est",
     "50",
     "document"
+   ]
+  },
+  {
+   "id": "oca-stv-washington-job-postings-class-action-settlement",
+   "title": "STV Washington Job Postings Settlement — Est. $1,592.71",
+   "summary": "An equal share, estimated at $1,592.71, for people who applied to STV jobs in Washington whose postings left out the pay range.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": "2027-02-16",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An equal share, estimated at $1,592.71, for people who applied to STV jobs in Washington whose postings left out the pay range.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/stv-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-10-27",
+   "first_seen": "2026-10-27",
+   "keywords": [
+    "stv",
+    "washington",
+    "job",
+    "posting",
+    "est",
+    "1",
+    "592",
+    "71"
    ]
   },
   {
@@ -10318,8 +10412,8 @@
    "states": [],
    "deadline": "2027-04-09",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
    "payout": null,
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/employment-law/cognizant-bench-termination-discrimination-class-action.php",
@@ -10972,8 +11066,8 @@
    "states": [],
    "deadline": "2027-10-01",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
    "payout": "Hourly HC Concrete construction workers paid as contractors who had workers’ comp premiums taken from their pay since April 2019 can claim from a $1.2M fund.",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/hc-concrete-workers-compensation-deduction-class-action-settlement.php",
@@ -13219,8 +13313,8 @@
    "states": [],
    "deadline": null,
    "deadline_type": "unknown",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
    "payout": "A proposed $3.4 million cash fund plus free product vouchers for U.S. buyers of Nurture baby and toddler foods since 2015",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/false-advertising/happy-baby-nurture-baby-food-heavy-metals-class-action-settlement.php",
