@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T15:50:26.495Z",
+ "generated_at": "2026-12-18T15:47:52.644Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 547,
+ "count": 554,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1607,6 +1607,34 @@
    ]
   },
   {
+   "id": "oca-alghazali-three-way-chevrolet-california-wage-paga-class-action-settlement",
+   "title": "Three-Way Chevrolet $1.375M Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1,375,000, split by workweeks, for non-exempt employees who worked for Three-Way Chevrolet Co. in California from May 28, 2021 through May 13, 2026. No claim form; the opt-out date (Dec. 14, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-14",
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1,375,000, split by workweeks, for non-exempt employees who worked for Three-Way Chevrolet Co. in California from May 28, 2021 through M…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/alghazali-three-way-chevrolet-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "threeway",
+    "chevrolet",
+    "1",
+    "375m",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-zumba-vppa-class-action-settlement",
    "title": "Zumba $2.7M Video Privacy Settlement — Automatic Payment",
    "summary": "At least $229.33 per subclass, paid automatically, for the 4,543 people who bought the online Zumba Basic 1 instructor course on Zumba.com from October 2022 to October 2024.",
@@ -1732,109 +1760,40 @@
    ]
   },
   {
-   "id": "oca-service-spot-parking-reservation-fees-california-class-action-settlement",
-   "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement",
-   "summary": "",
-   "category": "Fees & Billing",
-   "states": [
-    "CA"
-   ],
-   "deadline": "2026-12-17",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$500K settlement fund (individual payout not stated)",
-   "claim_url": "https://servicespotsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
-    "https://www.classaction.org/settlements#prestige-financial-services-vehicle-repossession"
-   ],
-   "added": null,
-   "first_seen": "2026-11-05",
-   "keywords": [
-    "500k",
-    "service",
-    "spot",
-    "parking",
-    "reservation",
-    "fee",
-    "california",
-    "prestige",
-    "financial"
-   ]
-  },
-  {
-   "id": "oca-brandt-equities-data-breach-settlement",
-   "title": "Brandt Equities Data Breach Settlement — Up to $3,500 Plus Lost Time",
-   "summary": "Up to $3,500 in documented losses and $80 for lost time, plus two years of credit monitoring, for people notified of the November 2025 data incident.",
+   "id": "ca-settlements-brandt-equities-data-breach",
+   "title": "Brandt Equities - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your private information was exposed in the November 2025 Brandt Equities data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-17",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $3,500 in documented losses and $80 for lost time, plus two years of credit monitoring, for people notified of the November 2025 data incident.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$20 - $3,580",
    "claim_url": "https://brandtequitiessettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/brandt-equities-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#brandt-equities-data-breach"
-   ],
-   "added": "2026-10-29",
-   "first_seen": "2026-10-29",
+   "info_url": "https://www.classaction.org/settlements#brandt-equities-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-18",
    "keywords": [
     "brandt",
     "equity",
     "data",
-    "breach",
-    "3",
-    "500",
-    "plus",
-    "lost",
-    "time"
-   ]
-  },
-  {
-   "id": "oca-cardinal-services-data-breach-settlement",
-   "title": "Cardinal Services Data Breach Settlement — Est. $50 or Up to $5,000",
-   "summary": "An estimated $50 or up to $5,000 in documented losses, plus two years of credit monitoring, for people in the 2025 Cardinal Services staffing data incidents.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-17",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $50 or up to $5,000 in documented losses, plus two years of credit monitoring, for people in the 2025 Cardinal Services staffing data incidents.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/cardinal-services-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-21",
-   "first_seen": "2026-11-21",
-   "keywords": [
-    "cardinal",
-    "service",
-    "data",
-    "breach",
-    "est",
-    "50",
-    "5",
-    "000"
+    "breach"
    ]
   },
   {
    "id": "oca-exabeam-stockholder-class-action-settlement",
    "title": "Exabeam $7M Stockholder Settlement — Paid Automatically",
-   "summary": "A pro rata share of $7 million cash, equity units dropped, for holders whose Exabeam common shares were cancelled for nothing in the 2024 LogRhythm merger.",
-   "category": "Securities",
+   "summary": "",
+   "category": null,
    "states": [],
    "deadline": "2026-12-17",
    "deadline_type": "claim",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "A pro rata share of $7 million cash, equity units dropped, for holders whose Exabeam common shares were cancelled for nothing in the 2024 LogRhythm merger.",
+   "payout": "$7M settlement fund (individual payout not stated)",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/securities/exabeam-stockholder-class-action-settlement.php",
    "source": "openclassactions",
@@ -1847,33 +1806,6 @@
     "stockholder",
     "paid",
     "automatically"
-   ]
-  },
-  {
-   "id": "oca-marist-brothers-quebec-sexual-abuse-class-action-settlement",
-   "title": "Marist Brothers Quebec Abuse Settlement — $24.95M CAD",
-   "summary": "Compensation of up to $300,000 CAD, set through a confidential adjudicator process, for people who say a Marist Brothers religious member sexually assaulted them in Quebec.",
-   "category": "Mass Tort",
-   "states": [],
-   "deadline": "2026-12-17",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "Compensation of up to $300,000 CAD, set through a confidential adjudicator process, for people who say a Marist Brothers religious member sexually assaulted th…",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/marist-brothers-quebec-sexual-abuse-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-03",
-   "first_seen": "2026-10-03",
-   "keywords": [
-    "marist",
-    "brother",
-    "quebec",
-    "abuse",
-    "24",
-    "95m",
-    "cad"
    ]
   },
   {
@@ -1903,6 +1835,32 @@
     "california",
     "wage",
     "paga"
+   ]
+  },
+  {
+   "id": "ca-settlements-service-spot-parking-reservation-fees",
+   "title": "Service Spot - Parking Reservation Fees (California) Class Action Settlement",
+   "summary": "If you made a booking on ParkOn.com or CheapAirportParking.org between July 1, 2024 and June 9, 2025 and paid a mandatory reservation fee as a California resident, you may be included in this settlement.",
+   "category": "Parking Reservation Fees (California)",
+   "states": [],
+   "deadline": "2026-12-17",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
+   "claim_url": "https://servicespotsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "service",
+    "spot",
+    "parking",
+    "reservation",
+    "fee",
+    "california"
    ]
   },
   {
@@ -2431,6 +2389,33 @@
     "prescription",
     "drug",
     "pricing"
+   ]
+  },
+  {
+   "id": "oca-arellano-ohk-transport-california-wage-paga-class-action-settlement",
+   "title": "OHK Transport $195K Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $195,000, split by workweeks, for non-exempt employees who worked for OHK Transport, LLC in California from August 26, 2021 through May 1, 2026. No claim form; December 21, 2026 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-21",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $195,000, split by workweeks, for non-exempt employees who worked for OHK Transport, LLC in California from August 26, 2021 through May 1…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/arellano-ohk-transport-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "ohk",
+    "transport",
+    "195k",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -7687,8 +7672,8 @@
    "states": [],
    "deadline": "2027-02-03",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
    "payout": "Up to $80 CAD or $200 CAD for time spent, plus up to $5,000 CAD in documented costs, for people whose CRA My Account, My Service Canada or GCKey account was br…",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/data-breaches/canada-cra-gckey-privacy-breach-settlement.php",
@@ -8710,8 +8695,8 @@
    "states": [],
    "deadline": "2027-02-16",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
    "payout": "An estimated $50 in cash with nothing to document, or up to $5,000 for documented losses, for people whose information was in the S.V.D.P. / Father Joe's Villa…",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/data-breaches/svdp-father-joes-villages-data-breach-settlement.php",
@@ -9848,6 +9833,33 @@
    ]
   },
   {
+   "id": "oca-newell-brands-sec-fair-fund",
+   "title": "Newell Brands $12.6M SEC Fair Fund (NWL)",
+   "summary": "A share of a $12.61M SEC Fair Fund for investors who bought Newell Brands (NWL) common stock between Oct. 28, 2016 and Nov. 1, 2017.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-14",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A share of a $12.61M SEC Fair Fund for investors who bought Newell Brands (NWL) common stock between Oct. 28, 2016 and Nov. 1, 2017.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/newell-brands-sec-fair-fund.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "newell",
+    "brand",
+    "12",
+    "6m",
+    "sec",
+    "fair",
+    "nwl"
+   ]
+  },
+  {
    "id": "oca-tenet-healthcare-pixel-tracking-class-action-settlement",
    "title": "Tenet Healthcare Pixel Tracking Settlement — $16 + Privacy Monitoring",
    "summary": "A one-time $16 payment plus two years of privacy monitoring for people who used Tenet Healthcare websites or patient portals from January 2017 to September 2023.",
@@ -9927,6 +9939,31 @@
     "40",
     "4",
     "000"
+   ]
+  },
+  {
+   "id": "oca-accessibe-ftc-refund-claims-2027",
+   "title": "accessiBe $1M FTC Refunds for Businesses",
+   "summary": "A share of a $1M FTC refund pool for businesses that bought accessiBe accessWidget licenses between March 2019 and February 2023.",
+   "category": "Other",
+   "states": [],
+   "deadline": "2027-03-17",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A share of a $1M FTC refund pool for businesses that bought accessiBe accessWidget licenses between March 2019 and February 2023.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/accessibe-ftc-refund-claims-2027.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "accessibe",
+    "1m",
+    "ftc",
+    "refund",
+    "businesses"
    ]
   },
   {
@@ -10597,6 +10634,30 @@
     "share",
     "200",
     "000"
+   ]
+  },
+  {
+   "id": "oca-canoo-securities-class-action-settlement",
+   "title": "$20M Canoo Securities Settlement (GOEV)",
+   "summary": "A pro rata share of $20 million for investors who bought Canoo common stock (GOEV) or warrants (GOEVW) on the open market from December 21, 2020 to March 29, 2021.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-04-16",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $20 million for investors who bought Canoo common stock (GOEV) or warrants (GOEVW) on the open market from December 21, 2020 to March 29, 2…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/canoo-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "20m",
+    "canoo",
+    "security",
+    "goev"
    ]
   },
   {
@@ -11774,6 +11835,35 @@
    ]
   },
   {
+   "id": "oca-krueger-oak-view-group-acrisure-arena-california-wage-paga-class-action-settlement",
+   "title": "Acrisure Arena (Oak View Group) $500K Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $500,000, split by shifts, for non-exempt employees of SoCal Arena Company, LLC (Acrisure Arena) in California from February 21, 2021 through December 31, 2025. No claim form; opt-out date is on each notice.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $500,000, split by shifts, for non-exempt employees of SoCal Arena Company, LLC (Acrisure Arena) in California from February 21, 2021 thr…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/krueger-oak-view-group-acrisure-arena-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "acrisure",
+    "arena",
+    "oak",
+    "view",
+    "500k",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-alaska-airlines-military-leave-vacation-class-action-settlement",
    "title": "Alaska Airlines $500K Pilot Military Leave Settlement",
    "summary": "About 163 current and former Alaska Airlines pilots share $500,000 for vacation that never accrued during military leaves of 31 to 60 consecutive days.",
@@ -11904,6 +11994,34 @@
     "5m",
     "security",
     "apc"
+   ]
+  },
+  {
+   "id": "oca-apple-intelligence-settlement-deadline-december-21-last-chance",
+   "title": "Apple Intelligence Settlement Deadline Is Dec. 21: Last Chance to File",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/apple-intelligence-settlement-deadline-december-21-last-chance.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "apple",
+    "intelligence",
+    "deadline",
+    "dec",
+    "21",
+    "last",
+    "chance",
+    "file"
    ]
   },
   {
@@ -14260,10 +14378,12 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "Automatic checks from a $6.5 million fund, plus $2,000 off deficiency balances, for borrowers sent a repossession notice by Prestige Financial.",
-   "claim_url": null,
+   "claim_url": "https://www.prestigenoticeclass.com/",
    "info_url": "https://openclassactions.com/settlements/prestige-financial-services-repossession-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#prestige-financial-services-vehicle-repossession"
+   ],
    "added": "2026-11-06",
    "first_seen": "2026-11-06",
    "keywords": [
@@ -14596,6 +14716,58 @@
     "paga",
     "paid",
     "automatically"
+   ]
+  },
+  {
+   "id": "oca-class-action-settlement-deadlines-today-new-class-actions-december-17-2026",
+   "title": "Settlement Deadlines Today & New Class Actions: Dec. 17, 2026",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-settlement-deadlines-today-new-class-actions-december-17-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "deadline",
+    "today",
+    "dec",
+    "17",
+    "2026"
+   ]
+  },
+  {
+   "id": "oca-class-action-settlement-deadlines-today-new-class-actions-december-18-2026",
+   "title": "Settlement Deadlines Today Through Monday: Dec. 18–21, 2026",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-settlement-deadlines-today-new-class-actions-december-18-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-18",
+   "keywords": [
+    "deadline",
+    "today",
+    "monday",
+    "dec",
+    "18",
+    "21",
+    "2026"
    ]
   },
   {
