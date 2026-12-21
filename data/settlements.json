@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T15:16:18.313Z",
+ "generated_at": "2026-12-21T19:02:57.176Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 571,
+ "count": 614,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -62,6 +62,36 @@
     "5m",
     "worker",
     "misclassification"
+   ]
+  },
+  {
+   "id": "oca-anderson-pocket-fm-california-contractor-wage-paga-class-action-settlement",
+   "title": "Pocket FM $1.5M California Contractor Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.5 million, split by workweeks, for people who performed services as independent contractors for Pocket FM in California from June 11, 2020 to November 10, 2025. No claim form; the opt-out date (Sep 17, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-09-17",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.5 million, split by workweeks, for people who performed services as independent contractors for Pocket FM in California from June 11,…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/anderson-pocket-fm-california-contractor-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "pocket",
+    "fm",
+    "1",
+    "5m",
+    "california",
+    "contractor",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -1009,6 +1039,35 @@
    ]
   },
   {
+   "id": "oca-hanley-buena-vista-construction-california-wage-paga-class-action-settlement",
+   "title": "Buena Vista Construction $475K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $475,000, split by workweeks, for non-exempt hourly Buena Vista Construction Group employees in California from April 29, 2019 through June 22, 2025. No claim form; the opt-out date (Nov 17, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-11-17",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $475,000, split by workweeks, for non-exempt hourly Buena Vista Construction Group employees in California from April 29, 2019 through Ju…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/hanley-buena-vista-construction-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "buena",
+    "vista",
+    "construction",
+    "475k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-northeast-grocery-401k-erisa-class-action-settlement",
    "title": "Northeast Grocery $225K 401(k) ERISA Settlement",
    "summary": "automatic payment, no claim form and no opt-out — a pro rata share of a $225,000 fund for Tops, Price Chopper and Northeast Grocery 401(k) participants from 2018 through August 5, 2026.",
@@ -1182,6 +1241,35 @@
    ]
   },
   {
+   "id": "oca-martinez-roche-brothers-california-wage-paga-class-action-settlement",
+   "title": "Roche Brothers $287.6K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Hourly Roche Brothers employees in California, January 2021 to December 2025, share $287,580 by workweek, paid automatically.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-11-23",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Hourly Roche Brothers employees in California, January 2021 to December 2025, share $287,580 by workweek, paid automatically.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/martinez-roche-brothers-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "roche",
+    "brother",
+    "287",
+    "6k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-wiz-washington-job-postings-class-action-settlement",
    "title": "Wiz $5M Washington Job Postings Settlement — Est. $811, Automatic Payment",
    "summary": "",
@@ -1337,6 +1425,34 @@
    ]
   },
   {
+   "id": "oca-perkins-touchstone-climbing-california-wage-paga-class-action-settlement",
+   "title": "Touchstone Climbing $1M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Hourly Touchstone Climbing gym employees in California, March 2019 to September 2026, share $1 million by workweek, paid automatically.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-02",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Hourly Touchstone Climbing gym employees in California, March 2019 to September 2026, share $1 million by workweek, paid automatically.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/perkins-touchstone-climbing-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "touchstone",
+    "climbing",
+    "1m",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-uk-car-delivery-charges-settlement",
    "title": "UK Car Delivery Charges Settlement — £25 GBP or More Per Vehicle Claim",
    "summary": "£25 GBP or more for people and businesses that bought or leased a new car or van in the UK from 2006 to 2015, from a £55.87 million GBP fund paid first come, first served.",
@@ -1414,6 +1530,35 @@
     "parking",
     "2",
     "5m",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-alba-padilla-wesco-anixter-california-wage-paga-class-action-settlement",
+   "title": "Wesco and Anixter $1.25M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.25 million, split by workweeks, for non-exempt Anixter employees in California from Sep 25, 2022 and Wesco employees from May 15, 2023, through Feb 10, 2025. No claim form; the opt-out date (Dec 7, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-07",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.25 million, split by workweeks, for non-exempt Anixter employees in California from Sep 25, 2022 and Wesco employees from May 15, 2023…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/alba-padilla-wesco-anixter-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "wesco",
+    "anixter",
+    "1",
+    "25m",
     "california",
     "wage",
     "paga"
@@ -1643,6 +1788,34 @@
    ]
   },
   {
+   "id": "oca-martinez-marathon-petroleum-california-wage-paga-class-action-settlement",
+   "title": "Marathon Petroleum $875K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $875,000, split by shifts worked, for hourly, non-exempt Marathon Petroleum transport, pipeline and terminal employees in California from Nov 13, 2020 to Dec 31, 2025. No claim form; the opt-out date (Dec 14, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-14",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $875,000, split by shifts worked, for hourly, non-exempt Marathon Petroleum transport, pipeline and terminal employees in California from…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/martinez-marathon-petroleum-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "marathon",
+    "petroleum",
+    "875k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-mill-creek-apartments-milpitas-rent-increase-settlement",
    "title": "Mill Creek Apartments $1M Milpitas Rent Settlement — Paid Automatically",
    "summary": "",
@@ -1755,6 +1928,34 @@
    ]
   },
   {
+   "id": "oca-dubon-ventura-foods-california-wage-paga-class-action-settlement",
+   "title": "Ventura Foods $770K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Hourly Ventura Foods employees in California, February 2020 to April 2025, share $770,000 by workweek, paid automatically.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-14",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Hourly Ventura Foods employees in California, February 2020 to April 2025, share $770,000 by workweek, paid automatically.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/dubon-ventura-foods-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "ventura",
+    "food",
+    "770k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-zumba-vppa-class-action-settlement",
    "title": "Zumba $2.7M Video Privacy Settlement — Automatic Payment",
    "summary": "At least $229.33 per subclass, paid automatically, for the 4,543 people who bought the online Zumba Basic 1 instructor course on Zumba.com from October 2022 to October 2024.",
@@ -1790,12 +1991,10 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "Automatic payments, no claim form and no opt-out, from a $750,000 fund for Caliber Collision 401(k) participants from September 2019 to September 2026.",
-   "claim_url": "https://caliber401ksettlement.com/",
+   "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/erisa/caliber-collision-401k-forfeiture-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#caliber-holdings-retirement-plans"
-   ],
+   "also_listed_at": [],
    "added": "2026-11-06",
    "first_seen": "2026-11-06",
    "keywords": [
@@ -1804,53 +2003,6 @@
     "750k",
     "401",
     "forfeiture"
-   ]
-  },
-  {
-   "id": "ca-settlements-kimco-staffing-data-breach",
-   "title": "Kimco Staffing - Data Breach Class Action Settlement",
-   "summary": "You may be included in this settlement if your personal information was exposed in the June 2023 Kimco Staffing data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-15",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Up to $5,000",
-   "claim_url": "https://kimcodatasettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#kimco-staffing-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-16",
-   "keywords": [
-    "kimco",
-    "staffing",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-simplilearn-data-privacy",
-   "title": "Simplilearn - Data Privacy Class Action Settlement",
-   "summary": "You may be included in this settlement if you accessed or used the Simplilearn platform between February 26, 2023 and September 16, 2026.",
-   "category": "Data Privacy",
-   "states": [],
-   "deadline": "2026-12-15",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://simplilearnprivacysettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#simplilearn-data-privacy",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-16",
-   "keywords": [
-    "simplilearn",
-    "data",
-    "privacy"
    ]
   },
   {
@@ -1879,56 +2031,6 @@
     "236k",
     "wage",
     "paga"
-   ]
-  },
-  {
-   "id": "ca-settlements-brockton-neighborhood-health-center-data-breach",
-   "title": "Brockton Neighborhood Health Center - Data Breach Class Action Settlement",
-   "summary": "You may be included in this settlement if your personal information was impacted by the November 2024 Brockton Neighborhood Health Center data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-16",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$50 - $2,500",
-   "claim_url": "https://bnhdatasettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#brockton-neighborhood-health-center-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-10",
-   "keywords": [
-    "brockton",
-    "neighborhood",
-    "health",
-    "center",
-    "data",
-    "breach"
-   ]
-  },
-  {
-   "id": "ca-settlements-brandt-equities-data-breach",
-   "title": "Brandt Equities - Data Breach Class Action Settlement",
-   "summary": "You may be included in this settlement if your private information was exposed in the November 2025 Brandt Equities data breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-17",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$20 - $3,580",
-   "claim_url": "https://brandtequitiessettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#brandt-equities-data-breach",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-18",
-   "keywords": [
-    "brandt",
-    "equity",
-    "data",
-    "breach"
    ]
   },
   {
@@ -1986,144 +2088,6 @@
    ]
   },
   {
-   "id": "ca-settlements-service-spot-parking-reservation-fees",
-   "title": "Service Spot - Parking Reservation Fees (California) Class Action Settlement",
-   "summary": "If you made a booking on ParkOn.com or CheapAirportParking.org between July 1, 2024 and June 9, 2025 and paid a mandatory reservation fee as a California resident, you may be included in this settlement.",
-   "category": "Parking Reservation Fees (California)",
-   "states": [],
-   "deadline": "2026-12-17",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://servicespotsettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-18",
-   "keywords": [
-    "service",
-    "spot",
-    "parking",
-    "reservation",
-    "fee",
-    "california"
-   ]
-  },
-  {
-   "id": "ca-settlements-ahs-management-company-wages",
-   "title": "AHS Management Company - Wages Class Action Settlement",
-   "summary": "You may be included in this settlement if you worked for AHS Management Company (doing business as Ardent Health), BSA Health System Management or their affiliated entities as a non-exempt employee between December 11, 2021 to February 17, 2022.",
-   "category": "Wages",
-   "states": [],
-   "deadline": "2026-12-18",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "Varies",
-   "claim_url": "https://ardentkronoswagesettlement.com/",
-   "info_url": "https://www.classaction.org/settlements#ahs-management-company-wages",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-10-21",
-   "keywords": [
-    "ahs",
-    "management",
-    "wage"
-   ]
-  },
-  {
-   "id": "ca-settlements-the-shade-store-job-postings-washington",
-   "title": "The Shade Store - Job Postings (Washington) Class Action Settlement",
-   "summary": "You may be included in this settlement if you applied for a job opening with The Shade Store in Washington between January 1, 2023 and August 25, 2026.",
-   "category": "Job Postings (Washington)",
-   "states": [],
-   "deadline": "2026-12-18",
-   "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
-   "payout": "$1,573",
-   "claim_url": "https://epoasettlementtssl.com/",
-   "info_url": "https://www.classaction.org/settlements#the-shade-store-job-postings-washington",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-19",
-   "keywords": [
-    "shade",
-    "store",
-    "job",
-    "posting",
-    "washington"
-   ]
-  },
-  {
-   "id": "oca-clay-county-public-health-data-breach",
-   "title": "Clay County Public Health Data Breach Settlement — Est. $150",
-   "summary": "An estimated $150, or up to $300 with documentation, for the 315 Clay County residents whose data was posted on the county health department's website.",
-   "category": "Data Breach",
-   "states": [
-    "MO"
-   ],
-   "deadline": "2026-12-20",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $150, or up to $300 with documentation, for the 315 Clay County residents whose data was posted on the county health department's website.",
-   "claim_url": "https://ccphcclassaction.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/clay-county-public-health-data-breach.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#clay-county-public-health-center-data-privacy"
-   ],
-   "added": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "keywords": [
-    "clay",
-    "county",
-    "public",
-    "health",
-    "data",
-    "breach",
-    "est",
-    "150",
-    "center"
-   ]
-  },
-  {
-   "id": "oca-container-store-blind-accessibility-class-action-settlement",
-   "title": "The Container Store $780K Accessibility Settlement — $75 Per Purchase",
-   "summary": "$75 per qualifying purchase, pro rata, for legally blind Massachusetts shoppers who met touchscreen kiosks with no non-visual way to enter loyalty information.",
-   "category": "Consumer Products",
-   "states": [
-    "MA"
-   ],
-   "deadline": "2026-12-20",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$75 per qualifying purchase, pro rata, for legally blind Massachusetts shoppers who met touchscreen kiosks with no non-visual way to enter loyalty information.",
-   "claim_url": "https://www.tcssettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/consumer-protection/container-store-blind-accessibility-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#the-container-store-massachusetts"
-   ],
-   "added": "2026-10-08",
-   "first_seen": "2026-10-08",
-   "keywords": [
-    "container",
-    "store",
-    "780k",
-    "accessibility",
-    "75",
-    "purchase",
-    "massachusett"
-   ]
-  },
-  {
    "id": "oca-apple-intelligence-siri-false-advertising-class-action-settlement",
    "title": "$250M Apple Intelligence Siri Settlement — $25 to $95 per iPhone",
    "summary": "A $25 payment per eligible iPhone, adjustable pro rata up to $95, for U.S. buyers of an iPhone 15 Pro, 15 Pro Max or any iPhone 16 model between June 10, 2024 and March 29, 2025 who expected Siri Apple Intelligence features they did not get; the serial number or Apple Account email stands in for a receipt.",
@@ -2138,7 +2102,6 @@
    "info_url": "https://openclassactions.com/settlements/false-advertising/apple-intelligence-siri-false-advertising-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
-    "https://www.classaction.org/settlements#iphone-siri-apple-intelligence",
     "https://www.classaction.org/settlements#iphone-siri-apple-intelligence"
    ],
    "added": "2026-09-21",
@@ -2535,12 +2498,10 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "A $20 payment for Prime Healthcare patients who used a hospital patient portal from 2019 to 2023, plus a free year of medical privacy monitoring.",
-   "claim_url": "https://phsettlement.com/",
+   "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/pixel-tracking/prime-healthcare-pixel-privacy-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#prime-healthcare-data-privacy"
-   ],
+   "also_listed_at": [],
    "added": "2026-10-29",
    "first_seen": "2026-10-29",
    "keywords": [
@@ -2552,6 +2513,36 @@
     "patient",
     "portal",
     "user"
+   ]
+  },
+  {
+   "id": "oca-stevens-community-medical-center-uninsured-discount-settlement",
+   "title": "Stevens Community Medical Center $1.4M Uninsured Refund Settlement",
+   "summary": "An extra 19%–20% discount, as a refund or debt reduction, for uninsured patients of the Morris, Minnesota hospital from April 2020 to 2025.",
+   "category": "Healthcare",
+   "states": [
+    "MN"
+   ],
+   "deadline": "2026-12-21",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "$1.4M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/stevens-community-medical-center-uninsured-discount-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "keywords": [
+    "steven",
+    "community",
+    "medical",
+    "center",
+    "1",
+    "4m",
+    "uninsured",
+    "refund"
    ]
   },
   {
@@ -3038,6 +3029,32 @@
    ]
   },
   {
+   "id": "oca-anthology-apartments-dc-pest-sanitation-class-action-settlement",
+   "title": "Anthology Apartments $950K D.C. Tenant Settlement — Automatic Payment",
+   "summary": "An automatic $1,100.14 per apartment unit, split among co-signers, for tenants who signed an original lease at the Anthology Apartments in Washington, D.C. between June 1, 2019 and October 31, 2022. No claim form; December 28, 2026 is the opt-out and objection deadline.",
+   "category": "Fees & Billing",
+   "states": [
+    "DC"
+   ],
+   "deadline": "2026-12-28",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic $1,100.14 per apartment unit, split among co-signers, for tenants who signed an original lease at the Anthology Apartments in Washington, D.C. bet…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/anthology-apartments-dc-pest-sanitation-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "keywords": [
+    "anthology",
+    "apartment",
+    "950k",
+    "tenant"
+   ]
+  },
+  {
    "id": "oca-arizona-labor-force-data-breach-settlement",
    "title": "Arizona Labor Force Data Breach Settlement — About $25 With No Proof",
    "summary": "An estimated $25 pro rata share of a $300,000 fund, with no documentation, for people whose information was exposed in the January 2023 breach.",
@@ -3153,6 +3170,34 @@
     "65",
     "5",
     "000"
+   ]
+  },
+  {
+   "id": "oca-coutcher-harman-fitness-california-wage-paga-class-action-settlement",
+   "title": "Harman Fitness $900K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $900,000, split by workweeks, for non-exempt employees of Lancaster Fitness, LLC and XI Enterprise, Inc. (Jun 3, 2018 – Apr 12, 2026) and Cerritos Fitness & Health, LLC (Sep 26, 2020 – Apr 12, 2026). No claim form; the opt-out date is Dec 28, 2026.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-28",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $900,000, split by workweeks, for non-exempt employees of Lancaster Fitness, LLC and XI Enterprise, Inc. (Jun 3, 2018 – Apr 12, 2026) and…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/coutcher-harman-fitness-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "harman",
+    "fitness",
+    "900k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -3359,6 +3404,30 @@
     "60",
     "lost",
     "time"
+   ]
+  },
+  {
+   "id": "ca-settlements-prime-healthcare-data-privacy",
+   "title": "Prime Healthcare - Data Privacy Class Action Settlement",
+   "summary": "You may be able to claim a piece of this settlement if you were a patient of Prime Healthcare and accessed one of Prime Healthcare's websites between November 1, 2019 and October 18, 2023.",
+   "category": "Data Privacy",
+   "states": [],
+   "deadline": "2026-12-28",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$20",
+   "claim_url": "https://phsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#prime-healthcare-data-privacy",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "prime",
+    "healthcare",
+    "data",
+    "privacy"
    ]
   },
   {
@@ -3824,6 +3893,35 @@
    ]
   },
   {
+   "id": "oca-gonzalez-bear-down-brands-california-wage-paga-class-action-settlement",
+   "title": "Bear Down Brands $149K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $149,250 ($250 first to those not paid under an earlier program, then by workweeks) for non-exempt Bear Down Brands employees in California from Aug 7, 2019 to Oct 22, 2025. No claim form; the opt-out date is Jan 2, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-02",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $149,250 ($250 first to those not paid under an earlier program, then by workweeks) for non-exempt Bear Down Brands employees in Californ…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/gonzalez-bear-down-brands-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "bear",
+    "down",
+    "brand",
+    "149k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-atlas-crest-archer-aviation-stockholder-class-action-settlement",
    "title": "$15M Atlas Crest (Archer Aviation) Stockholder Settlement (ACHR)",
    "summary": "A pro rata share of $15 million for Atlas Crest Class A holders who did not redeem before the September 2021 Archer Aviation SPAC merger.",
@@ -3987,6 +4085,35 @@
    ]
   },
   {
+   "id": "oca-apple-studios-california-background-actor-wage-class-action-settlement",
+   "title": "Apple Studios $274K California Background Actor Wage Settlement — Automatic Payment",
+   "summary": "Non-union background actors on three Apple Studios productions in California, 2020–2026, are paid automatically from $274,190.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Non-union background actors on three Apple Studios productions in California, 2020–2026, are paid automatically from $274,190.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/apple-studios-california-background-actor-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "apple",
+    "studio",
+    "274k",
+    "california",
+    "background",
+    "actor",
+    "wage"
+   ]
+  },
+  {
    "id": "oca-asm-research-fcra-background-check-settlement",
    "title": "ASM Research FCRA Background Check Settlement — Up to $500",
    "summary": "Up to $500 each, from a claims-made fund capped at $175,000, for ASM Research job applicants whose offers were revoked at least in part over a background check report, Jan. 2024 – Jan. 2026.",
@@ -4010,6 +4137,94 @@
     "background",
     "check",
     "500"
+   ]
+  },
+  {
+   "id": "oca-hernandez-chrome-hearts-california-wage-paga-class-action-settlement",
+   "title": "Chrome Hearts $175K California Expense Reimbursement & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $175,000, split by workweeks, for Chrome Hearts Factory LLC employees in California from February 11, 2024 through December 31, 2025. No claim form; the opt-out date is January 4, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $175,000, split by workweeks, for Chrome Hearts Factory LLC employees in California from February 11, 2024 through December 31, 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/hernandez-chrome-hearts-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "chrome",
+    "heart",
+    "175k",
+    "california",
+    "expense",
+    "reimbursement",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-barrier-coastal-tree-care-california-wage-paga-class-action-settlement",
+   "title": "Coastal Tree Care $110K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $110,000, split by workweeks, for hourly and non-exempt Coastal Tree Care employees in California from November 1, 2018 through October 15, 2024. No claim form; the opt-out date is January 4, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $110,000, split by workweeks, for hourly and non-exempt Coastal Tree Care employees in California from November 1, 2018 through October 1…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/barrier-coastal-tree-care-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "coastal",
+    "tree",
+    "care",
+    "110k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-lopez-empire-ranch-golf-club-california-wage-paga-class-action-settlement",
+   "title": "Empire Ranch Golf Club $290K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $290,000, split by workweeks, for non-exempt Empire Ranch Golf Club employees in California from Mar 17, 2021 to Nov 10, 2025. No claim form; the opt-out date is Jan 4, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $290,000, split by workweeks, for non-exempt Empire Ranch Golf Club employees in California from Mar 17, 2021 to Nov 10, 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/lopez-empire-ranch-golf-club-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "empire",
+    "ranch",
+    "golf",
+    "club",
+    "290k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -4193,6 +4408,34 @@
     "5m",
     "bradby",
     "vivus"
+   ]
+  },
+  {
+   "id": "oca-hernandez-taco-stand-california-wage-paga-class-action-settlement",
+   "title": "The Taco Stand $200K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $200,000, split by workweeks, for hourly and non-exempt employees of The Taco Stand Orange Corp. in California from May 10, 2020 through February 15, 2026. No claim form; the opt-out date is January 4, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $200,000, split by workweeks, for hourly and non-exempt employees of The Taco Stand Orange Corp. in California from May 10, 2020 through…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/hernandez-taco-stand-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "taco",
+    "stand",
+    "200k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -4761,6 +5004,34 @@
     "patient",
     "portal",
     "user"
+   ]
+  },
+  {
+   "id": "oca-gradney-pvhr-california-wage-paga-class-action-settlement",
+   "title": "PVHR $1.35M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.35 million, split by workweeks, for hourly non-exempt PVHR, LLC employees in California from Oct 3, 2019 to Jun 1, 2025. No claim form; the opt-out date is Jan 8, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-08",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.35 million, split by workweeks, for hourly non-exempt PVHR, LLC employees in California from Oct 3, 2019 to Jun 1, 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/gradney-pvhr-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "pvhr",
+    "1",
+    "35m",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -5586,6 +5857,36 @@
    ]
   },
   {
+   "id": "oca-baltrus-hawaiian-airlines-flight-attendant-california-wage-paga-class-action-settlement",
+   "title": "Hawaiian Airlines $242K California Flight Attendant Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $241,859.84, split by workweeks, for Hawaiian Airlines flight attendants employed in California from March 6, 2021 through December 24, 2025. No claim form; the opt-out date is January 15, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-15",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $241,859.84, split by workweeks, for Hawaiian Airlines flight attendants employed in California from March 6, 2021 through December 24, 2…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/baltrus-hawaiian-airlines-flight-attendant-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "hawaiian",
+    "airline",
+    "242k",
+    "california",
+    "flight",
+    "attendant",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-retina-consultants-of-america-pixel-tracking-class-action-settlement",
    "title": "Retina Consultants of America $4.5M Pixel Tracking Settlement",
    "summary": "A pro rata share of $4.5 million, no documents needed, for people who visited Retina Consultants of America practice websites or patient portals from Oct. 2019 to Oct. 2025.",
@@ -5610,6 +5911,35 @@
     "5m",
     "pixel",
     "tracking"
+   ]
+  },
+  {
+   "id": "oca-solis-white-cap-california-wage-paga-class-action-settlement",
+   "title": "White Cap $3.5M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Non-exempt White Cap and Spectra360 workers in California, Oct. 2019 to Aug. 2025, share $3.5 million by workweek, paid automatically.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-15",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Non-exempt White Cap and Spectra360 workers in California, Oct. 2019 to Aug. 2025, share $3.5 million by workweek, paid automatically.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/solis-white-cap-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "white",
+    "cap",
+    "3",
+    "5m",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -5883,6 +6213,7 @@
    "info_url": "https://openclassactions.com/settlements/data-breaches/davita-ransomware-data-breach-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
+    "https://www.classaction.org/settlements#davita-data-breach",
     "https://www.classaction.org/settlements#davita-data-breach"
    ],
    "added": "2026-10-20",
@@ -6013,6 +6344,35 @@
    ]
   },
   {
+   "id": "oca-sanchez-wallys-wine-spirits-california-wage-paga-class-action-settlement",
+   "title": "Wally’s Wine & Spirits $719K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $719,000, split by workweeks, for hourly and non-exempt Wally’s Wine & Spirits employees in California from October 23, 2020 through November 22, 2025. No claim form; the opt-out date is January 19, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-19",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $719,000, split by workweeks, for hourly and non-exempt Wally’s Wine & Spirits employees in California from October 23, 2020 through Nove…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/sanchez-wallys-wine-spirits-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "wally",
+    "wine",
+    "spirit",
+    "719k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-unique-on-the-go-hertz-logan-airport-overtime-settlement",
    "title": "Unique on the Go and Hertz $275K Overtime Settlement",
    "summary": "A share of $275,000, by weeks worked, for workers placed at Hertz’s Logan Airport location through Unique on the Go from June 2022 to July 2026.",
@@ -6039,6 +6399,34 @@
     "hertz",
     "275k",
     "overtime"
+   ]
+  },
+  {
+   "id": "oca-anadarko-securities-class-action-settlement",
+   "title": "$114.5M Anadarko Securities Settlement (APC) — About $0.41 a Share",
+   "summary": "A pro rata share of $114.5 million, est. $0.41 a share before fees, for investors who bought Anadarko common stock from Feb. 20, 2015 through May 2, 2017.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-01-21",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $114.5 million, est.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/anadarko-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-10-01",
+   "first_seen": "2026-10-01",
+   "keywords": [
+    "114",
+    "5m",
+    "anadarko",
+    "security",
+    "apc",
+    "0",
+    "41",
+    "share"
    ]
   },
   {
@@ -6236,6 +6624,33 @@
     "7oh",
     "100",
     "40"
+   ]
+  },
+  {
+   "id": "oca-carter-deliverimates-california-wage-paga-class-action-settlement",
+   "title": "Deliverimates $142K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $142,000, split by workweeks, for non-exempt Deliverimates, LLC employees in California from July 1, 2020 through April 14, 2025. No claim form; the opt-out and objection date is January 22, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-22",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $142,000, split by workweeks, for non-exempt Deliverimates, LLC employees in California from July 1, 2020 through April 14, 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/carter-deliverimates-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "deliverimate",
+    "142k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -6540,10 +6955,12 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "An equal share of a $414,000 fund, estimated at $1,174.13, paid automatically to people who applied to CEVA Logistics jobs in Washington from January 1, 2023 t…",
-   "claim_url": null,
+   "claim_url": "https://epoasettlementcclui.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/ceva-logistics-washington-job-postings-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#ceva-contract-logistics-job-postings-washington"
+   ],
    "added": "2026-12-15",
    "first_seen": "2026-12-15",
    "keywords": [
@@ -6554,7 +6971,9 @@
     "posting",
     "est",
     "1",
-    "174"
+    "174",
+    "contract",
+    "logistic"
    ]
   },
   {
@@ -7086,10 +7505,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "Hourly Multi-Craft Contractors employees in the Springfield, Missouri Electrical and Mechanical divisions, Aug. 5, 2022 to March 1, 2026, share up to $350,000…",
-   "claim_url": null,
+   "claim_url": "https://multicraftsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/multi-craft-contractors-missouri-wage-overtime-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#multi-craft-contractors-employee-wages"
+   ],
    "added": "2026-12-16",
    "first_seen": "2026-12-16",
    "keywords": [
@@ -7224,6 +7645,34 @@
    ]
   },
   {
+   "id": "oca-john-fairfield-automotive-bmw-california-wage-paga-class-action-settlement",
+   "title": "BMW of Fairfield $300K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Hourly BMW of Fairfield dealership employees in California, Sept. 2020 to March 2026, share $300,000 by workweek, paid automatically.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-29",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "Hourly BMW of Fairfield dealership employees in California, Sept. 2020 to March 2026, share $300,000 by workweek, paid automatically.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/john-fairfield-automotive-bmw-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "bmw",
+    "fairfield",
+    "300k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-dothouse-health-data-breach-settlement",
    "title": "DotHouse Health $750K Data Breach Settlement — Est. $40 or Up to $2,000",
    "summary": "An estimated $40, or up to $2,000 in documented losses, plus two years of monitoring, for patients notified of the 2022 DotHouse Health cyberattack.",
@@ -7264,13 +7713,15 @@
    ],
    "deadline": "2027-01-29",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
+   "proof": "none",
+   "proof_label": "No proof required",
    "payout": "A pro rata share of up to $1,250 for people who communicated with the National Domestic Violence Hotline while in California since April 11, 2023.",
-   "claim_url": null,
+   "claim_url": "https://www.abprivacysettlement.com/",
    "info_url": "https://openclassactions.com/settlements/privacy/genesys-domestic-violence-hotline-privacy-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#national-domestic-violence-hotline-california"
+   ],
    "added": "2026-10-17",
    "first_seen": "2026-10-17",
    "keywords": [
@@ -7282,7 +7733,9 @@
     "hotline",
     "privacy",
     "1",
-    "250"
+    "250",
+    "national",
+    "california"
    ]
   },
   {
@@ -7457,6 +7910,31 @@
    ]
   },
   {
+   "id": "ca-settlements-butte-silver-bow-water-supply-montana",
+   "title": "Butte-Silver Bow - Water Supply (Montana) Class Action Settlement",
+   "summary": "If you were impacted by the cross connection between Montana Resources’ process water system and the Butte-Silver Bow County municipal water supply on or around August 13, 2025, you may be able to claim a piece of this settlement.",
+   "category": "Water Supply (Montana)",
+   "states": [],
+   "deadline": "2027-02-01",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
+   "claim_url": "https://buttewatersettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#butte-silver-bow-water-supply-montana",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "buttesilver",
+    "bow",
+    "water",
+    "supply",
+    "montana"
+   ]
+  },
+  {
    "id": "oca-cb-pacific-washington-job-postings-class-action-settlement",
    "title": "CB Pacific $250K Washington Job Postings Settlement — Est. $1,062, Automatic",
    "summary": "An equal share of a $250,000 fund, estimated at $1,061.83, paid automatically to people who applied to CB Pacific or FFI Holdings III jobs in Washington from January 1, 2023 through July 26, 2025 whose postings omitted pay or benefits. No claim form; February 1, 2027 is the opt-out date.",
@@ -7613,6 +8091,37 @@
     "748",
     "name",
     "search"
+   ]
+  },
+  {
+   "id": "oca-t-squared-social-tipped-worker-wage-settlement",
+   "title": "T-Squared Social $1.58M Tipped Worker Wage Settlement — $50 Minimum",
+   "summary": "At least $50 each for servers, bartenders, hosts and other tipped staff at T-Squared in Manhattan, more for workers with more hours.",
+   "category": "Employment",
+   "states": [
+    "NY"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "At least $50 each for servers, bartenders, hosts and other tipped staff at T-Squared in Manhattan, more for workers with more hours.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/t-squared-social-tipped-worker-wage-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "tsquared",
+    "social",
+    "1",
+    "58m",
+    "tipped",
+    "worker",
+    "wage",
+    "50",
+    "minimum"
    ]
   },
   {
@@ -7775,10 +8284,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "A $52.50 cash payment with no documents, or up to $3,500 and $5,000 in documented losses, plus credit monitoring, for people notified of the 2024 and 2025 Meth…",
-   "claim_url": null,
+   "claim_url": "https://www.methodistdatasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/methodist-homes-alabama-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#methodist-home-care-data-breach"
+   ],
    "added": "2026-11-03",
    "first_seen": "2026-11-03",
    "keywords": [
@@ -7790,7 +8301,8 @@
     "52",
     "50",
     "5",
-    "000"
+    "000",
+    "care"
    ]
   },
   {
@@ -7835,10 +8347,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "A share of a $645,000 fund, plus a permanent end to collection, judgment enforcement and credit reporting on the loan, for New Yorkers Student Loan Solutions a…",
-   "claim_url": null,
+   "claim_url": "https://www.studentloansolutionsnysettlement.com/",
    "info_url": "https://openclassactions.com/settlements/student-loan-solutions-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#student-loan-solutions"
+   ],
    "added": "2026-11-28",
    "first_seen": "2026-11-28",
    "keywords": [
@@ -7907,6 +8421,32 @@
     "business",
     "support",
     "service"
+   ]
+  },
+  {
+   "id": "oca-sanchez-chancelight-california-wage-class-action-settlement",
+   "title": "ChanceLight $825K California Wage Settlement — Automatic Payment",
+   "summary": "An automatic share of $825,000, split by workweeks, for non-exempt Instructional Aides (or similar titles) of ChanceLight, Inc. or Spectrum Center, Inc. in California from April 27, 2017 through October 31, 2021. No claim form; the opt-out and objection date is February 4, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-04",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $825,000, split by workweeks, for non-exempt Instructional Aides (or similar titles) of ChanceLight, Inc. or Spectrum Center, Inc. in Cal…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/sanchez-chancelight-california-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "chancelight",
+    "825k",
+    "california",
+    "wage"
    ]
   },
   {
@@ -8012,10 +8552,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "At least $1,000 each for Texas Gloria's servers paid under $7.25 an hour in cash wages from July 2020 through 2023, more for servers with more hours.",
-   "claim_url": null,
+   "claim_url": "https://www.gloriasflsasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/glorias-restaurant-server-flsa-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#glorias-restaurant-employee-wages-texas"
+   ],
    "added": "2026-12-19",
    "first_seen": "2026-12-19",
    "keywords": [
@@ -8301,6 +8843,35 @@
    ]
   },
   {
+   "id": "oca-flynn-goodwill-california-wage-paga-class-action-settlement",
+   "title": "Goodwill East Bay $875K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $875,000, split by workweeks, for non-exempt hourly employees of Goodwill Industries of the Greater East Bay (now Goodwill of the San Francisco Bay) from January 7, 2018 through September 20, 2025. No claim form; the opt-out and objection date is February 8, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-08",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $875,000, split by workweeks, for non-exempt hourly employees of Goodwill Industries of the Greater East Bay (now Goodwill of the San Fra…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/flynn-goodwill-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "goodwill",
+    "east",
+    "bay",
+    "875k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-laguna-honda-hospital-patients-rights-class-action-settlement",
    "title": "Laguna Honda Hospital $5.75M Settlement — Paid Automatically",
    "summary": "$750, or a $1,000 base plus a share sized by days of residence, paid automatically to Laguna Honda Hospital residents and patients sent a privacy violation notice.",
@@ -8380,6 +8951,63 @@
     "amgen",
     "security",
     "amgn"
+   ]
+  },
+  {
+   "id": "oca-castellanos-ball-horticultural-california-wage-paga-class-action-settlement",
+   "title": "Ball Horticultural $250K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $250,000, split by workweeks, for non-exempt Ball Horticultural Company employees in California from March 21, 2021 through May 3, 2026. No claim form; the opt-out and objection date is February 9, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-09",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $250,000, split by workweeks, for non-exempt Ball Horticultural Company employees in California from March 21, 2021 through May 3, 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/castellanos-ball-horticultural-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "ball",
+    "horticultural",
+    "250k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-garcia-national-tire-wholesale-california-wage-paga-class-action-settlement",
+   "title": "National Tire Wholesale $600K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $600,000, split by workweeks, for hourly non-exempt National Tire Wholesale employees in California from April 29, 2021 through December 5, 2025. No claim form; the opt-out date is February 9, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-09",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $600,000, split by workweeks, for hourly non-exempt National Tire Wholesale employees in California from April 29, 2021 through December…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/garcia-national-tire-wholesale-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "national",
+    "tire",
+    "wholesale",
+    "600k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -8511,10 +9139,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "People notified of the October 2025 Fried Frank law firm breach can claim a pro rata cash payment or up to $2,500 in losses, plus a year of credit monitoring.",
-   "claim_url": null,
+   "claim_url": "https://www.ffhsjsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/fried-frank-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#fried-frank-harris-shriver-and-jacobson-data-breach"
+   ],
    "added": "2026-12-13",
    "first_seen": "2026-12-13",
    "keywords": [
@@ -8523,7 +9153,10 @@
     "data",
     "breach",
     "2",
-    "500"
+    "500",
+    "harris",
+    "shriver",
+    "jacobson"
    ]
   },
   {
@@ -8689,10 +9322,12 @@
    "proof": "none",
    "proof_label": "No proof required",
    "payout": "$50 per household on a sworn statement, or up to $1,000 with receipts, for U.S. buyers of Krave, Se7en or Krave Hydroxy kratom or 7-OH products.",
-   "claim_url": null,
+   "claim_url": "https://www.kravekratomsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/false-advertising/krave-kratom-7-oh-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#krave-kratom"
+   ],
    "added": "2026-12-16",
    "first_seen": "2026-12-16",
    "keywords": [
@@ -8716,10 +9351,12 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "$842K settlement fund (individual payout not stated)",
-   "claim_url": null,
+   "claim_url": "https://herbertfeessettlement.com/",
    "info_url": "https://openclassactions.com/settlements/overdraft-fees/oceanfirst-bank-overdraft-fees-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#oceanfirst-bank-overdraft-fees"
+   ],
    "added": "2026-12-15",
    "first_seen": "2026-12-15",
    "keywords": [
@@ -8741,10 +9378,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "$60 cash or up to $3,500 in documented losses, plus $50 more for California residents and two years of credit monitoring.",
-   "claim_url": null,
+   "claim_url": "https://cnhisettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/cnhi-data-breach-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#cnhi-data-breach"
+   ],
    "added": "2026-12-15",
    "first_seen": "2026-12-15",
    "keywords": [
@@ -8767,10 +9406,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "$65 with no documents or up to $2,500 in documented losses, plus two years of medical identity monitoring, for people affected by the October 2025 Greater Ment…",
-   "claim_url": null,
+   "claim_url": "https://gmhnydatasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/greater-mental-health-of-new-york-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#greater-mental-health-of-new-york-data-breach"
+   ],
    "added": "2026-12-05",
    "first_seen": "2026-12-05",
    "keywords": [
@@ -8782,7 +9423,8 @@
     "breach",
     "65",
     "2",
-    "500"
+    "500",
+    "york"
    ]
   },
   {
@@ -8798,10 +9440,12 @@
    "proof": "id_required",
    "proof_label": "Claim ID or notice code required",
    "payout": "An equal share, estimated at $1,693.04 (capped at $5,000), for people who applied to Aecon Pacific Northwest jobs in Washington whose postings left out the pay…",
-   "claim_url": null,
+   "claim_url": "https://aeconepoasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/aecon-washington-job-postings-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#aecon-group-job-postings-washington"
+   ],
    "added": "2026-12-16",
    "first_seen": "2026-12-16",
    "keywords": [
@@ -8843,6 +9487,34 @@
     "message",
     "42",
     "16"
+   ]
+  },
+  {
+   "id": "oca-cintas-california-wage-paga-class-action-settlement",
+   "title": "Cintas $4.8M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $4,800,000, split by workweeks, for non-exempt or hourly employees of Cintas Corporation and three affiliates in California from December 3, 2020 through December 13, 2025. No claim form; the opt-out and objection date is February 16, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-16",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $4,800,000, split by workweeks, for non-exempt or hourly employees of Cintas Corporation and three affiliates in California from December…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/cintas-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "cinta",
+    "4",
+    "8m",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -9152,6 +9824,33 @@
     "doj",
     "perm",
     "hiring"
+   ]
+  },
+  {
+   "id": "oca-lozano-ameriflight-california-wage-paga-class-action-settlement",
+   "title": "Ameriflight $175K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $175,000, split by workweeks, for non-exempt hourly Ameriflight employees in California from January 9, 2021 through May 12, 2026 who did not sign an arbitration agreement. No claim form; the opt-out and objection date is February 19, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-19",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $175,000, split by workweeks, for non-exempt hourly Ameriflight employees in California from January 9, 2021 through May 12, 2026 who did…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/lozano-ameriflight-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "ameriflight",
+    "175k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -9562,8 +10261,8 @@
    "states": [],
    "deadline": "2027-02-26",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
    "payout": "A pro rata share of a $48.75 million SEC distribution fund for investors who bought Volkswagen Group of America Finance 144A bonds (seven CUSIPs) between Nov.…",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/securities/volkswagen-sec-bondholder-distribution-fund.php",
@@ -9715,6 +10414,34 @@
    ]
   },
   {
+   "id": "oca-abbott-infant-formula-securities-class-action-settlement",
+   "title": "$88.5M Abbott Securities Settlement (ABT) — About $0.16 a Share",
+   "summary": "A pro rata share of $88.5 million, est. $0.16 a share before fees, for investors who bought Abbott Laboratories common stock from Feb. 19, 2021 through Oct. 19, 2022.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-02",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of $88.5 million, est.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/abbott-infant-formula-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "88",
+    "5m",
+    "abbott",
+    "security",
+    "abt",
+    "0",
+    "16",
+    "share"
+   ]
+  },
+  {
    "id": "oca-bofa-securities-treasury-restitution-fund",
    "title": "BofA Securities $3.6M Treasury Restitution Fund",
    "summary": "A share of a $3.6 million BofA Securities fund for parties that traded eligible U.S. Treasury securities or futures from about Nov. 2014 to April 2020.",
@@ -9856,6 +10583,35 @@
     "california",
     "phone",
     "fee"
+   ]
+  },
+  {
+   "id": "oca-cs-disco-securities-class-action-settlement",
+   "title": "CS Disco $11.5M Securities Settlement (LAW) — About $0.62 a Share",
+   "summary": "A pro rata share of $11.5 million, an estimated average of about $0.62 a share before fees ($0.37 after), for investors who bought CS Disco (LAW) common stock from Sept. 3, 2021 through Aug. 11, 2022; brokerage records required.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-08",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of $11.5 million, an estimated average of about $0.62 a share before fees ($0.37 after), for investors who bought CS Disco (LAW) common stock…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/cs-disco-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "cs",
+    "disco",
+    "11",
+    "5m",
+    "security",
+    "law",
+    "0",
+    "62",
+    "share"
    ]
   },
   {
@@ -10180,6 +10936,35 @@
    ]
   },
   {
+   "id": "oca-cbiz-moveit-data-breach-class-action-settlement",
+   "title": "CBIZ $7.2M MOVEit Data Breach Settlement — Up to $10,000 or $100 Cash",
+   "summary": "Up to $10,000 in documented losses or $100 cash, plus credit monitoring, for about 586,000 people CBIZ notified about the 2023 MOVEit breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-16",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Up to $10,000 in documented losses or $100 cash, plus credit monitoring, for about 586,000 people CBIZ notified about the 2023 MOVEit breach.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/cbiz-moveit-data-breach-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-10-31",
+   "first_seen": "2026-10-31",
+   "keywords": [
+    "cbiz",
+    "7",
+    "2m",
+    "moveit",
+    "data",
+    "breach",
+    "10",
+    "000",
+    "100"
+   ]
+  },
+  {
    "id": "oca-crestwyn-acadia-data-breach-settlement",
    "title": "Crestwyn & Acadia Data Breach Settlement — $40 or Up to $4,000",
    "summary": "A $40 cash payment with no documents, documented losses up to $4,000, and two years of medical identity monitoring for people notified of the January 2024 Crestwyn Behavioral Health email breach.",
@@ -10349,6 +11134,33 @@
    ]
   },
   {
+   "id": "oca-swag-ii-otonomo-spac-stockholder-class-action-settlement",
+   "title": "$12.5M SWAG II (Otonomo) SPAC Stockholder Settlement",
+   "summary": "Holders of Software Acquisition Group Inc. II Class A stock who did not redeem before the 5:00 p.m. ET August 10, 2021 redemption deadline for the Otonomo merger can claim a pro rata share of $12.5 million.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-22",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "ET August 10, 2021 redemption deadline for the Otonomo merger can claim a pro rata share of $12.5 million.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/swag-ii-otonomo-spac-stockholder-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "12",
+    "5m",
+    "swag",
+    "ii",
+    "otonomo",
+    "spac",
+    "stockholder"
+   ]
+  },
+  {
    "id": "oca-cae-securities-class-action-settlement",
    "title": "$38.25M CAD CAE Inc. Securities Settlement",
    "summary": "A pro rata share of $38.25 million CAD for people who bought CAE shares from August 2022 to May 2024 and held some in early 2024.",
@@ -10399,6 +11211,30 @@
     "0",
     "04",
     "share"
+   ]
+  },
+  {
+   "id": "ca-settlements-dovenmuehle-mortgage-fees-california",
+   "title": "Dovenmuehle Mortgage - Fees (California) Class Action Settlement",
+   "summary": "You may be covered by this settlement if you paid a fee to Dovenmuehle Mortgage for making your California mortgage payment by phone between December 23, 2021 and November 1, 2026.",
+   "category": "Fees (California)",
+   "states": [],
+   "deadline": "2027-03-25",
+   "deadline_type": "claim",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "$12",
+   "claim_url": "https://www.dmiphonefeesettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#dovenmuehle-mortgage-fees-california",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "dovenmuehle",
+    "mortgage",
+    "fee",
+    "california"
    ]
   },
   {
@@ -10511,6 +11347,35 @@
    ]
   },
   {
+   "id": "oca-turquoise-hill-rio-tinto-quebec-securities-class-action-settlement",
+   "title": "$22.66M CAD Turquoise Hill & Rio Tinto Securities Settlement (TRQ)",
+   "summary": "A pro rata share of $22.66 million CAD for investors anywhere who bought Turquoise Hill (TRQ) shares in non-U.S. transactions from July 31, 2018 to July 31, 2019 and held some past July 15, 2019.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-29",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of $22.66 million CAD for investors anywhere who bought Turquoise Hill (TRQ) shares in non-U.S. transactions from July 31, 2018 to July 31, 20…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/turquoise-hill-rio-tinto-quebec-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "22",
+    "66m",
+    "cad",
+    "turquoise",
+    "hill",
+    "rio",
+    "tinto",
+    "security",
+    "trq"
+   ]
+  },
+  {
    "id": "oca-bigelow-tea-new-york-made-in-usa-class-action-settlement",
    "title": "Bigelow Tea $2.5M New York “Manufactured in the USA” Settlement — Up to $10 Without a Receipt",
    "summary": "$0.50 a box, up to $10 without a receipt or $20 with one, for New York store buyers of 14 Bigelow teas from Feb. 20, 2020 to Aug. 5, 2021. Separate from the California case.",
@@ -10570,6 +11435,31 @@
    ]
   },
   {
+   "id": "oca-scana-sec-fair-fund",
+   "title": "SCANA $25M SEC Fair Fund (SCG)",
+   "summary": "A share of a $25 million SEC Fair Fund for investors who bought SCANA (SCG) common stock between March 12, 2015 and September 26, 2017.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-30",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A share of a $25 million SEC Fair Fund for investors who bought SCANA (SCG) common stock between March 12, 2015 and September 26, 2017.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/scana-sec-fair-fund.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "scana",
+    "25m",
+    "sec",
+    "fair",
+    "scg"
+   ]
+  },
+  {
    "id": "oca-hyundai-kia-multistate-immobilizer-theft-settlement",
    "title": "Hyundai & Kia Multistate Immobilizer Theft Settlement",
    "summary": "Up to $4,500 for theft damage to an eligible Hyundai or Kia that had the free anti-theft software upgrade installed or scheduled.",
@@ -10607,10 +11497,12 @@
    "proof": "documentation",
    "proof_label": "Documentation or proof of purchase required",
    "payout": "A pro rata share of $800,000 for people who bought tickets for the canceled March 2020 Glenn Beck cruise and never got a full refund.",
-   "claim_url": null,
+   "claim_url": "https://www.cruiserefundsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/glenn-beck-cruise-thru-history-refund-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#glenn-beck-cruise-thru-history"
+   ],
    "added": "2026-11-05",
    "first_seen": "2026-11-05",
    "keywords": [
@@ -10870,6 +11762,35 @@
    ]
   },
   {
+   "id": "oca-cloudera-doj-perm-hiring-discrimination-back-pay-settlement",
+   "title": "Cloudera $1.4M DOJ Back Pay Fund for U.S. PERM Job Applicants",
+   "summary": "Back pay for U.S. workers who tried to apply for Cloudera PERM-related jobs from March 2024 to January 2025.",
+   "category": "Employment",
+   "states": [],
+   "deadline": "2027-04-11",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$1.4M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/employment-law/cloudera-doj-perm-hiring-discrimination-back-pay-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "cloudera",
+    "1",
+    "4m",
+    "doj",
+    "back",
+    "pay",
+    "perm",
+    "job",
+    "applicant"
+   ]
+  },
+  {
    "id": "oca-eeoc-cvent-age-discrimination-settlement",
    "title": "Cvent EEOC Age Discrimination Settlement — Job Applicants 40 and Older",
    "summary": "A share of an EEOC fund for U.S. residents 40 and older who applied for and were not hired into Cvent Sales, Marketing, Technology or HR jobs, 2013–2022.",
@@ -11044,8 +11965,8 @@
    ],
    "deadline": "2027-04-22",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
    "payout": null,
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/real-estate/oregon-tax-foreclosure-surplus-proceeds-class-action-settlement.php",
@@ -11200,11 +12121,13 @@
    "deadline_type": "automatic",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": null,
-   "claim_url": null,
+   "payout": "Varies",
+   "claim_url": "https://www.dcsubscriptionsettlement.com/",
    "info_url": "https://openclassactions.com/settlements/amazon-prime-dc-delivery-exclusion-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#amazon-prime-dc-subscriptions"
+   ],
    "added": "2026-12-19",
    "first_seen": "2026-12-19",
    "keywords": [
@@ -12320,59 +13243,6 @@
    ]
   },
   {
-   "id": "oca-anadarko-securities-class-action-settlement",
-   "title": "Anadarko $114.5M Securities Settlement (APC)",
-   "summary": "A share of a proposed $114.5M fund for buyers of Anadarko common stock from Feb. 20, 2015 to May 2, 2017; awaiting preliminary approval, no claim form yet.",
-   "category": "Securities",
-   "states": [],
-   "deadline": null,
-   "deadline_type": "unknown",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "A share of a proposed $114.5M fund for buyers of Anadarko common stock from Feb. 20, 2015 to May 2, 2017",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/anadarko-securities-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-01",
-   "first_seen": "2026-10-01",
-   "keywords": [
-    "anadarko",
-    "114",
-    "5m",
-    "security",
-    "apc"
-   ]
-  },
-  {
-   "id": "oca-apple-intelligence-settlement-deadline-december-21-last-chance",
-   "title": "Apple Intelligence Settlement Deadline Is Dec. 21: Last Chance to File",
-   "summary": "",
-   "category": null,
-   "states": [],
-   "deadline": null,
-   "deadline_type": "unknown",
-   "proof": "unknown",
-   "proof_label": "Proof requirement not verified",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/news/apple-intelligence-settlement-deadline-december-21-last-chance.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "apple",
-    "intelligence",
-    "deadline",
-    "dec",
-    "21",
-    "last",
-    "chance",
-    "file"
-   ]
-  },
-  {
    "id": "oca-arlopu-slide-playset-entrapment-recall",
    "title": "Arlopu Slide Playset Recall — Free Repair Kit",
    "summary": "",
@@ -12454,6 +13324,35 @@
     "unit",
     "free",
     "replacement"
+   ]
+  },
+  {
+   "id": "oca-cortez-duarte-bay-center-foods-california-wage-paga-class-action-settlement",
+   "title": "Bay Center Foods $470K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Non-exempt Bay Center Foods employees in California, January 31, 2021 – December 31, 2025. Automatic payment; no claim form. Final approval hearing March 15, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$470K settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/cortez-duarte-bay-center-foods-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "bay",
+    "center",
+    "food",
+    "470k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -12694,6 +13593,35 @@
    ]
   },
   {
+   "id": "oca-frey-brian-cox-mechanical-california-wage-paga-class-action-settlement",
+   "title": "Brian Cox Mechanical $297K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Non-exempt Brian Cox Mechanical employees in California, November 4, 2023 – September 18, 2026. Automatic payment; no claim form. Final approval hearing February 19, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$297K settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/frey-brian-cox-mechanical-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "brian",
+    "cox",
+    "mechanical",
+    "297k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-bright-lending-class-action-settlement",
    "title": "Bright Lending $15M Settlement — Automatic Payments and Debt Cancellation",
    "summary": "Automatic cash from a $15M fund for Bright Lending borrowers who repaid a loan, and canceled balances on unpaid loans from 2020 to 2024.",
@@ -12775,6 +13703,33 @@
    ]
   },
   {
+   "id": "oca-fee-cambridge-management-california-wage-class-action-settlement",
+   "title": "Cambridge Management $250K California Wage Settlement — Automatic Payment",
+   "summary": "An automatic share of $250,000, split by workweeks, for non-exempt Cambridge Management employees in California from Oct 2018 to Jul 2025. No claim form; the opt-out date (Nov 2, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $250,000, split by workweeks, for non-exempt Cambridge Management employees in California from Oct 2018 to Jul 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/fee-cambridge-management-california-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "cambridge",
+    "management",
+    "250k",
+    "california",
+    "wage"
+   ]
+  },
+  {
    "id": "oca-capital-one-canada-data-breach-class-action-settlement",
    "title": "Capital One Canada Data Breach Settlement — $35M CAD (Claims Not Open Yet)",
    "summary": "Up to $25,000 CAD in documented costs, lost-time payments of up to $275 CAD and annual-fee refunds for Canadians outside Québec notified of the 2019 breach.",
@@ -12826,36 +13781,6 @@
     "military",
     "lending",
     "act"
-   ]
-  },
-  {
-   "id": "oca-cbiz-moveit-data-breach-class-action-settlement",
-   "title": "CBIZ $7.2M MOVEit Data Breach Settlement — Up to $10,000 or $100 Cash (Claims Not Open Yet)",
-   "summary": "Up to $10,000 in documented losses or $100 cash, plus credit monitoring, for about 586,000 people CBIZ notified about the 2023 MOVEit breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": null,
-   "deadline_type": "unknown",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $10,000 in documented losses or $100 cash, plus credit monitoring, for about 586,000 people CBIZ notified about the 2023 MOVEit breach.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/cbiz-moveit-data-breach-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-31",
-   "first_seen": "2026-10-31",
-   "keywords": [
-    "cbiz",
-    "7",
-    "2m",
-    "moveit",
-    "data",
-    "breach",
-    "10",
-    "000",
-    "100",
-    "yet"
    ]
   },
   {
@@ -13118,6 +14043,35 @@
     "437",
     "5k",
     "dealership",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-olmos-dependable-highway-express-california-wage-paga-class-action-settlement",
+   "title": "Dependable Highway Express $500K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $500,000, split by workweeks, for non-exempt Dependable Highway Express warehouse workers in California from Sep 2019 to Mar 2025. No claim form; the opt-out date (Oct 19, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $500,000, split by workweeks, for non-exempt Dependable Highway Express warehouse workers in California from Sep 2019 to Mar 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/olmos-dependable-highway-express-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "dependable",
+    "highway",
+    "express",
+    "500k",
+    "california",
     "wage",
     "paga"
    ]
@@ -13825,6 +14779,34 @@
    ]
   },
   {
+   "id": "oca-narez-hillside-foodmart-california-wage-paga-class-action-settlement",
+   "title": "Hillside Foodmart $895K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $895,000, split by workweeks, for non-exempt Hillside Foodmart employees in California from Nov 2017 to May 2024. No claim form; the opt-out date (Aug 31, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $895,000, split by workweeks, for non-exempt Hillside Foodmart employees in California from Nov 2017 to May 2024.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/narez-hillside-foodmart-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "hillside",
+    "foodmart",
+    "895k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-hughes-federal-credit-union-repossession-class-action-settlement",
    "title": "Hughes Federal Credit Union $7M Repossession Settlement — Automatic Checks",
    "summary": "Automatic checks averaging an estimated $1,067, plus erased deficiency balances, for borrowers whose vehicles Hughes repossessed in Arizona from 2019 to 2023.",
@@ -13926,6 +14908,34 @@
     "casino",
     "mobile",
     "game"
+   ]
+  },
+  {
+   "id": "oca-arellano-intelligent-scm-california-wage-paga-class-action-settlement",
+   "title": "Intelligent SCM $186K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Hourly non-exempt Intelligent SCM LLC (American Worldwide Agencies) employees in California, March 14, 2020 – June 30, 2026. Automatic payment; no claim form. Final approval hearing January 28, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$186K settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/arellano-intelligent-scm-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "intelligent",
+    "scm",
+    "186k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -14090,6 +15100,36 @@
    ]
   },
   {
+   "id": "oca-guidry-kids-kare-schools-california-wage-paga-class-action-settlement",
+   "title": "Kids Kare Schools $1.95M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Non-exempt Kids Kare Schools employees in California, June 6, 2020 – June 10, 2025. Automatic payment; no claim form. Final approval hearing February 18, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$1.95M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/guidry-kids-kare-schools-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "kid",
+    "kare",
+    "school",
+    "1",
+    "95m",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-kidsview-infant-bouncer-recall",
    "title": "Kidsview Infant Bouncer Recall — Amazon Gift Card",
    "summary": "",
@@ -14169,6 +15209,63 @@
     "adapter",
     "free",
     "replacement"
+   ]
+  },
+  {
+   "id": "oca-del-cid-bernal-laco-wing-california-wage-paga-class-action-settlement",
+   "title": "Laco-Wing $115K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $115,000, split by workweeks, for non-exempt Laco-Wing employees in California from Mar 2019 to Aug 2025. No claim form; the opt-out date (Oct 16, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $115,000, split by workweeks, for non-exempt Laco-Wing employees in California from Mar 2019 to Aug 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/del-cid-bernal-laco-wing-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "lacowing",
+    "115k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-apple-intelligence-settlement-deadline-december-21-last-chance",
+   "title": "Last Day for iPhone Owners to Claim From Apple’s $250 Million AI Settlement: How to File",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "$250 Million settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/apple-intelligence-settlement-deadline-december-21-last-chance.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-20",
+   "keywords": [
+    "last",
+    "day",
+    "iphone",
+    "owner",
+    "apple",
+    "250",
+    "million",
+    "ai",
+    "how",
+    "file"
    ]
   },
   {
@@ -14414,6 +15511,62 @@
    ]
   },
   {
+   "id": "oca-santiago-modern-concepts-california-wage-paga-class-action-settlement",
+   "title": "Modern Concepts $175K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $175,000, split by workweeks, for non-exempt Modern Concepts employees in California from Mar 2019 to Oct 2025. No claim form; the opt-out date (Nov 9, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $175,000, split by workweeks, for non-exempt Modern Concepts employees in California from Mar 2019 to Oct 2025.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/santiago-modern-concepts-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "modern",
+    "concept",
+    "175k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-rivas-moore-foundations-california-wage-paga-class-action-settlement",
+   "title": "Moore Foundations $365K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Non-exempt hourly Moore Foundations employees in California, March 1, 2019 – December 12, 2024. Automatic payment; no claim form. Final approval hearing January 26, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$365K settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/rivas-moore-foundations-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "moore",
+    "foundation",
+    "365k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "ca-settlements-my-little-steamer",
    "title": "My Little Steamer Class Action Settlement",
    "summary": "This settlement aims to cover anyone who purchased a Joy/JM-branded My Little Steamer between January 1, 2002 and December 31, 2020.",
@@ -14456,6 +15609,30 @@
     "deadline",
     "dec",
     "19",
+    "2026"
+   ]
+  },
+  {
+   "id": "oca-class-action-settlement-deadlines-today-new-class-actions-december-20-2026",
+   "title": "New Settlements and Deadlines: Dec. 20, 2026",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-settlement-deadlines-today-new-class-actions-december-20-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "deadline",
+    "dec",
+    "20",
     "2026"
    ]
   },
@@ -14741,6 +15918,63 @@
    ]
   },
   {
+   "id": "oca-de-leon-ruano-peachtree-hospitality-california-wage-paga-class-action-settlement",
+   "title": "Peachtree Hospitality $1.9M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "Hourly non-exempt Peachtree Hospitality Management employees in California, February 3, 2020 – April 27, 2026. Automatic payment; no claim form. Final approval hearing January 22, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$1.9M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/de-leon-ruano-peachtree-hospitality-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "peachtree",
+    "hospitality",
+    "1",
+    "9m",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-watson-pier-39-california-wage-paga-class-action-settlement",
+   "title": "Pier 39 $640K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $640,000, split by workweeks, for non-exempt Pier 39 employees in California from Aug 2019 to Oct 2024. No claim form; the opt-out date (Oct 29, 2026) has passed.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $640,000, split by workweeks, for non-exempt Pier 39 employees in California from Aug 2019 to Oct 2024.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/watson-pier-39-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "pier",
+    "39",
+    "640k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-ppl-cdpap-caregivers-settlement",
    "title": "PPL $162M New York CDPAP Caregiver Wage Settlement — Automatic ~$680 Payments",
    "summary": "",
@@ -14805,12 +16039,10 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "Automatic checks from a $6.5 million fund, plus $2,000 off deficiency balances, for borrowers sent a repossession notice by Prestige Financial.",
-   "claim_url": "https://www.prestigenoticeclass.com/",
+   "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/prestige-financial-services-repossession-class-action-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#prestige-financial-services-vehicle-repossession"
-   ],
+   "also_listed_at": [],
    "added": "2026-11-06",
    "first_seen": "2026-11-06",
    "keywords": [
@@ -15143,6 +16375,31 @@
     "paga",
     "paid",
     "automatically"
+   ]
+  },
+  {
+   "id": "oca-class-action-settlements-deadlines-new-lawsuits-week-of-december-21-2026",
+   "title": "Settlement Deadlines and New Class Actions: Week of Dec. 21, 2026",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-settlements-deadlines-new-lawsuits-week-of-december-21-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-21",
+   "keywords": [
+    "deadline",
+    "week",
+    "dec",
+    "21",
+    "2026"
    ]
   },
   {
@@ -15862,14 +17119,14 @@
   {
    "id": "oca-zonolite-vermiculite-attic-insulation-class-action-settlement",
    "title": "Zonolite Vermiculite Attic Insulation Trust (ZAI Trust)",
-   "summary": "Up to 55% of removal/containment costs (max $4,934.72) · product ID + cost proof required · rolling, no fixed deadline",
+   "summary": "35.75% of removal/containment costs for new claims (max $3,508.36) · product ID + cost proof required · rolling, no fixed deadline",
    "category": "Consumer Products",
    "states": [],
    "deadline": null,
    "deadline_type": "unknown",
    "proof": "documentation",
    "proof_label": "Documentation or proof of purchase required",
-   "payout": "Up to 55% of removal/containment costs (max $4,934.72)",
+   "payout": "35.75% of removal/containment costs for new claims (max $3,508.36)",
    "claim_url": "https://www.zonoliteatticinsulation.com/Hm1.aspx",
    "info_url": "https://openclassactions.com/settlements/zonolite-vermiculite-attic-insulation-class-action-settlement.php",
    "source": "openclassactions",
