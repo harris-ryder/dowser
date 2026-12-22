@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T19:02:57.176Z",
+ "generated_at": "2026-12-22T16:51:34.444Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 614,
+ "count": 615,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -2088,160 +2088,60 @@
    ]
   },
   {
-   "id": "oca-apple-intelligence-siri-false-advertising-class-action-settlement",
-   "title": "$250M Apple Intelligence Siri Settlement — $25 to $95 per iPhone",
-   "summary": "A $25 payment per eligible iPhone, adjustable pro rata up to $95, for U.S. buyers of an iPhone 15 Pro, 15 Pro Max or any iPhone 16 model between June 10, 2024 and March 29, 2025 who expected Siri Apple Intelligence features they did not get; the serial number or Apple Account email stands in for a receipt.",
-   "category": "Consumer Products",
+   "id": "ca-settlements-american-renal-management-data-breach",
+   "title": "American Renal Management - Data Breach Class Action Settlement",
+   "summary": "You may be covered by this settlement if your private information was potentially impacted by the American Renal Management data breach that took place between February 21, 2024 and March 1, 2024.",
+   "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-21",
    "deadline_type": "claim",
    "proof": "none",
    "proof_label": "No proof required",
-   "payout": "A $25 payment per eligible iPhone, adjustable pro rata up to $95, for U.S. buyers of an iPhone 15 Pro, 15 Pro Max or any iPhone 16 model between June 10, 2024…",
-   "claim_url": "https://www.smartphoneaisettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/false-advertising/apple-intelligence-siri-false-advertising-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#iphone-siri-apple-intelligence"
-   ],
-   "added": "2026-09-21",
-   "first_seen": "2026-09-21",
-   "keywords": [
-    "250m",
-    "apple",
-    "intelligence",
-    "siri",
-    "25",
-    "95",
-    "iphone"
-   ]
-  },
-  {
-   "id": "oca-american-bankers-insurance-depreciation-class-action-settlement",
-   "title": "American Bankers Insurance Depreciation Settlement — 100% Back Plus Interest",
-   "summary": "ABIC property policyholders in nine states whose structural damage claims had labor depreciation withheld can claim all of it back plus 5% interest.",
-   "category": "Insurance",
-   "states": [],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/american-bankers-insurance-depreciation-class-action-settlement.php",
-   "source": "openclassactions",
+   "payout": "$100 - $5,100",
+   "claim_url": "https://www.ircsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#american-renal-management-data-breach",
+   "source": "classaction.org",
    "also_listed_at": [],
-   "added": "2026-12-20",
-   "first_seen": "2026-12-20",
+   "added": null,
+   "first_seen": "2026-12-22",
    "keywords": [
     "american",
-    "banker",
-    "insurance",
-    "depreciation",
-    "100",
-    "back",
-    "plus",
-    "interest"
-   ]
-  },
-  {
-   "id": "oca-asure-software-bipa-class-action-settlement",
-   "title": "Asure Software BIPA Settlement — Est. $950 to $2,800",
-   "summary": "An estimated $950 to $2,800 for workers who used an Asure timeclock at a Packers Sanitation Service facility in Illinois from 2017 to 2026.",
-   "category": "Privacy",
-   "states": [
-    "IL"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $950 to $2,800 for workers who used an Asure timeclock at a Packers Sanitation Service facility in Illinois from 2017 to 2026.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/privacy/asure-software-bipa-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-26",
-   "first_seen": "2026-10-26",
-   "keywords": [
-    "asure",
-    "software",
-    "bipa",
-    "est",
-    "950",
-    "2",
-    "800"
-   ]
-  },
-  {
-   "id": "oca-auxilio-mutuo-data-breach-settlement",
-   "title": "Auxilio Mutuo Hospital Data Breach Class Action Settlement — $25 or Up to $2,500",
-   "summary": "A $25 cash payment or up to $2,500 in documented losses, plus two years of credit and medical monitoring, for about 41,000 people notified of the Hospital Español Auxilio Mutuo data incident.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A $25 cash payment or up to $2,500 in documented losses, plus two years of credit and medical monitoring, for about 41,000 people notified of the Hospital Espa…",
-   "claim_url": "https://www.hospitalespanolauxiliosettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/auxilio-mutuo-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#hospital-espanol-auxilio-mutuo-de-puerto-rico"
-   ],
-   "added": "2026-10-20",
-   "first_seen": "2026-10-20",
-   "keywords": [
-    "auxilio",
-    "mutuo",
-    "hospital",
+    "renal",
+    "management",
     "data",
-    "breach",
-    "25",
-    "2",
-    "500",
-    "espanol",
-    "de",
-    "puerto",
-    "rico"
+    "breach"
    ]
   },
   {
-   "id": "oca-benworth-capital-data-breach-settlement",
-   "title": "Benworth Capital Data Breach Settlement — $50 or Up to $5,000",
-   "summary": "$50 with no documentation, or up to $5,000 in documented losses, plus automatic credit monitoring, for people notified of the May 2025 Benworth Capital data incident.",
+   "id": "ca-settlements-benworth-capital-partners-data-breach",
+   "title": "Benworth Capital Partners - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your private information was impacted by the May 2025 data breach involving Benworth Capital Partners.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-21",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$50 with no documentation, or up to $5,000 in documented losses, plus automatic credit monitoring, for people notified of the May 2025 Benworth Capital data in…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$50 - $5,000",
    "claim_url": "https://benworthdatasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/benworth-capital-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#benworth-capital-partners-data-breach"
-   ],
-   "added": "2026-10-11",
-   "first_seen": "2026-10-11",
+   "info_url": "https://www.classaction.org/settlements#benworth-capital-partners-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
    "keywords": [
     "benworth",
     "capital",
+    "partner",
     "data",
-    "breach",
-    "50",
-    "5",
-    "000",
-    "partner"
+    "breach"
    ]
   },
   {
    "id": "oca-big-joe-california-north-wage-paga-class-action-settlement",
    "title": "Big Joe California North $350K Wage & PAGA Settlement — Automatic Payment",
-   "summary": "An automatic share of $350,000, split by workweeks, for hourly and non-exempt Big Joe California North employees in California since May 13, 2021. No claim form; December 21, 2026 is the opt-out date.",
-   "category": "Employment",
+   "summary": "",
+   "category": null,
    "states": [
     "CA"
    ],
@@ -2249,7 +2149,7 @@
    "deadline_type": "opt_out",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "An automatic share of $350,000, split by workweeks, for hourly and non-exempt Big Joe California North employees in California since May 13, 2021.",
+   "payout": "$350K settlement fund (individual payout not stated)",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/paga/big-joe-california-north-wage-paga-class-action-settlement.php",
    "source": "openclassactions",
@@ -2267,57 +2167,26 @@
    ]
   },
   {
-   "id": "oca-connectamerica-tcpa-prerecorded-calls-class-action-settlement",
-   "title": "ConnectAmerica Robocall Settlement — An Estimated $275",
-   "summary": "An estimated $275 for people who got ConnectAmerica.com prerecorded calls on a cell number they never gave the company.",
-   "category": "TCPA",
+   "id": "ca-settlements-connectamerica-unwanted-calls",
+   "title": "ConnectAmerica - Unwanted Calls Class Action Settlement",
+   "summary": "You may be included in this settlement if you received at least one pre-recorded message to your cell phone from ConnectAmerica between April 1, 2021 and September 22, 2026.",
+   "category": "Unwanted Calls",
    "states": [],
    "deadline": "2026-12-21",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $275 for people who got ConnectAmerica.com prerecorded calls on a cell number they never gave the company.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$275",
    "claim_url": "https://connectamericatcpasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/tcpa/connectamerica-tcpa-prerecorded-calls-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#connectamerica-unwanted-calls"
-   ],
-   "added": "2026-10-26",
-   "first_seen": "2026-10-26",
+   "info_url": "https://www.classaction.org/settlements#connectamerica-unwanted-calls",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
    "keywords": [
     "connectamerica",
-    "robocall",
-    "estimated",
-    "275"
-   ]
-  },
-  {
-   "id": "oca-ecsi-data-breach-settlement",
-   "title": "ECSI $6.5M Data Breach Settlement — $100 or Up to $5,000",
-   "summary": "An estimated $100 with no documentation, or up to $5,000 documented, for people whose information was exposed in the 2023–2024 attack on ECSI’s website.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $100 with no documentation, or up to $5,000 documented, for people whose information was exposed in the 2023–2024 attack on ECSI’s website.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/ecsi-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-02",
-   "first_seen": "2026-10-02",
-   "keywords": [
-    "ecsi",
-    "6",
-    "5m",
-    "data",
-    "breach",
-    "100",
-    "5",
-    "000"
+    "unwanted",
+    "call"
    ]
   },
   {
@@ -2346,98 +2215,85 @@
    ]
   },
   {
-   "id": "oca-etairos-health-data-breach-settlement",
-   "title": "Etairos Health Data Breach Settlement — $75 or Up to $4,500",
-   "summary": "A flat $75, or up to $4,500 in documented losses and time, plus three years of credit monitoring, for current and former employees Etairos Health notified of its 2024 ransomware attack.",
-   "category": "Data Breach",
+   "id": "ca-settlements-hospital-espanol-auxilio-mutuo-de-puerto-rico",
+   "title": "Hospital Español Auxilio Mutuo de Puerto Rico Class Action Settlement",
+   "summary": "You may be included in this settlement if your personal information was exposed in the September 2023 Hospital Español Auxilio Mutuo de Puerto Rico data breach.",
+   "category": null,
    "states": [],
    "deadline": "2026-12-21",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A flat $75, or up to $4,500 in documented losses and time, plus three years of credit monitoring, for current and former employees Etairos Health notified of i…",
-   "claim_url": "https://etairoshealthsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/etairos-health-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#etairos-health-data-breach"
-   ],
-   "added": "2026-09-30",
-   "first_seen": "2026-09-30",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$25 - $2,500",
+   "claim_url": "https://www.hospitalespanolauxiliosettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#hospital-espanol-auxilio-mutuo-de-puerto-rico",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
    "keywords": [
-    "etairo",
-    "health",
-    "data",
-    "breach",
-    "75",
-    "4",
-    "500"
+    "hospital",
+    "espanol",
+    "auxilio",
+    "mutuo",
+    "de",
+    "puerto",
+    "rico"
    ]
   },
   {
-   "id": "oca-innovative-renal-care-data-breach-settlement",
-   "title": "Innovative Renal Care Data Breach Settlement — $100 or Up to $5,000",
-   "summary": "An estimated $100 with no documentation, or up to $5,000 documented, plus two years of credit monitoring, for people Innovative Renal Care notified of the 2024 breach.",
-   "category": "Data Breach",
+   "id": "ca-settlements-iphone-siri-apple-intelligence",
+   "title": "iPhone - Siri Apple Intelligence Class Action Settlement",
+   "summary": "You may be included in this settlement if you bought an iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 model between June 10, 2024 and March 29, 2025.",
+   "category": "Siri Apple Intelligence",
    "states": [],
    "deadline": "2026-12-21",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $100 with no documentation, or up to $5,000 documented, plus two years of credit monitoring, for people Innovative Renal Care notified of the 2024…",
-   "claim_url": "https://www.ircsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/innovative-renal-care-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#american-renal-management-data-breach"
-   ],
-   "added": "2026-09-21",
-   "first_seen": "2026-09-21",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Up to $95",
+   "claim_url": "https://www.smartphoneaisettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#iphone-siri-apple-intelligence",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
    "keywords": [
-    "innovative",
-    "renal",
-    "care",
-    "data",
-    "breach",
-    "100",
-    "5",
-    "000",
-    "american",
-    "management"
+    "iphone",
+    "siri",
+    "apple",
+    "intelligence"
    ]
   },
   {
-   "id": "oca-kroger-savings-club-prescription-pricing-class-action-settlement",
-   "title": "Kroger $17M Prescription Drug Pricing Settlement",
-   "summary": "pro rata share of a $17,000,000 fund, scaled to what you paid — no per-person estimate published · anyone in the U.S. who paid in whole or in part for a prescription at a Kroger-owned pharmacy using insurance (Dec 9, 2018 – Aug 23, 2026) · Notice ID & Confirmation Code needed online; documentation required at $8,000+",
-   "category": "Healthcare",
+   "id": "ca-settlements-kroger-prescription-drug-prices",
+   "title": "Kroger - Prescription Drug Prices Class Action Settlement",
+   "summary": "You may be included in this settlement if you paid for prescription drugs from Kroger using your insurance between December 9, 2018 and August 23, 2026.",
+   "category": "Prescription Drug Prices",
    "states": [],
    "deadline": "2026-12-21",
    "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "pro rata share of a $17,000,000 fund, scaled to what you paid — no per-person estimate published",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://www.krogersavingsclubsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/pharmaceuticals/kroger-savings-club-prescription-pricing-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#kroger-prescription-drug-prices"
-   ],
-   "added": "2026-08-15",
-   "first_seen": "2026-08-15",
+   "info_url": "https://www.classaction.org/settlements#kroger-prescription-drug-prices",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
    "keywords": [
     "kroger",
-    "17m",
     "prescription",
     "drug",
-    "pricing"
+    "price"
    ]
   },
   {
    "id": "oca-arellano-ohk-transport-california-wage-paga-class-action-settlement",
-   "title": "OHK Transport $195K Wage & PAGA Settlement — Automatic Payment",
-   "summary": "An automatic share of $195,000, split by workweeks, for non-exempt employees who worked for OHK Transport, LLC in California from August 26, 2021 through May 1, 2026. No claim form; December 21, 2026 is the opt-out date.",
-   "category": "Employment",
+   "title": "OHK Transport $195K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "",
+   "category": null,
    "states": [
     "CA"
    ],
@@ -2445,7 +2301,7 @@
    "deadline_type": "opt_out",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "An automatic share of $195,000, split by workweeks, for non-exempt employees who worked for OHK Transport, LLC in California from August 26, 2021 through May 1…",
+   "payout": "$195K settlement fund (individual payout not stated)",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/paga/arellano-ohk-transport-california-wage-paga-class-action-settlement.php",
    "source": "openclassactions",
@@ -2456,6 +2312,7 @@
     "ohk",
     "transport",
     "195k",
+    "california",
     "wage",
     "paga"
    ]
@@ -2488,97 +2345,10 @@
    ]
   },
   {
-   "id": "oca-prime-healthcare-pixel-privacy-settlement",
-   "title": "Prime Healthcare Pixel Privacy Settlement — $20 for Patient Portal Users",
-   "summary": "A $20 payment for Prime Healthcare patients who used a hospital patient portal from 2019 to 2023, plus a free year of medical privacy monitoring.",
-   "category": "Privacy",
-   "states": [],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A $20 payment for Prime Healthcare patients who used a hospital patient portal from 2019 to 2023, plus a free year of medical privacy monitoring.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/pixel-tracking/prime-healthcare-pixel-privacy-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-29",
-   "first_seen": "2026-10-29",
-   "keywords": [
-    "prime",
-    "healthcare",
-    "pixel",
-    "privacy",
-    "20",
-    "patient",
-    "portal",
-    "user"
-   ]
-  },
-  {
-   "id": "oca-stevens-community-medical-center-uninsured-discount-settlement",
-   "title": "Stevens Community Medical Center $1.4M Uninsured Refund Settlement",
-   "summary": "An extra 19%–20% discount, as a refund or debt reduction, for uninsured patients of the Morris, Minnesota hospital from April 2020 to 2025.",
-   "category": "Healthcare",
-   "states": [
-    "MN"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "$1.4M settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/stevens-community-medical-center-uninsured-discount-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-12-20",
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "steven",
-    "community",
-    "medical",
-    "center",
-    "1",
-    "4m",
-    "uninsured",
-    "refund"
-   ]
-  },
-  {
-   "id": "oca-telmate-viapath-data-breach-settlement",
-   "title": "Telmate / ViaPath Data Breach Settlement — $4.225M",
-   "summary": "An equal share of a $4,225,000 fund plus up to $5,000 in documented losses for people whose information was exposed in the August 2020 Telmate breach.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-21",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An equal share of a $4,225,000 fund plus up to $5,000 in documented losses for people whose information was exposed in the August 2020 Telmate breach.",
-   "claim_url": "https://www.telmatedatabreachsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/telmate-viapath-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#viapath-technologies-data-breach"
-   ],
-   "added": "2026-09-24",
-   "first_seen": "2026-09-24",
-   "keywords": [
-    "telmate",
-    "viapath",
-    "data",
-    "breach",
-    "4",
-    "225m",
-    "technology"
-   ]
-  },
-  {
    "id": "oca-vera-whole-health-washington-job-postings-class-action-settlement",
-   "title": "Vera Whole Health $2.925M Washington Job Postings Settlement — Est. $361, Automatic",
-   "summary": "An equal share of a $2,925,000 fund, estimated at about $361, paid automatically to people who applied to Vera Whole Health or Castlight Health jobs in Washington whose postings omitted pay and benefits.",
-   "category": "Employment",
+   "title": "Vera Whole Health $2.925M Washington Job Postings Settlement — Est. $361, Automatic Payment",
+   "summary": "",
+   "category": "Job Postings (Washington)",
    "states": [
     "WA"
    ],
@@ -2586,12 +2356,13 @@
    "deadline_type": "opt_out",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "An equal share of a $2,925,000 fund, estimated at about $361, paid automatically to people who applied to Vera Whole Health or Castlight Health jobs in Washing…",
+   "payout": "$2.925M settlement fund (individual payout not stated)",
    "claim_url": "https://epoasettlementvwhi.com/",
    "info_url": "https://openclassactions.com/settlements/wage-and-hours/vera-whole-health-washington-job-postings-class-action-settlement.php",
    "source": "openclassactions",
    "also_listed_at": [
-    "https://www.classaction.org/settlements#vera-whole-health-job-postings-washington"
+    "https://www.classaction.org/settlements#vera-whole-health-job-postings-washington",
+    "https://www.classaction.org/settlements#etairos-health-data-breach"
    ],
    "added": "2026-11-23",
    "first_seen": "2026-11-23",
@@ -2605,7 +2376,32 @@
     "job",
     "posting",
     "est",
-    "361"
+    "361",
+    "etairo"
+   ]
+  },
+  {
+   "id": "ca-settlements-viapath-technologies-data-breach",
+   "title": "Viapath Technologies - Data Breach Class Action Settlement",
+   "summary": "This settlement covers those who were affected by the August 2020 Viapath Technologies data breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2026-12-21",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Up to $5,000",
+   "claim_url": "https://www.telmatedatabreachsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#viapath-technologies-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "viapath",
+    "technology",
+    "data",
+    "breach"
    ]
   },
   {
@@ -3052,6 +2848,34 @@
     "apartment",
     "950k",
     "tenant"
+   ]
+  },
+  {
+   "id": "oca-frausto-arch-telecom-california-wage-paga-class-action-settlement",
+   "title": "Arch Telecom $875K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $875,000, split by workweeks, for non-exempt hourly Arch Telecom employees in California since August 23, 2019. No claim form; the opt-out and objection date is December 28, 2026.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2026-12-28",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $875,000, split by workweeks, for non-exempt hourly Arch Telecom employees in California since August 23, 2019.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/frausto-arch-telecom-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "arch",
+    "telecom",
+    "875k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -5114,6 +4938,36 @@
     "industry",
     "2",
     "075m",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-rivera-valley-strong-credit-union-california-wage-paga-class-action-settlement",
+   "title": "Valley Strong Credit Union $175K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $175,000, split by pay periods, for non-exempt Valley Strong Credit Union employees in California from June 15, 2022 through July 31, 2024. No claim form; the opt-out and objection date is January 8, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-08",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $175,000, split by pay periods, for non-exempt Valley Strong Credit Union employees in California from June 15, 2022 through July 31, 202…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/rivera-valley-strong-credit-union-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "valley",
+    "strong",
+    "credit",
+    "union",
+    "175k",
     "california",
     "wage",
     "paga"
@@ -8810,6 +8664,34 @@
    ]
   },
   {
+   "id": "oca-velo-chicken-choice-california-wage-paga-class-action-settlement",
+   "title": "Chicken Choice $245K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $245,000, split by shifts worked, for hourly, non-exempt Chicken Choice, Inc. employees in California from June 26, 2020 through June 17, 2025. No claim form; the opt-out and objection date is February 8, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-08",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $245,000, split by shifts worked, for hourly, non-exempt Chicken Choice, Inc. employees in California from June 26, 2020 through June 17,…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/velo-chicken-choice-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "chicken",
+    "choice",
+    "245k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-designed-receivable-solutions-data-breach-settlement",
    "title": "Designed Receivable Solutions $1.2M Data Breach Settlement — $50 Cash, $150 More in California",
    "summary": "An estimated $50 with no documents, $150 more for California residents, up to $2,500 in documented losses and a year of credit monitoring over DRSI’s January 2024 data incident.",
@@ -10411,6 +10293,33 @@
     "45",
     "4",
     "000"
+   ]
+  },
+  {
+   "id": "oca-paiz-s-carol-massie-california-wage-class-action-settlement",
+   "title": "S Carol Massie $700K California Wage Settlement — Automatic Payment",
+   "summary": "An automatic share of $700,000, split by workweeks, for hourly, non-exempt employees of S Carol Massie, Inc. in California from January 17, 2020 through September 30, 2023. No claim form; the opt-out and objection date is March 1, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-03-01",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $700,000, split by workweeks, for hourly, non-exempt employees of S Carol Massie, Inc. in California from January 17, 2020 through Septem…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/paiz-s-carol-massie-california-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "carol",
+    "massie",
+    "700k",
+    "california",
+    "wage"
    ]
   },
   {
@@ -13650,6 +13559,35 @@
    ]
   },
   {
+   "id": "oca-noorwala-bti-solutions-california-wage-paga-class-action-settlement",
+   "title": "BTI Solutions $1.1M California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $1.1 million, split by workweeks, for hourly, non-exempt BTI Solutions employees in California from May 1, 2021 through June 22, 2026. No claim form; the opt-out and objection date of December 21, 2026 has passed and the final approval hearing is February 26, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1.1 million, split by workweeks, for hourly, non-exempt BTI Solutions employees in California from May 1, 2021 through June 22, 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/noorwala-bti-solutions-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "bti",
+    "solution",
+    "1",
+    "1m",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-camp-ice-axe-x-dream-x-all-mountain-recall",
    "title": "C.A.M.P. Ice Axe Recall — Free Repair Kit or Factory Repair",
    "summary": "",
@@ -15239,36 +15177,6 @@
    ]
   },
   {
-   "id": "oca-apple-intelligence-settlement-deadline-december-21-last-chance",
-   "title": "Last Day for iPhone Owners to Claim From Apple’s $250 Million AI Settlement: How to File",
-   "summary": "",
-   "category": null,
-   "states": [],
-   "deadline": null,
-   "deadline_type": "unknown",
-   "proof": "unknown",
-   "proof_label": "Proof requirement not verified",
-   "payout": "$250 Million settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/news/apple-intelligence-settlement-deadline-december-21-last-chance.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "last",
-    "day",
-    "iphone",
-    "owner",
-    "apple",
-    "250",
-    "million",
-    "ai",
-    "how",
-    "file"
-   ]
-  },
-  {
    "id": "oca-liberty-mutual-california-homeowners-nonrenewal-class-action-settlement",
    "title": "Liberty Mutual $9.9M California Nonrenewal Settlement — Automatic Payment",
    "summary": "Automatic payments, averaging about $215 before fees and scaled to the premium paid, for California homeowners Liberty Mutual declined to renew over a property condition since Dec. 1, 2023.",
@@ -15424,6 +15332,34 @@
     "14m",
     "ftc",
     "com"
+   ]
+  },
+  {
+   "id": "oca-rios-mch-electric-california-wage-paga-class-action-settlement",
+   "title": "MCH Electric $990K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $990,000, split by workweeks, for non-exempt and hourly MCH Electric, Inc. employees in California from June 30, 2020 through July 8, 2026. No claim form; the opt-out and objection date of December 3, 2026 has passed and the final approval hearing is January 20, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $990,000, split by workweeks, for non-exempt and hourly MCH Electric, Inc. employees in California from June 30, 2020 through July 8, 202…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/rios-mch-electric-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "mch",
+    "electric",
+    "990k",
+    "california",
+    "wage",
+    "paga"
    ]
   },
   {
@@ -16481,6 +16417,36 @@
    ]
   },
   {
+   "id": "oca-mccarroll-silver-tree-home-health-california-wage-paga-class-action-settlement",
+   "title": "Silver Tree Home Health $300K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $300,000, split by workweeks, for non-exempt hourly Silver Tree Home Health Inc. employees from March 11, 2021 through April 6, 2026. No claim form; the opt-out and objection date of November 30, 2026 has passed and the final approval hearing is February 5, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $300,000, split by workweeks, for non-exempt hourly Silver Tree Home Health Inc. employees from March 11, 2021 through April 6, 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/mccarroll-silver-tree-home-health-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "silver",
+    "tree",
+    "home",
+    "health",
+    "300k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
    "id": "oca-smith-nephew-401k-erisa-class-action-settlement",
    "title": "Smith & Nephew $350K 401(k) ERISA Settlement",
    "summary": "pro rata share of a $350,000 fund, based on your average Plan account balance · automatic payment, no claim form · participants in and beneficiaries of the Smith & Nephew U.S. Savings Plan (Aug 30, 2018 – May 13, 2026) · alleged ERISA excessive managed-account fees",
@@ -16713,6 +16679,36 @@
     "blood",
     "testing",
     "service"
+   ]
+  },
+  {
+   "id": "oca-apple-iphone-ai-settlement-last-day-to-file-claim",
+   "title": "Today Is the Last Day to File an Apple iPhone AI Settlement Claim for $25 to $95 per Device",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/apple-iphone-ai-settlement-last-day-to-file-claim.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-22",
+   "keywords": [
+    "today",
+    "last",
+    "day",
+    "file",
+    "apple",
+    "iphone",
+    "ai",
+    "25",
+    "95",
+    "device"
    ]
   },
   {
