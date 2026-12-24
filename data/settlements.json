@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:40:17.264Z",
+ "generated_at": "2026-12-24T16:32:59.141Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
@@ -2477,33 +2477,29 @@
    ]
   },
   {
-   "id": "oca-jefferson-blount-st-clair-mental-health-authority-data-breach-settlement",
-   "title": "Jefferson-Blount-St. Clair Mental Health Authority Data Breach Class Action Settlement ($700K)",
-   "summary": "$100 cash (adjusted pro rata) or up to $5,000 documented losses, plus 3 years of credit monitoring · people affected by the November 2025 cyberattack on the Alabama mental health authority",
+   "id": "ca-settlements-jefferson-blount-st-clair-mental-health-data-breach",
+   "title": "Jefferson-Blount-St. Clair Mental Health - Data Breach Class Action Settlement",
+   "summary": "If your private information was potentially involved in the November 2025 Jefferson-Blount-St. Clair Mental Health Authority data breach, you may be able to claim a piece of this settlement.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-23",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$100 cash (adjusted pro rata) or up to $5,000 documented losses, plus 3 years of credit monitoring",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$100 - $5,000",
    "claim_url": "https://www.jbssettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/jefferson-blount-st-clair-mental-health-authority-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#jefferson-blount-st-clair-mental-health-data-breach"
-   ],
-   "added": "2026-10-05",
-   "first_seen": "2026-10-05",
+   "info_url": "https://www.classaction.org/settlements#jefferson-blount-st-clair-mental-health-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-24",
    "keywords": [
     "jeffersonblountst",
     "clair",
     "mental",
     "health",
-    "authority",
     "data",
-    "breach",
-    "700k"
+    "breach"
    ]
   },
   {
