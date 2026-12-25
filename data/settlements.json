@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T16:32:59.141Z",
+ "generated_at": "2026-12-25T16:37:46.487Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 629,
+ "count": 637,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -2503,91 +2503,76 @@
    ]
   },
   {
-   "id": "oca-antigo-construction-data-breach-settlement",
-   "title": "Antigo Construction Data Breach Settlement — $100 or Up to $3,000",
-   "summary": "A $100 flat payment, or up to $3,000 in documented losses, plus free credit monitoring for employees in Antigo Construction’s June 2025 breach.",
+   "id": "ca-settlements-antigo-construction-data-breach",
+   "title": "Antigo Construction - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your private information was potentially accessed in the June 2025 Antigo Construction data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-24",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A $100 flat payment, or up to $3,000 in documented losses, plus free credit monitoring for employees in Antigo Construction’s June 2025 breach.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$100 - $3,000",
    "claim_url": "https://www.antigodatabreachsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/antigo-construction-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#antigo-construction-data-breach"
-   ],
-   "added": "2026-10-09",
-   "first_seen": "2026-10-09",
+   "info_url": "https://www.classaction.org/settlements#antigo-construction-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-25",
    "keywords": [
     "antigo",
     "construction",
     "data",
-    "breach",
-    "100",
-    "3",
-    "000"
+    "breach"
    ]
   },
   {
-   "id": "oca-cbiz-data-breach-settlement",
-   "title": "CBIZ Data Breach Settlement — Est. $100 or Up to $5,000",
-   "summary": "An estimated $100 cash payment plus up to $5,000 in documented losses for the roughly 19,990 people CBIZ notified about its June 2024 breach.",
+   "id": "ca-settlements-cbiz-data-breach",
+   "title": "CBIZ - Data Breach Class Action Settlement",
+   "summary": "If your personal information was exposed in the 2024 CBIZ data breach, you may be able to claim a piece of this settlement.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-24",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $100 cash payment plus up to $5,000 in documented losses for the roughly 19,990 people CBIZ notified about its June 2024 breach.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$100 - $5,100",
    "claim_url": "https://cbizdatabreachsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/cbiz-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#cbiz-data-breach"
-   ],
-   "added": "2026-10-06",
-   "first_seen": "2026-10-06",
+   "info_url": "https://www.classaction.org/settlements#cbiz-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-25",
    "keywords": [
     "cbiz",
     "data",
-    "breach",
-    "est",
-    "100",
-    "5",
-    "000"
+    "breach"
    ]
   },
   {
-   "id": "oca-coast-dental-tcpa-text-message-class-action-settlement",
-   "title": "Coast Dental Text Message Settlement — Up to $59 or $99 Voucher",
-   "summary": "Up to $59 in cash or a $99 electric toothbrush voucher for people who got Coast Dental appointment texts or calls after replying STOP.",
-   "category": "TCPA",
+   "id": "ca-settlements-coast-dental-services-unwanted-texts",
+   "title": "Coast Dental Services - Unwanted Texts, Calls Class Action Settlement",
+   "summary": "You may be included in this settlement if you received one or more text messages or phone calls from Coast Dental Services within any 12-month period.",
+   "category": "Unwanted Texts, Calls",
    "states": [],
    "deadline": "2026-12-24",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $59 in cash or a $99 electric toothbrush voucher for people who got Coast Dental appointment texts or calls after replying STOP.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$59 Cash or $99 Voucher",
    "claim_url": "https://cdstcpasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/tcpa/coast-dental-tcpa-text-message-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#coast-dental-services-unwanted-texts"
-   ],
-   "added": "2026-10-08",
-   "first_seen": "2026-10-08",
+   "info_url": "https://www.classaction.org/settlements#coast-dental-services-unwanted-texts",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-25",
    "keywords": [
     "coast",
     "dental",
+    "service",
+    "unwanted",
     "text",
-    "message",
-    "59",
-    "99",
-    "voucher",
-    "service"
+    "call"
    ]
   },
   {
@@ -2619,14 +2604,14 @@
   {
    "id": "oca-lhc-group-tobacco-surcharge-erisa-class-action-settlement",
    "title": "LHC Group $800K Tobacco Surcharge ERISA Settlement — Automatic Payment",
-   "summary": "An automatic share of $800,000, in proportion to net tobacco surcharges paid, for LHC Group Benefits Plan participants and beneficiaries who paid a tobacco or nicotine surcharge from March 3, 2019 through the September 2026 preliminary approval order and were not fully reimbursed. No claim form and no opt-out; December 24, 2026 is the objection date.",
-   "category": "Retirement Plans",
+   "summary": "",
+   "category": null,
    "states": [],
    "deadline": "2026-12-24",
    "deadline_type": "claim",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "An automatic share of $800,000, in proportion to net tobacco surcharges paid, for LHC Group Benefits Plan participants and beneficiaries who paid a tobacco or…",
+   "payout": "$800K settlement fund (individual payout not stated)",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/erisa/lhc-group-tobacco-surcharge-erisa-class-action-settlement.php",
    "source": "openclassactions",
@@ -3409,6 +3394,35 @@
     "frenchdoor",
     "refrigerator",
     "freezer"
+   ]
+  },
+  {
+   "id": "oca-western-union-fraud-victims-remission-phase-3",
+   "title": "$586M Western Union Fraud Remission Phase 3 — Deadline Extended",
+   "summary": "Full transfer amount, not pro rata, for people who sent fraud-induced Western Union wires from January 1, 2004 to March 9, 2020; the Justice Department remission deadline was extended from August 19 to December 31, 2026.",
+   "category": "Government",
+   "states": [],
+   "deadline": "2026-12-31",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "$586M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/western-union-fraud-victims-remission-phase-3.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "keywords": [
+    "586m",
+    "western",
+    "union",
+    "fraud",
+    "remission",
+    "phase",
+    "3",
+    "deadline",
+    "extended"
    ]
   },
   {
@@ -7490,8 +7504,8 @@
    ],
    "deadline": "2027-01-29",
    "deadline_type": "claim",
-   "proof": "none",
-   "proof_label": "No proof required",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
    "payout": "A pro rata share of up to $1,250 for people who communicated with the National Domestic Violence Hotline while in California since April 11, 2023.",
    "claim_url": "https://www.abprivacysettlement.com/",
    "info_url": "https://openclassactions.com/settlements/privacy/genesys-domestic-violence-hotline-privacy-class-action-settlement.php",
@@ -8458,6 +8472,35 @@
     "merakey",
     "allo",
     "900k",
+    "california",
+    "wage",
+    "paga"
+   ]
+  },
+  {
+   "id": "oca-reyes-panchos-mexican-restaurant-california-wage-paga-class-action-settlement",
+   "title": "Pancho’s Mexican Restaurant $190K California Wage & PAGA Settlement — Automatic Payment",
+   "summary": "An automatic share of $190,000, by workweek, for hourly non-exempt Pancho’s Mexican Restaurant employees in California from Oct 2018 to May 2022. No claim form; the opt-out and objection date is February 5, 2027.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-05",
+   "deadline_type": "opt_out",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $190,000, by workweek, for hourly non-exempt Pancho’s Mexican Restaurant employees in California from Oct 2018 to May 2022.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/reyes-panchos-mexican-restaurant-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "keywords": [
+    "pancho",
+    "mexican",
+    "restaurant",
+    "190k",
     "california",
     "wage",
     "paga"
@@ -11787,6 +11830,33 @@
    ]
   },
   {
+   "id": "oca-verrica-pharmaceuticals-securities-class-action-settlement",
+   "title": "Verrica $4M Securities Settlement (VRCA) — About $0.75 a Share",
+   "summary": "A share of $4 million, an estimated average of $0.75 a share before fees, for investors who bought Verrica (VRCA) common stock from May 19, 2021 through May 24, 2022.",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-04-14",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A share of $4 million, an estimated average of $0.75 a share before fees, for investors who bought Verrica (VRCA) common stock from May 19, 2021 through May 24…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/verrica-pharmaceuticals-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "verrica",
+    "4m",
+    "security",
+    "vrca",
+    "0",
+    "75",
+    "share"
+   ]
+  },
+  {
    "id": "oca-canoo-securities-class-action-settlement",
    "title": "$20M Canoo Securities Settlement (GOEV)",
    "summary": "A pro rata share of $20 million for investors who bought Canoo common stock (GOEV) or warrants (GOEVW) on the open market from December 21, 2020 to March 29, 2021.",
@@ -14713,6 +14783,31 @@
    ]
   },
   {
+   "id": "oca-grammarly-expert-review-class-action-settlement",
+   "title": "Grammarly $3M Expert Review Settlement — Claims Not Open Yet",
+   "summary": "A proposed $25 plus a pro rata share, capped at $20,000, for living U.S. authors, journalists and other experts whose names Grammarly’s AI Expert Review tool used. Preliminary approval is pending; claims are not open.",
+   "category": "Other",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A proposed $25 plus a pro rata share, capped at $20,000, for living U.S. authors, journalists and other experts whose names Grammarly’s AI Expert Review tool u…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/privacy/grammarly-expert-review-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "keywords": [
+    "grammarly",
+    "3m",
+    "expert",
+    "review",
+    "yet"
+   ]
+  },
+  {
    "id": "oca-guadalupe-credit-union-collection-lawsuits-class-action-settlement",
    "title": "Guadalupe Credit Union Settlement — $1,000 Plus a Refund, Automatic",
    "summary": "$1,000 plus a refund of what the credit union collected, paid automatically to people it sued in New Mexico magistrate court without a licensed attorney.",
@@ -15036,6 +15131,34 @@
    ]
   },
   {
+   "id": "oca-ivars-acres-of-clams-seattle-rest-break-settlement",
+   "title": "Ivar’s $443K Seattle Break Settlement for 256 Workers",
+   "summary": "A share of $443,330.52 for 256 employees of Ivar’s Acres of Clams in Seattle over alleged missed meal and rest breaks. No claim form announced.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A share of $443,330.52 for 256 employees of Ivar’s Acres of Clams in Seattle over alleged missed meal and rest breaks.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/ivars-acres-of-clams-seattle-rest-break-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "ivar",
+    "443k",
+    "seattle",
+    "break",
+    "256",
+    "worker"
+   ]
+  },
+  {
    "id": "oca-ivueit-california-vuer-misclassification-paga-class-action-settlement",
    "title": "iVueit $635,000 Vuer Settlement — Automatic",
    "summary": "automatic payment, no claim form — a pro rata share by PayPal earnings for California residents paid through PayPal for iVueit app inspection and site photography work from March 21, 2020 to Aug. 26, 2025.",
@@ -15334,6 +15457,35 @@
    ]
   },
   {
+   "id": "oca-lacmta-line-instructors-wage-class-action-settlement",
+   "title": "LA Metro $1.73M Line Instructor Wage Settlement — Automatic Payment",
+   "summary": "An automatic share of $1,728,000, by workweek, for LA Metro employees who served as bus or train line instructors in California since July 30, 2022. No claim form.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $1,728,000, by workweek, for LA Metro employees who served as bus or train line instructors in California since July 30, 2022.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/lacmta-line-instructors-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "keywords": [
+    "la",
+    "metro",
+    "1",
+    "73m",
+    "line",
+    "instructor",
+    "wage"
+   ]
+  },
+  {
    "id": "oca-del-cid-bernal-laco-wing-california-wage-paga-class-action-settlement",
    "title": "Laco-Wing $115K California Wage & PAGA Settlement — Automatic Payment",
    "summary": "An automatic share of $115,000, split by workweeks, for non-exempt Laco-Wing employees in California from Mar 2019 to Aug 2025. No claim form; the opt-out date (Oct 16, 2026) has passed.",
@@ -15627,6 +15779,32 @@
     "refund",
     "40",
     "credit"
+   ]
+  },
+  {
+   "id": "oca-metagenomi-ipo-securities-class-action-settlement",
+   "title": "Metagenomi $7.5M IPO Securities Settlement (MGX)",
+   "summary": "A pro rata share of a proposed $7.5 million fund for investors who bought Metagenomi (MGX) stock in or traceable to its February 2024 IPO. Claims are not open yet.",
+   "category": "Other",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of a proposed $7.5 million fund for investors who bought Metagenomi (MGX) stock in or traceable to its February 2024 IPO.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/metagenomi-ipo-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "keywords": [
+    "metagenomi",
+    "7",
+    "5m",
+    "ipo",
+    "security",
+    "mgx"
    ]
   },
   {
@@ -16329,6 +16507,33 @@
     "antilock",
     "braking",
     "system"
+   ]
+  },
+  {
+   "id": "oca-revolve-eminent-california-wage-class-action-settlement",
+   "title": "Revolve $2.1M California Wage Settlement — Automatic Payment",
+   "summary": "An automatic share of $2.1 million, about $387 on average, for hourly California employees of Revolve who worked between April 6, 2020 and March 30, 2026. No claim form.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $2.1 million, about $387 on average, for hourly California employees of Revolve who worked between April 6, 2020 and March 30, 2026.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/revolve-eminent-california-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "revolve",
+    "2",
+    "1m",
+    "california",
+    "wage"
    ]
   },
   {
