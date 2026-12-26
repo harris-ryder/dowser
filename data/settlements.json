@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T16:37:46.487Z",
+ "generated_at": "2026-12-26T15:43:39.032Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 637,
+ "count": 647,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -2627,32 +2627,27 @@
    ]
   },
   {
-   "id": "oca-long-island-community-hospital-retirement-plan-erisa-class-action-settlement",
-   "title": "Long Island Community Hospital $3M Retirement Plan Settlement — Automatic Payment",
-   "summary": "A pro rata share of $3 million for Long Island Community Hospital Retirement Savings Plan participants who held six challenged funds from 2018 to 2026.",
-   "category": "Retirement Plans",
-   "states": [
-    "NY"
-   ],
+   "id": "ca-settlements-long-island-community-hospital-retirement-plan",
+   "title": "Long Island Community Hospital - Retirement Plan Class Action Settlement",
+   "summary": "You may be included in this settlement if you participated in the Brookhaven Memorial Hospital Medical Center d/b/a Long Island Community Hospital retirement savings plan between January 18, 2018 and September 24, 2026.",
+   "category": "Retirement Plan",
+   "states": [],
    "deadline": "2026-12-25",
    "deadline_type": "claim",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "A pro rata share of $3 million for Long Island Community Hospital Retirement Savings Plan participants who held six challenged funds from 2018 to 2026.",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "Varies",
    "claim_url": "https://www.licherisasettlement.com/index.html",
-   "info_url": "https://openclassactions.com/settlements/erisa/long-island-community-hospital-retirement-plan-erisa-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan"
-   ],
-   "added": "2026-11-18",
-   "first_seen": "2026-11-18",
+   "info_url": "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-26",
    "keywords": [
     "long",
     "island",
     "community",
     "hospital",
-    "3m",
     "retirement",
     "plan"
    ]
@@ -12724,6 +12719,31 @@
    ]
   },
   {
+   "id": "oca-bosch-solar-panel-na30119-class-action-settlement",
+   "title": "Bosch Solar Panel Settlement: Free Panel Replacement",
+   "summary": "Free removal and replacement of recalled Bosch c-Si M 60 NA30119 solar panels sold in the United States. An address and photos of the panels are required.",
+   "category": "Consumer Products",
+   "states": [],
+   "deadline": "2038-12-31",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/product-defects/bosch-solar-panel-na30119-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "bosch",
+    "solar",
+    "panel",
+    "free",
+    "replacement"
+   ]
+  },
+  {
    "id": "oca-consumer-fragrances-class-action-settlement",
    "title": "$11M Fragrance End-User Antitrust Class Action Settlement",
    "summary": "Final approval granted Sept. 16, 2026 · claims not open yet · register for updates",
@@ -13765,17 +13785,17 @@
   },
   {
    "id": "oca-bail-bond-insurers-price-fixing-class-action-settlement",
-   "title": "California Bail Bond Price-Fixing Settlements (~$69M)",
-   "summary": "share of roughly $69 million in combined settlements · about 2 million people who paid part or all of a premium on a commercial bail bond in a California state criminal case, going back to Feb 24, 2004 · alleged premium price-fixing · pending approval — no claim form yet",
+   "title": "California Bail Bond $66.3M Settlements",
+   "summary": "A share of $66.3 million for people who paid any part of a California commercial bail bond premium since February 24, 2004 · notices start January 15, 2027 · claims not open yet",
    "category": "Antitrust",
    "states": [
     "CA"
    ],
    "deadline": null,
-   "deadline_type": "automatic",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "share of roughly $69 million in combined settlements",
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "A share of $66.3 million for people who paid any part of a California commercial bail bond premium since February 24, 2004",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/bail-bond-insurers-price-fixing-class-action-settlement.php",
    "source": "openclassactions",
@@ -13786,8 +13806,8 @@
     "california",
     "bail",
     "bond",
-    "pricefixing",
-    "69m"
+    "66",
+    "3m"
    ]
   },
   {
@@ -13920,6 +13940,33 @@
     "toy",
     "full",
     "refund"
+   ]
+  },
+  {
+   "id": "oca-christmas-class-action-roundup-settlements-closing-by-december-31-2026",
+   "title": "Christmas Class Action Roundup: 22 Settlement Deadlines Before New Year’s Day 2027",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/christmas-class-action-roundup-settlements-closing-by-december-31-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "christma",
+    "roundup",
+    "22",
+    "deadline",
+    "year",
+    "day",
+    "2027"
    ]
   },
   {
@@ -14079,6 +14126,32 @@
     "erisa",
     "awaiting",
     "approval"
+   ]
+  },
+  {
+   "id": "oca-cornell-georgetown-notre-dame-financial-aid-class-action-settlement",
+   "title": "Cornell, Georgetown, Notre Dame $113M Aid Settlement",
+   "summary": "A share of $113 million for former undergraduates at 17 universities who got partial need-based financial aid · claims not open yet",
+   "category": "Antitrust",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A share of $113 million for former undergraduates at 17 universities who got partial need-based financial aid",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/antitrust/cornell-georgetown-notre-dame-financial-aid-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "cornell",
+    "georgetown",
+    "notre",
+    "dame",
+    "113m",
+    "aid"
    ]
   },
   {
@@ -14374,15 +14447,15 @@
   },
   {
    "id": "oca-envision-esop-argent-trust-erisa-class-action-settlement",
-   "title": "Envision ESOP Settlement — Terms Not Public Yet",
-   "summary": "Terms not public yet for Envision Management Holding ESOP participants over a $163.7 million 2017 stock purchase · no claim form yet",
+   "title": "Envision ESOP $12M Settlement: Automatic Payments",
+   "summary": "An automatic share of $12 million for about 1,700 Envision Management Holding ESOP members · needs court approval",
    "category": "Retirement Plans",
    "states": [],
    "deadline": null,
-   "deadline_type": "unknown",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Terms not public yet for Envision Management Holding ESOP participants over a $163.7 million 2017 stock purchase",
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $12 million for about 1,700 Envision Management Holding ESOP members",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/erisa/envision-esop-argent-trust-erisa-class-action-settlement.php",
    "source": "openclassactions",
@@ -14392,9 +14465,7 @@
    "keywords": [
     "envision",
     "esop",
-    "term",
-    "public",
-    "yet"
+    "12m"
    ]
   },
   {
@@ -14805,6 +14876,34 @@
     "expert",
     "review",
     "yet"
+   ]
+  },
+  {
+   "id": "oca-greensky-california-loan-fees-class-action-settlement",
+   "title": "GreenSky $29.5M California Loan Settlement: Automatic Pay",
+   "summary": "An automatic payment of at least $10 for people who took out a GreenSky loan in California from January 9, 2016 to December 18, 2026",
+   "category": "Banking & Credit",
+   "states": [
+    "CA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic payment of at least $10 for people who took out a GreenSky loan in California from January 9, 2016 to December 18, 2026",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/greensky-california-loan-fees-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "greensky",
+    "29",
+    "5m",
+    "california",
+    "loan",
+    "pay"
    ]
   },
   {
@@ -15808,6 +15907,31 @@
    ]
   },
   {
+   "id": "oca-milliman-intelliscript-fcra-class-action-settlement",
+   "title": "Milliman $15.5M IntelliScript Report Settlement",
+   "summary": "A share of $15.5 million over medical and prescription reports sold to insurers with allegedly mismatched records, or allegedly mishandled disputes and file requests · claims not open yet",
+   "category": "Privacy",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A share of $15.5 million over medical and prescription reports sold to insurers with allegedly mismatched records, or allegedly mishandled disputes and file re…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/credit-reporting/milliman-intelliscript-fcra-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "milliman",
+    "15",
+    "5m",
+    "intelliscript",
+    "report"
+   ]
+  },
+  {
    "id": "oca-clorox-mistolin-lestoil-cleaner-recall",
    "title": "Mistolin & Lestoil Cleaner Recall — How to Get a Refund",
    "summary": "",
@@ -16298,6 +16422,32 @@
    ]
   },
   {
+   "id": "oca-pennymac-north-carolina-payment-fee-class-action-settlement",
+   "title": "PennyMac Payment Fee Settlement (North Carolina)",
+   "summary": "North Carolina homeowners charged up to $6.75 to pay a PennyMac mortgage by phone or online. The amount is not public yet · claims not open yet",
+   "category": "Banking & Credit",
+   "states": [
+    "NC"
+   ],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "North Carolina homeowners charged up to $6.75 to pay a PennyMac mortgage by phone or online.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/pennymac-north-carolina-payment-fee-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "pennymac",
+    "fee",
+    "north",
+    "carolina"
+   ]
+  },
+  {
    "id": "oca-watson-pier-39-california-wage-paga-class-action-settlement",
    "title": "Pier 39 $640K California Wage & PAGA Settlement — Automatic Payment",
    "summary": "An automatic share of $640,000, split by workweeks, for non-exempt Pier 39 employees in California from Aug 2019 to Oct 2024. No claim form; the opt-out date (Oct 29, 2026) has passed.",
@@ -16323,6 +16473,30 @@
     "california",
     "wage",
     "paga"
+   ]
+  },
+  {
+   "id": "oca-polygroup-above-ground-pools-class-action-settlement",
+   "title": "Polygroup $4M Above-Ground Pool Settlement",
+   "summary": "$40, or 10% of the price with proof of purchase, for buyers of Summer Waves, Summer Escapes and Funsicle pools 48 inches or taller · claims not open yet",
+   "category": "Consumer Products",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "$40, or 10% of the price with proof of purchase, for buyers of Summer Waves, Summer Escapes and Funsicle pools 48 inches or taller",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/product-defects/polygroup-above-ground-pools-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "polygroup",
+    "4m",
+    "aboveground",
+    "pool"
    ]
   },
   {
@@ -16430,6 +16604,34 @@
     "401",
     "forfeiture",
     "erisa"
+   ]
+  },
+  {
+   "id": "oca-psers-shared-risk-aon-aksia-class-action-settlement",
+   "title": "PSERS $19.3M Aon and Aksia Settlement: Automatic Checks",
+   "summary": "An automatic share of $19.3 million for Pennsylvania public school employees who paid a higher shared-risk pension rate from July 2021 through June 2024. No claim form.",
+   "category": "Retirement Plans",
+   "states": [
+    "PA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An automatic share of $19.3 million for Pennsylvania public school employees who paid a higher shared-risk pension rate from July 2021 through June 2024.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/psers-shared-risk-aon-aksia-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "pser",
+    "19",
+    "3m",
+    "aon",
+    "aksia",
+    "check"
    ]
   },
   {
@@ -16855,6 +17057,31 @@
     "18",
     "21",
     "2026"
+   ]
+  },
+  {
+   "id": "oca-sharecare-securities-class-action-settlement",
+   "title": "Sharecare $8.9M Stock Settlement (SHCR)",
+   "summary": "A pro rata share of $8.9 million for investors who bought Sharecare stock from May 12, 2022 through March 28, 2024 · claims not open yet",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $8.9 million for investors who bought Sharecare stock from May 12, 2022 through March 28, 2024",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/sharecare-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "sharecare",
+    "8",
+    "9m",
+    "stock",
+    "shcr"
    ]
   },
   {
@@ -17392,6 +17619,31 @@
     "194",
     "paid",
     "automatically"
+   ]
+  },
+  {
+   "id": "oca-vestis-securities-class-action-settlement",
+   "title": "Vestis $39.5M Stock Settlement (VSTS)",
+   "summary": "A pro rata share of $39.5 million for investors who bought Vestis stock from October 2, 2023 through May 1, 2024 · claims not open yet",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $39.5 million for investors who bought Vestis stock from October 2, 2023 through May 1, 2024",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/vestis-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "keywords": [
+    "vestis",
+    "39",
+    "5m",
+    "stock",
+    "vst"
    ]
   },
   {
