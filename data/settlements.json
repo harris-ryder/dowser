@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T15:43:39.032Z",
+ "generated_at": "2026-12-27T16:15:57.969Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 647,
+ "count": 657,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -2034,31 +2034,6 @@
    ]
   },
   {
-   "id": "oca-exabeam-stockholder-class-action-settlement",
-   "title": "Exabeam $7M Stockholder Settlement — Paid Automatically",
-   "summary": "",
-   "category": null,
-   "states": [],
-   "deadline": "2026-12-17",
-   "deadline_type": "claim",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "$7M settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/exabeam-stockholder-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "exabeam",
-    "7m",
-    "stockholder",
-    "paid",
-    "automatically"
-   ]
-  },
-  {
    "id": "oca-pacific-western-painting-california-wage-paga-class-action-settlement",
    "title": "Pacific Western Painting $660K California Wage & PAGA Settlement — Automatic Payment",
    "summary": "An automatic share of $660,000, by workweek, for hourly Pacific Western Painting & Construction employees in California from May 2021 to June 2026.",
@@ -2624,32 +2599,6 @@
     "tobacco",
     "surcharge",
     "erisa"
-   ]
-  },
-  {
-   "id": "ca-settlements-long-island-community-hospital-retirement-plan",
-   "title": "Long Island Community Hospital - Retirement Plan Class Action Settlement",
-   "summary": "You may be included in this settlement if you participated in the Brookhaven Memorial Hospital Medical Center d/b/a Long Island Community Hospital retirement savings plan between January 18, 2018 and September 24, 2026.",
-   "category": "Retirement Plan",
-   "states": [],
-   "deadline": "2026-12-25",
-   "deadline_type": "claim",
-   "proof": "unknown",
-   "proof_label": "Proof requirement not verified",
-   "payout": "Varies",
-   "claim_url": "https://www.licherisasettlement.com/index.html",
-   "info_url": "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan",
-   "source": "classaction.org",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-26",
-   "keywords": [
-    "long",
-    "island",
-    "community",
-    "hospital",
-    "retirement",
-    "plan"
    ]
   },
   {
@@ -9473,6 +9422,32 @@
    ]
   },
   {
+   "id": "oca-reimagine-network-data-breach-settlement",
+   "title": "Reimagine Data Breach Settlement — $15 or Up to $3,500",
+   "summary": "$15 with no documents, or up to $3,500 in documented losses, over the June 2025 cyberattack on a California disability services provider; online claims need the LoginID and PIN from the notice",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-16",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$15 with no documents, or up to $3,500 in documented losses, over the June 2025 cyberattack on a California disability services provider",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/reimagine-network-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "reimagine",
+    "data",
+    "breach",
+    "15",
+    "3",
+    "500"
+   ]
+  },
+  {
    "id": "oca-svdp-father-joes-villages-data-breach-settlement",
    "title": "S.V.D.P. / Father Joe's Villages Data Breach Settlement — Est. $50, No Documents",
    "summary": "An estimated $50 in cash with nothing to document, or up to $5,000 for documented losses, for people whose information was in the S.V.D.P. / Father Joe's Villages data incident.",
@@ -10564,6 +10539,31 @@
    ]
   },
   {
+   "id": "oca-mcbs-data-breach-class-action-settlement",
+   "title": "MCBS Data Breach Settlement — Up to $2,500",
+   "summary": "Up to $2,500 in documented losses, an equal share of up to $550,000 if a Social Security number was involved, and a year of medical data monitoring; the online form asks for a Class Member ID, over the September 2025 breach at a Georgia medical billing company",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-08",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Up to $2,500 in documented losses, an equal share of up to $550,000 if a Social Security number was involved, and a year of medical data monitoring",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/mcbs-data-breach-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "mcb",
+    "data",
+    "breach",
+    "2",
+    "500"
+   ]
+  },
+  {
    "id": "oca-generic-drugs-state-ag-consumer-settlement",
    "title": "State Attorneys General Generic Drug Consumer Settlement ($96.5M)",
    "summary": "A pro rata share of about $96.5 million recovered by 48 state attorneys general from Apotex, Heritage, Lannett, Bausch and Glenmark, for consumers who bought covered generic drugs from 2009 to 2019.",
@@ -10882,6 +10882,33 @@
     "food",
     "security",
     "unfi"
+   ]
+  },
+  {
+   "id": "oca-arthur-center-data-breach-settlement",
+   "title": "Arthur Center Data Breach Settlement — $45 or Up to $2,500",
+   "summary": "$45 with no documents, or up to $2,500 in documented losses plus up to $75 for lost time, over the August 2024 cyberattack on a Missouri mental health provider; online claims need the LoginID and PIN from the notice",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-16",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$45 with no documents, or up to $2,500 in documented losses plus up to $75 for lost time, over the August 2024 cyberattack on a Missouri mental health provider",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/arthur-center-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "arthur",
+    "center",
+    "data",
+    "breach",
+    "45",
+    "2",
+    "500"
    ]
   },
   {
@@ -11929,6 +11956,33 @@
     "evacuation",
     "program",
     "100m"
+   ]
+  },
+  {
+   "id": "oca-optimum-new-jersey-cable-refund-settlement",
+   "title": "Optimum New Jersey Cable Refund — $37",
+   "summary": "$37 for former Optimum cable TV customers in New Jersey identified as possibly charged after ending service between December 18, 2018 and May 5, 2023; the online form needs a Claim ID and PIN",
+   "category": "Fees & Billing",
+   "states": [
+    "NJ"
+   ],
+   "deadline": "2027-04-20",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$37 for former Optimum cable TV customers in New Jersey identified as possibly charged after ending service between December 18, 2018 and May 5, 2023",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/optimum-new-jersey-cable-refund-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "optimum",
+    "jersey",
+    "cable",
+    "refund",
+    "37"
    ]
   },
   {
@@ -13917,6 +13971,30 @@
    ]
   },
   {
+   "id": "oca-cetera-financial-group-data-breach-class-action-settlement",
+   "title": "Cetera $825K Data Breach Settlement",
+   "summary": "Up to $5,000 for documented losses or $75 for lost time, for people sent a notice about the 2025 Cetera breach · claims not open yet",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Up to $5,000 for documented losses or $75 for lost time, for people sent a notice about the 2025 Cetera breach",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/cetera-financial-group-data-breach-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "cetera",
+    "825k",
+    "data",
+    "breach"
+   ]
+  },
+  {
    "id": "oca-che-us-magnetic-robot-toys-recall",
    "title": "CHE-US Magnetic Robot Toys Recall — Full Refund",
    "summary": "",
@@ -14466,6 +14544,31 @@
     "envision",
     "esop",
     "12m"
+   ]
+  },
+  {
+   "id": "oca-exabeam-stockholder-class-action-settlement",
+   "title": "Exabeam $7M Stockholder Settlement — Paid Automatically",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$7M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/exabeam-stockholder-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-20",
+   "keywords": [
+    "exabeam",
+    "7m",
+    "stockholder",
+    "paid",
+    "automatically"
    ]
   },
   {
@@ -15721,6 +15824,35 @@
    ]
   },
   {
+   "id": "oca-long-island-community-hospital-retirement-plan-erisa-class-action-settlement",
+   "title": "Long Island Community Hospital $3M Retirement Plan Settlement — Automatic Payment",
+   "summary": "",
+   "category": "Retirement Plan",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$3M settlement fund (individual payout not stated)",
+   "claim_url": "https://www.licherisasettlement.com/index.html",
+   "info_url": "https://openclassactions.com/settlements/erisa/long-island-community-hospital-retirement-plan-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan"
+   ],
+   "added": null,
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "long",
+    "island",
+    "community",
+    "hospital",
+    "3m",
+    "retirement",
+    "plan"
+   ]
+  },
+  {
    "id": "oca-luminar-securities-class-action-settlement",
    "title": "Luminar $5.5M Stock Settlement (LAZR)",
    "summary": "A share of a proposed $5.5 million fund for people who bought Luminar (LAZR) stock from Feb. 28 through March 17, 2023 · no claim form yet",
@@ -16033,6 +16165,57 @@
    "keywords": [
     "little",
     "steamer"
+   ]
+  },
+  {
+   "id": "oca-nationwide-savings-plan-guaranteed-fund-erisa-class-action-settlement",
+   "title": "Nationwide Savings Plan $12.9M Settlement",
+   "summary": "An estimated $90 to $100 each, automatic for current plan members and by claim form for former members · needs court approval",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An estimated $90 to $100 each, automatic for current plan members and by claim form for former members",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/nationwide-savings-plan-guaranteed-fund-erisa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "nationwide",
+    "saving",
+    "plan",
+    "12",
+    "9m"
+   ]
+  },
+  {
+   "id": "oca-nebraska-book-company-layoffs-pto-class-action-settlement",
+   "title": "Nebraska Book Company $1.25M Layoff and PTO Settlement",
+   "summary": "A share of $1.25 million for former Lincoln workers laid off without 60 days’ notice or not paid for unused time off in 2023. No claim form.",
+   "category": "Employment",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A share of $1.25 million for former Lincoln workers laid off without 60 days’ notice or not paid for unused time off in 2023.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/nebraska-book-company-layoffs-pto-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "nebraska",
+    "book",
+    "1",
+    "25m",
+    "layoff",
+    "pto"
    ]
   },
   {
@@ -16839,6 +17022,33 @@
    ]
   },
   {
+   "id": "oca-sag-aftra-health-plan-senior-performers-class-action-settlement",
+   "title": "SAG-AFTRA Health Plan $15M Settlement — Second Checks Mailed",
+   "summary": "A second round of checks was mailed December 11, 2026 to class members paid in the first round. Checks expire March 11, 2027. No claim form.",
+   "category": "Other",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$15M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/sag-aftra-health-plan-senior-performers-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "sagaftra",
+    "health",
+    "plan",
+    "15m",
+    "second",
+    "check",
+    "mailed"
+   ]
+  },
+  {
    "id": "oca-salesloft-appfolio-data-breach-settlement",
    "title": "Salesloft and AppFolio $1.89M Data Breach Settlement — Up to $5,000 or Est. $75 (Claims Not Open Yet)",
    "summary": "Up to $5,000 in documented losses or an estimated $75, plus credit monitoring, for about 75,545 people whose AppFolio-held data was in the August 2025 incident.",
@@ -17004,6 +17214,31 @@
     "week",
     "dec",
     "21",
+    "2026"
+   ]
+  },
+  {
+   "id": "oca-class-action-settlements-deadlines-new-lawsuits-week-of-december-27-2026",
+   "title": "Settlement Deadlines and New Class Actions: Week of Dec. 27, 2026",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-settlements-deadlines-new-lawsuits-week-of-december-27-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "deadline",
+    "week",
+    "dec",
+    "27",
     "2026"
    ]
   },
@@ -17348,6 +17583,33 @@
     "1",
     "5m",
     "wage"
+   ]
+  },
+  {
+   "id": "oca-td-bank-carillon-tower-eb5-escrow-class-action-settlement",
+   "title": "TD Bank $9.9M Carillon Tower Escrow Settlement",
+   "summary": "An equal share of $9.9 million for foreign investors who paid $550,000 into the Carillon Tower escrow accounts. No claim form.",
+   "category": "Banking & Credit",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An equal share of $9.9 million for foreign investors who paid $550,000 into the Carillon Tower escrow accounts.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/td-bank-carillon-tower-eb5-escrow-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "keywords": [
+    "td",
+    "bank",
+    "9",
+    "9m",
+    "carillon",
+    "tower",
+    "escrow"
    ]
   },
   {
