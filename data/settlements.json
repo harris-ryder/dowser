@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T16:15:57.969Z",
+ "generated_at": "2026-12-28T20:04:42.843Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 657,
+ "count": 676,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -9813,6 +9813,62 @@
    ]
   },
   {
+   "id": "oca-container-store-california-blind-shoppers-class-action-settlement",
+   "title": "Container Store California Settlement — Up to $4,000 per Purchase for Blind Shoppers",
+   "summary": "Up to $4,000 per in-store purchase, for up to three purchases, for blind shoppers at California Container Store locations",
+   "category": "Consumer Products",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-20",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Up to $4,000 per in-store purchase, for up to three purchases, for blind shoppers at California Container Store locations",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/container-store-california-blind-shoppers-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "container",
+    "store",
+    "california",
+    "4",
+    "000",
+    "purchase",
+    "blind",
+    "shopper"
+   ]
+  },
+  {
+   "id": "oca-healthequity-data-breach-settlement",
+   "title": "HealthEquity Data Breach Settlement — Up to $25 or $2,500",
+   "summary": "Up to $25 with no documents, or up to $2,500 for documented losses, for people sent a notice about the March 2024 HealthEquity breach",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-20",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "Up to $25 with no documents, or up to $2,500 for documented losses, for people sent a notice about the March 2024 HealthEquity breach",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/healthequity-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "healthequity",
+    "data",
+    "breach",
+    "25",
+    "2",
+    "500"
+   ]
+  },
+  {
    "id": "oca-new-mexico-unemployment-overpayment-settlement",
    "title": "New Mexico Pandemic Unemployment Overpayment Settlement — Debt Waivers and Refunds",
    "summary": "Forgiveness of federal pandemic unemployment overpayments, plus refunds of amounts already repaid, for New Mexico workers billed after receiving 2020–2021 benefits.",
@@ -10090,6 +10146,34 @@
     "275m",
     "10",
     "purchase"
+   ]
+  },
+  {
+   "id": "oca-restaurant-management-company-wichita-data-breach-settlement",
+   "title": "Restaurant Management Company of Wichita Data Breach Settlement — $50 or Up to $3,500",
+   "summary": "$50 with no documents, or up to $3,500 for documented losses, for about 120,426 people notified of the Pizza Hut franchisee’s October 2025 breach",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-25",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$50 with no documents, or up to $3,500 for documented losses, for about 120,426 people notified of the Pizza Hut franchisee’s October 2025 breach",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/restaurant-management-company-wichita-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "restaurant",
+    "management",
+    "wichita",
+    "data",
+    "breach",
+    "50",
+    "3",
+    "500"
    ]
   },
   {
@@ -10669,6 +10753,33 @@
    ]
   },
   {
+   "id": "oca-converse-university-data-breach-settlement",
+   "title": "Converse University Data Breach Settlement — $50 or Up to $2,575",
+   "summary": "$50 with no documents, or up to $2,575 for losses and lost time, for people notified about the November 2024 breach",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-10",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$50 with no documents, or up to $2,575 for losses and lost time, for people notified about the November 2024 breach",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/converse-university-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "converse",
+    "university",
+    "data",
+    "breach",
+    "50",
+    "2",
+    "575"
+   ]
+  },
+  {
    "id": "oca-colibri-group-vppa-video-privacy-class-action-settlement",
    "title": "Colibri Group $4.3M Video Privacy Settlement — Est. $51 to $102",
    "summary": "An equal share of a $4.31 million fund, estimated at $51 to $102, for people who bought video courses on McKissock, Elite Learning, Colibri Real Estate, Home CEU Connection or FHEA websites from Oct. 2022 to June 2026.",
@@ -10804,6 +10915,32 @@
    ]
   },
   {
+   "id": "oca-avalara-vista-merger-stockholder-class-action-settlement",
+   "title": "Avalara (AVLR) $89.5M Merger Stockholder Settlement",
+   "summary": "About $1.04 a share before fees for Avalara stockholders paid $93.50 a share in the October 2022 Vista buyout",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-15",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "About $1.04 a share before fees for Avalara stockholders paid $93.50 a share in the October 2022 Vista buyout",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/avalara-vista-merger-stockholder-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "avalara",
+    "avlr",
+    "89",
+    "5m",
+    "merger",
+    "stockholder"
+   ]
+  },
+  {
    "id": "oca-chorki-vppa-video-privacy-class-action-settlement",
    "title": "Chorki Video Privacy Settlement: Claims Due March 15, 2027",
    "summary": "A cash payment (amount not published yet) for people in the U.S. who had a paid or free Chorki account · claim website not open yet",
@@ -10827,6 +10964,35 @@
     "march",
     "15",
     "2027"
+   ]
+  },
+  {
+   "id": "oca-star-peak-stem-spac-merger-class-action-settlement",
+   "title": "Star Peak (STPK) Stem SPAC Stockholder Settlement — $5.25 Million",
+   "summary": "A share of $5.25 million for Star Peak Class A holders who kept their shares through the April 2021 merger with Stem",
+   "category": "Securities",
+   "states": [],
+   "deadline": "2027-03-15",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A share of $5.25 million for Star Peak Class A holders who kept their shares through the April 2021 merger with Stem",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/star-peak-stem-spac-merger-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "star",
+    "peak",
+    "stpk",
+    "stem",
+    "spac",
+    "stockholder",
+    "5",
+    "25",
+    "million"
    ]
   },
   {
@@ -10964,6 +11130,34 @@
     "breach",
     "40",
     "4",
+    "000"
+   ]
+  },
+  {
+   "id": "oca-igt-brightstar-lottery-data-breach-settlement",
+   "title": "IGT and Brightstar Data Breach Settlement — About $150, Plus Up to $5,000",
+   "summary": "About $150 with no loss documents, plus up to $5,000 for documented losses and $107 more for Californians, over the slot machine and lottery companies’ 2024 breach",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-16",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "About $150 with no loss documents, plus up to $5,000 for documented losses and $107 more for Californians, over the slot machine and lottery companies’ 2024 br…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/igt-brightstar-lottery-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "igt",
+    "brightstar",
+    "data",
+    "breach",
+    "150",
+    "plus",
+    "5",
     "000"
    ]
   },
@@ -11110,6 +11304,36 @@
    ]
   },
   {
+   "id": "oca-barton-gilman-law-firm-data-breach-settlement",
+   "title": "Barton Gilman Law Firm Data Breach Settlement — $37.50 or Up to $4,000",
+   "summary": "$37.50 with no documents, or up to $4,000 for documented losses, for people in the Barton Gilman law firm breach disclosed in December 2025",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-19",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$37.50 with no documents, or up to $4,000 for documented losses, for people in the Barton Gilman law firm breach disclosed in December 2025",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/barton-gilman-law-firm-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "barton",
+    "gilman",
+    "law",
+    "firm",
+    "data",
+    "breach",
+    "37",
+    "50",
+    "4",
+    "000"
+   ]
+  },
+  {
    "id": "oca-swag-ii-otonomo-spac-stockholder-class-action-settlement",
    "title": "$12.5M SWAG II (Otonomo) SPAC Stockholder Settlement",
    "summary": "Holders of Software Acquisition Group Inc. II Class A stock who did not redeem before the 5:00 p.m. ET August 10, 2021 redemption deadline for the Otonomo merger can claim a pro rata share of $12.5 million.",
@@ -11159,6 +11383,63 @@
     "cad",
     "cae",
     "security"
+   ]
+  },
+  {
+   "id": "oca-energy-capital-credit-union-data-breach-settlement",
+   "title": "Energy Capital Credit Union Data Breach Settlement — $50 or Up to $4,000",
+   "summary": "$50 with no documents, or up to $4,000 for documented losses, for people in the late 2024 breach at Energy Capital Credit Union in Texas",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-22",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$50 with no documents, or up to $4,000 for documented losses, for people in the late 2024 breach at Energy Capital Credit Union in Texas",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/energy-capital-credit-union-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "energy",
+    "capital",
+    "credit",
+    "union",
+    "data",
+    "breach",
+    "50",
+    "4",
+    "000"
+   ]
+  },
+  {
+   "id": "oca-mbe-cpas-data-breach-settlement",
+   "title": "MBE CPAs Data Breach Settlement — $57.50 or Up to $5,000",
+   "summary": "$57.50 with no documents, or up to $5,000 for documented losses, for people in the April 2024 breach at accounting firm MBE CPAs",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-23",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$57.50 with no documents, or up to $5,000 for documented losses, for people in the April 2024 breach at accounting firm MBE CPAs",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/mbe-cpas-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "mbe",
+    "cpa",
+    "data",
+    "breach",
+    "57",
+    "50",
+    "5",
+    "000"
    ]
   },
   {
@@ -11382,6 +11663,32 @@
     "10",
     "without",
     "receipt"
+   ]
+  },
+  {
+   "id": "oca-harbor-behavioral-health-data-breach-settlement",
+   "title": "Harbor Data Breach Settlement — $65 or Up to $4,500",
+   "summary": "$65 with no documents, or up to $4,500 for documented losses, for people in the April 2025 email breach at Ohio mental health provider Harbor",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-29",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$65 with no documents, or up to $4,500 for documented losses, for people in the April 2025 email breach at Ohio mental health provider Harbor",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/harbor-behavioral-health-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "harbor",
+    "data",
+    "breach",
+    "65",
+    "4",
+    "500"
    ]
   },
   {
@@ -12448,6 +12755,36 @@
    ]
   },
   {
+   "id": "oca-richmond-rrha-public-housing-minimum-rent-hardship-exemption-settlement",
+   "title": "Richmond Housing Authority (RRHA) Minimum Rent Settlement — $35 a Month",
+   "summary": "$35 per month for Richmond, Virginia public housing tenants charged the $50 minimum rent between February 1, 2020 and March 11, 2026; former tenants owed cash need a claim form",
+   "category": "Fees & Billing",
+   "states": [
+    "VA"
+   ],
+   "deadline": "2027-10-20",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "$35 per month for Richmond, Virginia public housing tenants charged the $50 minimum rent between February 1, 2020 and March 11, 2026",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/consumer-protection/richmond-rrha-public-housing-minimum-rent-hardship-exemption-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "richmond",
+    "housing",
+    "authority",
+    "rrha",
+    "minimum",
+    "rent",
+    "35",
+    "month"
+   ]
+  },
+  {
    "id": "oca-providence-homeowners-association-housing-voucher-settlement",
    "title": "Providence HOA Housing Voucher Settlement — About $2,024",
    "summary": "About $2,024 each for Housing Choice Voucher holders who lived in the Providence HOA in Providence Village, Texas, on May 31, 2022.",
@@ -13216,6 +13553,33 @@
    ]
   },
   {
+   "id": "oca-aeon-minnesota-tenant-utility-charges-class-action-settlement",
+   "title": "Aeon $700K Minnesota Tenant Utility Settlement — Automatic Payment",
+   "summary": "A share of $700,000, paid automatically, for tenants billed for utilities at Blooming Meadows South or The Provinces since October 2019. No claim form; February 1, 2027 is the opt-out date.",
+   "category": "Fees & Billing",
+   "states": [
+    "MN"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A share of $700,000, paid automatically, for tenants billed for utilities at Blooming Meadows South or The Provinces since October 2019.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/aeon-minnesota-tenant-utility-charges-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "aeon",
+    "700k",
+    "minnesota",
+    "tenant",
+    "utility"
+   ]
+  },
+  {
    "id": "oca-alaska-airlines-military-leave-vacation-class-action-settlement",
    "title": "Alaska Airlines $500K Pilot Military Leave Settlement",
    "summary": "About 163 current and former Alaska Airlines pilots share $500,000 for vacation that never accrued during military leaves of 31 to 60 consecutive days.",
@@ -13375,6 +13739,33 @@
    ]
   },
   {
+   "id": "oca-att-pension-joint-survivor-annuity-class-action-settlement",
+   "title": "AT&T Pension Settlement — $113.5M Paid Automatically to Retirees",
+   "summary": "Automatic payments for AT&T retirees with a joint and survivor annuity, plus better factors for many future retirees. No claim form; March 4, 2027 is the objection date.",
+   "category": "Retirement Plans",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$113.5M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/erisa/att-pension-joint-survivor-annuity-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "at&t",
+    "pension",
+    "113",
+    "5m",
+    "paid",
+    "automatically",
+    "retiree"
+   ]
+  },
+  {
    "id": "oca-attractive-gems-jewelers-california-credit-line-settlement",
    "title": "Attractive Gems Jewelers $500K California Credit Line Settlement",
    "summary": "A pro rata share of $400,000 in restitution for people who bought the A G Jewelers (Attractive Gems) $10,000 store credit line; no claim form announced yet.",
@@ -13459,6 +13850,31 @@
     "california",
     "wage",
     "paga"
+   ]
+  },
+  {
+   "id": "oca-bellring-brands-securities-class-action-settlement",
+   "title": "BellRing Brands $50M Stock Settlement (BRBR)",
+   "summary": "A pro rata share of $50 million for investors who bought BellRing Brands stock from August 6, 2024 through May 4, 2026 · claims not open yet",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A pro rata share of $50 million for investors who bought BellRing Brands stock from August 6, 2024 through May 4, 2026",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/bellring-brands-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "keywords": [
+    "bellring",
+    "brand",
+    "50m",
+    "stock",
+    "brbr"
    ]
   },
   {
@@ -15715,6 +16131,31 @@
    ]
   },
   {
+   "id": "oca-lasership-ontrac-delivery-driver-wage-class-action-settlement",
+   "title": "LaserShip/OnTrac $14M Delivery Driver Settlement — Automatic Payment",
+   "summary": "A share of $14 million, paid automatically by weeks worked, for drivers who delivered for LaserShip/OnTrac through its contractors. No claim form; February 8, 2027 is the date to choose electronic payment, dispute weeks, object or opt out.",
+   "category": "Employment",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A share of $14 million, paid automatically by weeks worked, for drivers who delivered for LaserShip/OnTrac through its contractors.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/lasership-ontrac-delivery-driver-wage-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "lasership",
+    "ontrac",
+    "14m",
+    "delivery",
+    "driver"
+   ]
+  },
+  {
    "id": "oca-liberty-mutual-california-homeowners-nonrenewal-class-action-settlement",
    "title": "Liberty Mutual $9.9M California Nonrenewal Settlement — Automatic Payment",
    "summary": "Automatic payments, averaging about $215 before fees and scaled to the premium paid, for California homeowners Liberty Mutual declined to renew over a property condition since Dec. 1, 2023.",
@@ -16036,6 +16477,31 @@
     "ipo",
     "security",
     "mgx"
+   ]
+  },
+  {
+   "id": "oca-microvast-securities-class-action-settlement",
+   "title": "Microvast $16.5M Stock Settlement (MVST)",
+   "summary": "A pro rata share of about $16.5 million for investors who bought Microvast stock from October 19, 2022 through April 1, 2024 · claims not open yet",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of about $16.5 million for investors who bought Microvast stock from October 19, 2022 through April 1, 2024",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/microvast-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "keywords": [
+    "microvast",
+    "16",
+    "5m",
+    "stock",
+    "mvst"
    ]
   },
   {
@@ -16974,6 +17440,35 @@
    ]
   },
   {
+   "id": "oca-rotters-washington-job-postings-class-action-settlement",
+   "title": "Rotter’s $1M Washington Job Postings Settlement — Paid Automatically",
+   "summary": "An equal share of $1 million, paid automatically, for people who applied to Rotter’s jobs in Washington whose postings left out pay. No claim form; January 25, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "WA"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "An equal share of $1 million, paid automatically, for people who applied to Rotter’s jobs in Washington whose postings left out pay.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/wage-and-hours/rotters-washington-job-postings-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "rotter",
+    "1m",
+    "washington",
+    "job",
+    "posting",
+    "paid",
+    "automatically"
+   ]
+  },
+  {
    "id": "oca-roundup-settlement-claim-forms-open-december-7-2026",
    "title": "Roundup Settlement Claim Forms Open Monday, Dec. 7",
    "summary": "",
@@ -17292,6 +17787,34 @@
     "18",
     "21",
     "2026"
+   ]
+  },
+  {
+   "id": "oca-shanda-games-buyout-securities-class-action-settlement",
+   "title": "Shanda Games $13M Buyout Securities Settlement (GAME) — Awaiting Final Approval",
+   "summary": "A share of $13 million for investors who sold Shanda Games shares from May to November 2015 or were cashed out in the buyout. Final approval hearing March 16, 2027.",
+   "category": "Securities",
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "A share of $13 million for investors who sold Shanda Games shares from May to November 2015 or were cashed out in the buyout.",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/securities/shanda-games-buyout-securities-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "keywords": [
+    "shanda",
+    "game",
+    "13m",
+    "buyout",
+    "security",
+    "awaiting",
+    "final",
+    "approval"
    ]
   },
   {
