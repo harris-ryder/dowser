@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T20:04:42.843Z",
+ "generated_at": "2026-12-29T17:18:52.491Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 676,
+ "count": 670,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -1090,35 +1090,6 @@
     "225k",
     "401",
     "erisa"
-   ]
-  },
-  {
-   "id": "oca-concord-management-florida-security-deposit-class-action-settlement",
-   "title": "Concord Management Florida Security Deposit Settlement — $1.85M, Paid Automatically",
-   "summary": "",
-   "category": null,
-   "states": [],
-   "deadline": "2026-11-20",
-   "deadline_type": "opt_out",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "$1.85M settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/real-estate/concord-management-florida-security-deposit-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "concord",
-    "management",
-    "florida",
-    "security",
-    "deposit",
-    "1",
-    "85m",
-    "paid",
-    "automatically"
    ]
   },
   {
@@ -2624,43 +2595,16 @@
    ]
   },
   {
-   "id": "oca-nyc-taxi-limousine-commission-license-suspension-class-action-settlement",
-   "title": "$140M NYC TLC License Suspension Class Action Settlement",
-   "summary": "$263–$36,000 est. · taxi/for-hire drivers suspended after an arrest (2003–2020) · final approval granted · claims due Dec 28, 2026",
-   "category": "Government",
-   "states": [],
-   "deadline": "2026-12-28",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$263–$36,000 est.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/nyc-taxi-limousine-commission-license-suspension-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "140m",
-    "nyc",
-    "tlc",
-    "license",
-    "suspension"
-   ]
-  },
-  {
    "id": "oca-anthology-apartments-dc-pest-sanitation-class-action-settlement",
    "title": "Anthology Apartments $950K D.C. Tenant Settlement — Automatic Payment",
-   "summary": "An automatic $1,100.14 per apartment unit, split among co-signers, for tenants who signed an original lease at the Anthology Apartments in Washington, D.C. between June 1, 2019 and October 31, 2022. No claim form; December 28, 2026 is the opt-out and objection deadline.",
-   "category": "Fees & Billing",
-   "states": [
-    "DC"
-   ],
+   "summary": "",
+   "category": null,
+   "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "opt_out",
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
-   "payout": "An automatic $1,100.14 per apartment unit, split among co-signers, for tenants who signed an original lease at the Anthology Apartments in Washington, D.C. bet…",
+   "payout": "$950K settlement fund (individual payout not stated)",
    "claim_url": null,
    "info_url": "https://openclassactions.com/settlements/real-estate/anthology-apartments-dc-pest-sanitation-class-action-settlement.php",
    "source": "openclassactions",
@@ -2703,121 +2647,75 @@
    ]
   },
   {
-   "id": "oca-arizona-labor-force-data-breach-settlement",
-   "title": "Arizona Labor Force Data Breach Settlement — About $25 With No Proof",
-   "summary": "An estimated $25 pro rata share of a $300,000 fund, with no documentation, for people whose information was exposed in the January 2023 breach.",
+   "id": "ca-settlements-arizona-labor-force-data-breach",
+   "title": "Arizona Labor Force - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your private information was compromised in the January 2023 Arizona Labor Force data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $25 pro rata share of a $300,000 fund, with no documentation, for people whose information was exposed in the January 2023 breach.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$25",
    "claim_url": "https://azlaborforcesettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/arizona-labor-force-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#arizona-labor-force-data-breach"
-   ],
-   "added": "2026-10-08",
-   "first_seen": "2026-10-08",
+   "info_url": "https://www.classaction.org/settlements#arizona-labor-force-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
     "arizona",
     "labor",
     "force",
     "data",
-    "breach",
-    "25",
-    "proof"
+    "breach"
    ]
   },
   {
-   "id": "oca-chimienti-associates-data-breach-settlement",
-   "title": "Chimienti & Associates $650K Data Breach Settlement — Up to $100 or $5,000",
-   "summary": "Pro rata cash of up to $100, or up to $5,000 in documented losses, plus two years of credit monitoring, for people whose information was involved in the March 2024 Chimienti & Associates email breach.",
-   "category": "Data Breach",
+   "id": "ca-settlements-equifax-credit-report",
+   "title": "Equifax - Credit Report Class Action Settlement",
+   "summary": "You may be included in this settlement if Equifax reported information about you to a third party between March 17 and April 8, 2022 that was affected by a coding issue on one of Equifax's servers.",
+   "category": "Credit Report",
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Pro rata cash of up to $100, or up to $5,000 in documented losses, plus two years of credit monitoring, for people whose information was involved in the March…",
-   "claim_url": "https://chimientidatasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/chimienti-associates-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#chimienti-and-associates-data-breach"
-   ],
-   "added": "2026-10-20",
-   "first_seen": "2026-10-20",
-   "keywords": [
-    "chimienti",
-    "associate",
-    "650k",
-    "data",
-    "breach",
-    "100",
-    "5",
-    "000"
-   ]
-  },
-  {
-   "id": "oca-equifax-credit-score-error-class-action-settlement",
-   "title": "Equifax $100M Credit Score Error Settlement — Est. $95 to $280",
-   "summary": "An estimated $95 to $280 each for people whose Equifax credit score was misreported during the spring 2022 coding issue.",
-   "category": "Banking & Credit",
-   "states": [],
-   "deadline": "2026-12-28",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $95 to $280 each for people whose Equifax credit score was misreported during the spring 2022 coding issue.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Est. $90-$280",
    "claim_url": "https://equifaxfaircreditreportingsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/equifax-credit-score-error-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#equifax-credit-report"
-   ],
-   "added": "2026-09-07",
-   "first_seen": "2026-09-07",
+   "info_url": "https://www.classaction.org/settlements#equifax-credit-report",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
     "equifax",
-    "100m",
     "credit",
-    "score",
-    "error",
-    "est",
-    "95",
-    "280"
+    "report"
    ]
   },
   {
-   "id": "oca-grayback-forestry-data-breach-settlement",
-   "title": "Grayback Forestry Data Breach Settlement — $65 or Up to $5,000",
-   "summary": "$65 cash, or up to $5,000 in documented losses and lost time, plus three years of credit monitoring, for people notified of the January 2026 Grayback Forestry cyberattack.",
+   "id": "ca-settlements-grayback-forestry-data-breach",
+   "title": "Grayback Forestry - Data Breach Class Action Settlement",
+   "summary": "This settlement covers those who had their personal information exposed in the January 2026 Grayback Forestry data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$65 cash, or up to $5,000 in documented losses and lost time, plus three years of credit monitoring, for people notified of the January 2026 Grayback Forestry…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$65 - $5,000",
    "claim_url": "https://graybackforestrydatasettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/grayback-forestry-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#grayback-forestry-data-breach"
-   ],
-   "added": "2026-11-11",
-   "first_seen": "2026-11-11",
+   "info_url": "https://www.classaction.org/settlements#grayback-forestry-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
     "grayback",
     "forestry",
     "data",
-    "breach",
-    "65",
-    "5",
-    "000"
+    "breach"
    ]
   },
   {
@@ -2849,209 +2747,100 @@
    ]
   },
   {
-   "id": "oca-howard-and-company-cpas-data-breach-settlement",
-   "title": "Howard & Co. CPAs Data Breach Settlement — $50 or Up to $2,500",
-   "summary": "$50 with no documents or up to $2,500 in documented losses, plus a year of monitoring, for people notified of the September 2024 Howard Howard & Hodges, CPAs breach.",
-   "category": "Data Breach",
+   "id": "ca-settlements-hyundai-sonata-plug-in-hybrid-vehicles",
+   "title": "Hyundai Sonata Plug-In Hybrid Vehicles Class Action Settlement",
+   "summary": "You may be included in this settlement if you owned or leased a 2016-2019 Hyundai Sonata Plug-In Hybrid vehicle and required a high-voltage battery replacement.",
+   "category": null,
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$50 with no documents or up to $2,500 in documented losses, plus a year of monitoring, for people notified of the September 2024 Howard Howard & Hodges, CPAs b…",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/howard-and-company-cpas-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-20",
-   "first_seen": "2026-11-20",
-   "keywords": [
-    "howard",
-    "cpa",
-    "data",
-    "breach",
-    "50",
-    "2",
-    "500"
-   ]
-  },
-  {
-   "id": "oca-hyundai-sonata-plug-in-hybrid-battery-repair-class-action-settlement",
-   "title": "Hyundai Sonata Plug-In Hybrid Battery Settlement — $10 a Day Down",
-   "summary": "$10 for each day a 2016–2019 Sonata Plug-In Hybrid waited at least 60 days for a warranty high-voltage battery repair, up to $15 a day.",
-   "category": "Auto",
-   "states": [],
-   "deadline": "2026-12-28",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "$10 for each day a 2016–2019 Sonata Plug-In Hybrid waited at least 60 days for a warranty high-voltage battery repair, up to $15 a day.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
    "claim_url": "https://www.hvbatteryrepairsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/automotive/hyundai-sonata-plug-in-hybrid-battery-repair-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#hyundai-sonata-plug-in-hybrid-vehicles"
-   ],
-   "added": "2026-11-03",
-   "first_seen": "2026-11-03",
+   "info_url": "https://www.classaction.org/settlements#hyundai-sonata-plug-in-hybrid-vehicles",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
     "hyundai",
     "sonata",
     "plugin",
     "hybrid",
-    "battery",
-    "10",
-    "day",
-    "down",
     "vehicle"
    ]
   },
   {
-   "id": "oca-kelly-benefits-data-breach-settlement",
-   "title": "Kelly Benefits Data Breach Settlement — Est. $50 or Up to $5,000",
-   "summary": "People notified about the December 2024 Kelly Benefits breach can claim an estimated $50, documented losses up to $5,000 and credit monitoring.",
-   "category": "Data Breach",
+   "id": "ca-settlements-missouri-delta-medical-center-data-privacy",
+   "title": "Missouri Delta Medical Center - Data Privacy Class Action Settlement",
+   "summary": "You may be included in this settlement if you were a patient of Missouri Delta Medical Center and logged into its patient portal between October 1, 2017 and December 31, 2022.",
+   "category": "Data Privacy",
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "People notified about the December 2024 Kelly Benefits breach can claim an estimated $50, documented losses up to $5,000 and credit monitoring.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/kelly-benefits-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-07",
-   "first_seen": "2026-10-07",
-   "keywords": [
-    "kelly",
-    "benefit",
-    "data",
-    "breach",
-    "est",
-    "50",
-    "5",
-    "000"
-   ]
-  },
-  {
-   "id": "oca-missouri-delta-medical-center-pixel-privacy-settlement",
-   "title": "Missouri Delta Medical Center Pixel Settlement — $20 for Patient Portal Users",
-   "summary": "A $20 payment for Missouri patients who used the MDMC patient portal from 2017 to 2022, plus a free year of CyEx Privacy Shield.",
-   "category": "Privacy",
-   "states": [
-    "MO"
-   ],
-   "deadline": "2026-12-28",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A $20 payment for Missouri patients who used the MDMC patient portal from 2017 to 2022, plus a free year of CyEx Privacy Shield.",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$20",
    "claim_url": "https://www.mdmcpixelsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/pixel-tracking/missouri-delta-medical-center-pixel-privacy-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#missouri-delta-medical-center-data-privacy"
-   ],
-   "added": "2026-11-07",
-   "first_seen": "2026-11-07",
+   "info_url": "https://www.classaction.org/settlements#missouri-delta-medical-center-data-privacy",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
     "missouri",
     "delta",
     "medical",
     "center",
-    "pixel",
-    "20",
-    "patient",
-    "portal",
-    "user"
+    "data",
+    "privacy"
    ]
   },
   {
-   "id": "oca-mixbook-discount-pricing-class-action-settlement",
-   "title": "Mixbook Settlement — $12 Cash or Automatic $12 Credit",
-   "summary": "$12 cash, or a $12 Mixbook credit sent automatically, for people who bought discounted products on mixbook.com from 2022 to 2026.",
-   "category": "Consumer Products",
-   "states": [
-    "CA",
-    "OR",
-    "WA"
-   ],
-   "deadline": "2026-12-28",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$12 cash, or a $12 Mixbook credit sent automatically, for people who bought discounted products on mixbook.com from 2022 to 2026.",
-   "claim_url": "https://www.mbpricingsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/deceptive-pricing/mixbook-discount-pricing-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#mixbook-discounts"
-   ],
-   "added": "2026-11-14",
-   "first_seen": "2026-11-14",
-   "keywords": [
-    "mixbook",
-    "12",
-    "credit"
-   ]
-  },
-  {
-   "id": "oca-napco-securities-class-action-settlement",
-   "title": "NAPCO $20M Securities Settlement (NSSC) — About $1.23 a Share",
-   "summary": "A pro rata share of $20 million for investors who bought NAPCO Security Technologies stock from Nov. 7, 2022 through Aug. 18, 2023.",
-   "category": "Securities",
+   "id": "ca-settlements-mixbook-discounts",
+   "title": "Mixbook - Discounts Class Action Settlement",
+   "summary": "You may be included in this settlement if you bought one or more products advertised at a discount on Mixbook's website between June 1, 2022 and March 1, 2026 while in California, Washington or Oregon.",
+   "category": "Discounts",
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "A pro rata share of $20 million for investors who bought NAPCO Security Technologies stock from Nov. 7, 2022 through Aug. 18, 2023.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/napco-securities-class-action-settlement.php",
-   "source": "openclassactions",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$12",
+   "claim_url": "https://www.mbpricingsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#mixbook-discounts",
+   "source": "classaction.org",
    "also_listed_at": [],
-   "added": "2026-10-06",
-   "first_seen": "2026-10-06",
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
-    "napco",
-    "20m",
-    "security",
-    "nssc",
-    "1",
-    "23",
-    "share"
+    "mixbook",
+    "discount"
    ]
   },
   {
-   "id": "oca-park-dental-data-breach-settlement",
-   "title": "Park Dental Data Breach Settlement — Up to $2,500 or $60 for Lost Time",
-   "summary": "Up to $2,500 in documented losses, or $15 an hour up to $60 for lost time if a Social Security and driver's license number were affected, plus one year of credit monitoring. Online filing needs the claim number from the notice.",
+   "id": "ca-settlements-park-dental-data-breach",
+   "title": "Park Dental - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your personal information was exposed in the January 2024 Park Dental data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-28",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $2,500 in documented losses, or $15 an hour up to $60 for lost time if a Social Security and driver's license number were affected, plus one year of cred…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$15 - $2,500",
    "claim_url": "https://www.parkdentaldatasecuritysettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/park-dental-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#park-dental-data-breach"
-   ],
-   "added": "2026-11-04",
-   "first_seen": "2026-11-04",
+   "info_url": "https://www.classaction.org/settlements#park-dental-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-29",
    "keywords": [
     "park",
     "dental",
     "data",
-    "breach",
-    "2",
-    "500",
-    "60",
-    "lost",
-    "time"
+    "breach"
    ]
   },
   {
@@ -3102,33 +2891,6 @@
     "lamb",
     "data",
     "breach"
-   ]
-  },
-  {
-   "id": "oca-sherr-puttmann-akins-lamb-spal-data-breach-settlement",
-   "title": "SPAL Law Firm Data Breach Settlement — $50 Cash or Up to $900",
-   "summary": "Up to $50 cash, up to $100 in documented losses and lost time or up to $900 for identity theft, plus two years of credit monitoring, for people in the August 2024 SPAL data incident.",
-   "category": "Data Breach",
-   "states": [],
-   "deadline": "2026-12-28",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "Up to $50 cash, up to $100 in documented losses and lost time or up to $900 for identity theft, plus two years of credit monitoring, for people in the August 2…",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/data-breaches/sherr-puttmann-akins-lamb-spal-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-04",
-   "first_seen": "2026-11-04",
-   "keywords": [
-    "spal",
-    "law",
-    "firm",
-    "data",
-    "breach",
-    "50",
-    "900"
    ]
   },
   {
@@ -14623,6 +14385,37 @@
    ]
   },
   {
+   "id": "oca-concord-management-florida-security-deposit-class-action-settlement",
+   "title": "Concord Management Florida Security Deposit Settlement — $1.85M, Paid Automatically",
+   "summary": "",
+   "category": null,
+   "states": [
+    "FL"
+   ],
+   "deadline": null,
+   "deadline_type": "automatic",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "$1.85M settlement fund (individual payout not stated)",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/real-estate/concord-management-florida-security-deposit-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-20",
+   "keywords": [
+    "concord",
+    "management",
+    "florida",
+    "security",
+    "deposit",
+    "1",
+    "85m",
+    "paid",
+    "automatically"
+   ]
+  },
+  {
    "id": "oca-cornell-georgetown-notre-dame-financial-aid-class-action-settlement",
    "title": "Cornell, Georgetown, Notre Dame $113M Aid Settlement",
    "summary": "A share of $113 million for former undergraduates at 17 universities who got partial need-based financial aid · claims not open yet",
@@ -16920,10 +16713,12 @@
    "proof": "automatic",
    "proof_label": "Automatic payment, no claim form",
    "payout": "A flat $40 check and three years of credit monitoring, paid automatically to about 526 people notified of the January 2025 breach at the Syracuse law firm.",
-   "claim_url": null,
+   "claim_url": "https://chimientidatasettlement.com/",
    "info_url": "https://openclassactions.com/settlements/data-breaches/olinsky-associates-data-breach-settlement.php",
    "source": "openclassactions",
-   "also_listed_at": [],
+   "also_listed_at": [
+    "https://www.classaction.org/settlements#chimienti-and-associates-data-breach"
+   ],
    "added": "2026-09-17",
    "first_seen": "2026-09-17",
    "keywords": [
@@ -16931,7 +16726,8 @@
     "associate",
     "data",
     "breach",
-    "40"
+    "40",
+    "chimienti"
    ]
   },
   {
