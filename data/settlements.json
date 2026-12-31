@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T19:53:15.561Z",
+ "generated_at": "2026-12-31T17:15:48.360Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 670,
+ "count": 671,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -2991,33 +2991,27 @@
    ]
   },
   {
-   "id": "oca-tennessee-mariner-finance-restitution-settlement",
-   "title": "Tennessee Mariner Finance $1M Restitution — Automatic Payment",
-   "summary": "A share of $1 million, paid automatically, for Tennessee Mariner Finance borrowers whose 2018–2022 loans carried five or more add-on products; Mariner also cancels $10.1 million of covered debt. December 30, 2026 is the payment-method deadline.",
-   "category": "Banking & Credit",
-   "states": [
-    "TN"
-   ],
+   "id": "ca-settlements-mariner-finance-loans-tennessee",
+   "title": "Mariner Finance Loans (Tennessee) Class Action Settlement",
+   "summary": "This settlement covers Tennessee residents who held a Mariner Finance loan which originated between January 1, 2018 and December 31, 2022 and had five or more add-on products included in the loan.",
+   "category": null,
+   "states": [],
    "deadline": "2026-12-30",
    "deadline_type": "claim",
-   "proof": "automatic",
-   "proof_label": "Automatic payment, no claim form",
-   "payout": "A share of $1 million, paid automatically, for Tennessee Mariner Finance borrowers whose 2018–2022 loans carried five or more add-on products",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": "Varies",
    "claim_url": "https://www.tennesseemarinerrestitution.com/",
-   "info_url": "https://openclassactions.com/settlements/consumer-protection/tennessee-mariner-finance-restitution-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#mariner-finance-loans-tennessee"
-   ],
-   "added": "2026-12-10",
-   "first_seen": "2026-12-10",
+   "info_url": "https://www.classaction.org/settlements#mariner-finance-loans-tennessee",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-31",
    "keywords": [
-    "tennessee",
     "mariner",
     "finance",
-    "1m",
-    "restitution",
-    "loan"
+    "loan",
+    "tennessee"
    ]
   },
   {
@@ -13204,6 +13198,28 @@
     "store",
     "consumer",
     "antitrust"
+   ]
+  },
+  {
+   "id": "oca-class-action-rewind-2026",
+   "title": "2026 Class Action Rewind",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/news/class-action-rewind-2026.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2026-12-31",
+   "keywords": [
+    "2026",
+    "rewind"
    ]
   },
   {
