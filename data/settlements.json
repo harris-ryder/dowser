@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T17:15:48.360Z",
+ "generated_at": "2027-01-01T17:29:34.751Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
   "https://www.classaction.org/settlements"
  ],
- "count": 671,
+ "count": 677,
  "settlements": [
   {
    "id": "oca-hunter-warfield-unlicensed-rental-collections-settlement",
@@ -3015,225 +3015,103 @@
    ]
   },
   {
-   "id": "oca-marqeta-securities-class-action-settlement",
-   "title": "$13M Marqeta Securities Settlement (MQ)",
-   "summary": "A pro rata share of $13 million for investors who bought Marqeta stock or call options, or wrote puts, from February 28 to November 4, 2024.",
-   "category": "Securities",
-   "states": [],
-   "deadline": "2026-12-31",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "A pro rata share of $13 million for investors who bought Marqeta stock or call options, or wrote puts, from February 28 to November 4, 2024.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/securities/marqeta-securities-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-10-16",
-   "first_seen": "2026-10-16",
-   "keywords": [
-    "13m",
-    "marqeta",
-    "security",
-    "mq"
-   ]
-  },
-  {
-   "id": "oca-whirlpool-freezers-class-action",
-   "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement",
-   "summary": "",
-   "category": "Consumer Products",
-   "states": [],
-   "deadline": "2026-12-31",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "$21M settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "21m",
-    "whirlpool",
-    "maytag",
-    "bottommount",
-    "frenchdoor",
-    "refrigerator",
-    "freezer"
-   ]
-  },
-  {
-   "id": "oca-western-union-fraud-victims-remission-phase-3",
-   "title": "$586M Western Union Fraud Remission Phase 3 — Deadline Extended",
-   "summary": "Full transfer amount, not pro rata, for people who sent fraud-induced Western Union wires from January 1, 2004 to March 9, 2020; the Justice Department remission deadline was extended from August 19 to December 31, 2026.",
-   "category": "Government",
-   "states": [],
-   "deadline": "2026-12-31",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "$586M settlement fund (individual payout not stated)",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/western-union-fraud-victims-remission-phase-3.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-12-24",
-   "first_seen": "2026-12-24",
-   "keywords": [
-    "586m",
-    "western",
-    "union",
-    "fraud",
-    "remission",
-    "phase",
-    "3",
-    "deadline",
-    "extended"
-   ]
-  },
-  {
-   "id": "oca-john-deere-right-to-repair-class-action-settlement",
-   "title": "$99M John Deere Right-to-Repair Class Action Settlement",
-   "summary": "pro rata cash by repair labor hours paid · $99M fund plus 10 years of access to Deere digital repair tools · anyone who paid Deere or an authorized dealer for large ag equipment repairs (Jan 10, 2018 – May 18, 2026) · notice ID and confirmation code, or repair records if you got no notice",
-   "category": "Antitrust",
-   "states": [],
-   "deadline": "2026-12-31",
-   "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": "$99M fund plus 10 years of access to Deere digital repair tools",
-   "claim_url": "https://www.deererepairsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/john-deere-right-to-repair-class-action-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#john-deere-large-agricultural-equipment-repairs"
-   ],
-   "added": "2026-07-04",
-   "first_seen": "2026-07-04",
-   "keywords": [
-    "99m",
-    "john",
-    "deere",
-    "righttorepair"
-   ]
-  },
-  {
-   "id": "oca-bauer-built-tire-data-breach-settlement",
-   "title": "Bauer Built Tire Data Breach Settlement — $45 or Up to $5,000",
-   "summary": "A $45 payment with no proof, or up to $500 in out-of-pocket losses and $5,000 in fraud losses, plus two years of three-bureau credit monitoring, for people notified of the April 2023 Bauer Built Tire & Service breach.",
+   "id": "ca-settlements-bauer-built-data-breach",
+   "title": "Bauer Built - Data Breach Class Action Settlement",
+   "summary": "You may be included in this settlement if your personal information was exposed in the April 2023 Bauer Built data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-31",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A $45 payment with no proof, or up to $500 in out-of-pocket losses and $5,000 in fraud losses, plus two years of three-bureau credit monitoring, for people not…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$45 - $5,500",
    "claim_url": "https://bauersecurityincident.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/bauer-built-tire-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#bauer-built-data-breach"
-   ],
-   "added": "2026-10-29",
-   "first_seen": "2026-10-29",
+   "info_url": "https://www.classaction.org/settlements#bauer-built-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
    "keywords": [
     "bauer",
     "built",
-    "tire",
     "data",
-    "breach",
-    "45",
-    "5",
-    "000"
+    "breach"
    ]
   },
   {
-   "id": "oca-clorox-pine-sol-recall",
-   "title": "Clorox® Pine-Sol® Voluntary Recall",
-   "summary": "",
-   "category": null,
+   "id": "ca-settlements-healthport-technologies-medical-records",
+   "title": "HealthPort Technologies - Medical Records Class Action Settlement",
+   "summary": "You may be included in this settlement if you requested and paid for copies of certain medical records from HealthPort Technologies in connection with a patient's application for life and/or health insurance between December 17, 2009 and July 23, 2026.",
+   "category": "Medical Records",
    "states": [],
    "deadline": "2026-12-31",
    "deadline_type": "claim",
-   "proof": "documentation",
-   "proof_label": "Documentation or proof of purchase required",
-   "payout": null,
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/recalls/clorox-pine-sol-recall.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": null,
-   "first_seen": "2026-12-20",
-   "keywords": [
-    "clorox",
-    "pinesol",
-    "voluntary"
-   ]
-  },
-  {
-   "id": "oca-healthport-datavant-insurance-underwriting-medical-records-fees-settlement",
-   "title": "HealthPort/Datavant Insurance Underwriting Medical Records Fee Settlement",
-   "summary": "67.5% of the alleged overcharge on Pennsylvania medical records HealthPort supplied for life or health insurance applications, December 17, 2009 to July 23, 2026.",
-   "category": "Fees & Billing",
-   "states": [
-    "PA"
-   ],
-   "deadline": "2026-12-31",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
+   "proof": "none",
+   "proof_label": "No proof required",
    "payout": "Varies",
    "claim_url": "https://www.healthportpitsettlementpa.com/",
-   "info_url": "https://openclassactions.com/settlements/healthport-datavant-insurance-underwriting-medical-records-fees-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#healthport-technologies-medical-records"
-   ],
-   "added": "2026-10-22",
-   "first_seen": "2026-10-22",
+   "info_url": "https://www.classaction.org/settlements#healthport-technologies-medical-records",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
    "keywords": [
     "healthport",
-    "datavant",
-    "insurance",
-    "underwriting",
+    "technology",
     "medical",
-    "record",
-    "fee",
-    "technology"
+    "record"
    ]
   },
   {
-   "id": "oca-roseland-community-hospital-data-breach-settlement",
-   "title": "Roseland Community Hospital Data Breach Settlement — $50 or Up to $5,000",
-   "summary": "An estimated $50, up to $5,000 in documented losses and a year of medical records monitoring for people Roseland Community Hospital notified about its June 2024 data incident.",
+   "id": "ca-settlements-john-deere-large-agricultural-equipment-repairs",
+   "title": "John Deere - Large Agricultural Equipment Repairs Class Action Settlement",
+   "summary": "You may be covered by this settlement if you paid for repair services for John Deere large agricultural equipment from John Deere or a Deere authorized dealer between January 10, 2018 and May 18, 2026.",
+   "category": "Large Agricultural Equipment Repairs",
+   "states": [],
+   "deadline": "2026-12-31",
+   "deadline_type": "claim",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "Varies",
+   "claim_url": "https://www.deererepairsettlement.com/",
+   "info_url": "https://www.classaction.org/settlements#john-deere-large-agricultural-equipment-repairs",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "john",
+    "deere",
+    "large",
+    "agricultural",
+    "equipment",
+    "repair"
+   ]
+  },
+  {
+   "id": "ca-settlements-roseland-community-hospital-association-data-breach",
+   "title": "Roseland Community Hospital Association - Data Breach Class Action Settlement",
+   "summary": "You may be able to claim a piece of this settlement if your personal information was exposed in the June 2024 Roseland Community Hospital Association data breach.",
    "category": "Data Breach",
    "states": [],
    "deadline": "2026-12-31",
    "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "An estimated $50, up to $5,000 in documented losses and a year of medical records monitoring for people Roseland Community Hospital notified about its June 202…",
+   "proof": "none",
+   "proof_label": "No proof required",
+   "payout": "$50 - $5,050",
    "claim_url": "https://roselandsettlement.com/",
-   "info_url": "https://openclassactions.com/settlements/data-breaches/roseland-community-hospital-data-breach-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [
-    "https://www.classaction.org/settlements#roseland-community-hospital-association-data-breach"
-   ],
-   "added": "2026-09-29",
-   "first_seen": "2026-09-29",
+   "info_url": "https://www.classaction.org/settlements#roseland-community-hospital-association-data-breach",
+   "source": "classaction.org",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
    "keywords": [
     "roseland",
     "community",
     "hospital",
+    "association",
     "data",
-    "breach",
-    "50",
-    "5",
-    "000",
-    "association"
+    "breach"
    ]
   },
   {
@@ -4348,6 +4226,37 @@
     "5",
     "000",
     "documented"
+   ]
+  },
+  {
+   "id": "oca-serta-simmons-call-recording-cipa-class-action-settlement",
+   "title": "Serta $942,500 Call Recording Settlement — Pro Rata Cash, Up to $5,000",
+   "summary": "A pro rata share of a $942,500 fund, capped at $5,000, for people with a California phone number who spoke with Serta or Serta Simmons Bedding representatives on calls that may have been recorded.",
+   "category": "Privacy",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-01-07",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "A pro rata share of a $942,500 fund, capped at $5,000, for people with a California phone number who spoke with Serta or Serta Simmons Bedding representatives…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/privacy/serta-simmons-call-recording-cipa-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "serta",
+    "942",
+    "500",
+    "call",
+    "recording",
+    "pro",
+    "rata",
+    "5",
+    "000"
    ]
   },
   {
@@ -9033,6 +8942,33 @@
    ]
   },
   {
+   "id": "oca-bay-contract-maintenance-california-wage-paga-class-action-settlement",
+   "title": "Bay Contract Maintenance $418K Wage Settlement — Automatic Payment",
+   "summary": "A share of $418,000 for non-exempt Bay Contract Maintenance employees in California, April 2021 to June 2026; no claim form listed, final approval pending. February 16, 2027 is the opt-out date.",
+   "category": "Employment",
+   "states": [
+    "CA"
+   ],
+   "deadline": "2027-02-16",
+   "deadline_type": "claim",
+   "proof": "automatic",
+   "proof_label": "Automatic payment, no claim form",
+   "payout": "A share of $418,000 for non-exempt Bay Contract Maintenance employees in California, April 2021 to June 2026",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/paga/bay-contract-maintenance-california-wage-paga-class-action-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "keywords": [
+    "bay",
+    "contract",
+    "maintenance",
+    "418k",
+    "wage"
+   ]
+  },
+  {
    "id": "oca-buyalerts-tcpa-text-message-class-action-settlement",
    "title": "BuyAlerts Text Message Settlement — Up to $42.16",
    "summary": "Up to $42.16 for people who kept getting BuyAlerts marketing texts after replying “stop” or while on the Do Not Call Registry.",
@@ -9788,6 +9724,34 @@
    ]
   },
   {
+   "id": "oca-berry-bros-general-contractors-data-breach-settlement",
+   "title": "Berry Bros. Data Breach Settlement — Est. $50 or Up to $3,000",
+   "summary": "An estimated $50 with no documents, or up to $3,000 in documented losses, plus two years of credit monitoring, for people whose information was in the August 2024 Berry Bros. General Contractors data breach.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-02-23",
+   "deadline_type": "claim",
+   "proof": "id_required",
+   "proof_label": "Claim ID or notice code required",
+   "payout": "An estimated $50 with no documents, or up to $3,000 in documented losses, plus two years of credit monitoring, for people whose information was in the August 2…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/berry-bros-general-contractors-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "berry",
+    "bro",
+    "data",
+    "breach",
+    "est",
+    "50",
+    "3",
+    "000"
+   ]
+  },
+  {
    "id": "oca-grubhub-chicago-restaurant-settlement",
    "title": "Grubhub $17.5M Chicago Settlement — $3M for Former Restaurants",
    "summary": "A share of $3 million in cash for restaurants listed on Grubhub between Aug. 27, 2019 and Dec. 31, 2024 that have since left the platform.",
@@ -10290,6 +10254,34 @@
     "california",
     "phone",
     "fee"
+   ]
+  },
+  {
+   "id": "oca-community-health-northwest-florida-data-breach-settlement",
+   "title": "Community Health Northwest Florida Data Breach Settlement — Up to $2,500",
+   "summary": "Up to $2,500 for documented losses plus two years of medical data monitoring, for people whose information may have been impacted in the December 2024 Community Health Northwest Florida data incident.",
+   "category": "Data Breach",
+   "states": [],
+   "deadline": "2027-03-08",
+   "deadline_type": "claim",
+   "proof": "documentation",
+   "proof_label": "Documentation or proof of purchase required",
+   "payout": "Up to $2,500 for documented losses plus two years of medical data monitoring, for people whose information may have been impacted in the December 2024 Communit…",
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/settlements/data-breaches/community-health-northwest-florida-data-breach-settlement.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "community",
+    "health",
+    "northwest",
+    "florida",
+    "data",
+    "breach",
+    "2",
+    "500"
    ]
   },
   {
@@ -13463,6 +13455,32 @@
    ]
   },
   {
+   "id": "oca-amazon-essentials-kids-garden-clogs-recall",
+   "title": "Amazon Essentials Kids’ Clogs Recall — Full Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/amazon-essentials-kids-garden-clogs-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "amazon",
+    "essential",
+    "kid",
+    "clog",
+    "full",
+    "refund"
+   ]
+  },
+  {
    "id": "oca-american-express-merchants-180-million-optblue-class-action-settlement",
    "title": "American Express $180M Merchant Settlement (OptBlue)",
    "summary": "A share of a proposed $180 million fund for businesses that accept American Express through OptBlue · no claim form yet",
@@ -14183,6 +14201,32 @@
     "825k",
     "data",
     "breach"
+   ]
+  },
+  {
+   "id": "oca-chaozi0-undertale-flower-plush-toy-recall",
+   "title": "CHAOZI0 Flower Plush Toy Recall — Full Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/chaozi0-undertale-flower-plush-toy-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "chaozi0",
+    "flower",
+    "plush",
+    "toy",
+    "full",
+    "refund"
    ]
   },
   {
@@ -15638,6 +15682,31 @@
    ]
   },
   {
+   "id": "oca-jimonda-childrens-pajama-recall",
+   "title": "Jimonda Children’s Pajama Recall — Full Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/jimonda-childrens-pajama-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "jimonda",
+    "children",
+    "pajama",
+    "full",
+    "refund"
+   ]
+  },
+  {
    "id": "oca-jkmax-heated-blanket-heating-pad-recall",
    "title": "JKMAX Heated Blanket & Heating Pad Recall — Full Refund",
    "summary": "",
@@ -16851,6 +16920,32 @@
    ]
   },
   {
+   "id": "oca-panta-adult-portable-bed-rail-recall",
+   "title": "Panta Adult Bed Rail Recall — Full Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/panta-adult-portable-bed-rail-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "panta",
+    "adult",
+    "bed",
+    "rail",
+    "full",
+    "refund"
+   ]
+  },
+  {
    "id": "oca-de-leon-ruano-peachtree-hospitality-california-wage-paga-class-action-settlement",
    "title": "Peachtree Hospitality $1.9M California Wage & PAGA Settlement — Automatic Payment",
    "summary": "Hourly non-exempt Peachtree Hospitality Management employees in California, February 3, 2020 – April 27, 2026. Automatic payment; no claim form. Final approval hearing January 22, 2027.",
@@ -17678,6 +17773,31 @@
    ]
   },
   {
+   "id": "oca-siebenschlafer-adult-portable-bed-rail-recall",
+   "title": "Siebenschläfer Bed Rail Recall — Free Replacement",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/siebenschlafer-adult-portable-bed-rail-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "siebenschlafer",
+    "bed",
+    "rail",
+    "free",
+    "replacement"
+   ]
+  },
+  {
    "id": "oca-mccarroll-silver-tree-home-health-california-wage-paga-class-action-settlement",
    "title": "Silver Tree Home Health $300K California Wage & PAGA Settlement — Automatic Payment",
    "summary": "An automatic share of $300,000, split by workweeks, for non-exempt hourly Silver Tree Home Health Inc. employees from March 11, 2021 through April 6, 2026. No claim form; the opt-out and objection date of November 30, 2026 has passed and the final approval hearing is February 5, 2027.",
@@ -18265,6 +18385,32 @@
     "chain",
     "guard",
     "kit"
+   ]
+  },
+  {
+   "id": "oca-vevor-kids-wiggle-car-lead-recall",
+   "title": "Vevor Kids Wiggle Car Recall — Full Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/vevor-kids-wiggle-car-lead-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-01",
+   "keywords": [
+    "vevor",
+    "kid",
+    "wiggle",
+    "car",
+    "full",
+    "refund"
    ]
   },
   {
