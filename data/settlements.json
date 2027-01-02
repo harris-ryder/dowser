@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:29:34.751Z",
+ "generated_at": "2027-01-02T16:20:08.008Z",
  "sources": [
   "https://openclassactions.com/settlements.php",
   "https://openclassactions.com/llms.txt",
@@ -3112,33 +3112,6 @@
     "association",
     "data",
     "breach"
-   ]
-  },
-  {
-   "id": "oca-tci-alabama-eeoc-sex-discrimination-settlement",
-   "title": "TCI of Alabama $2.6M EEOC Sex Discrimination Settlement",
-   "summary": "A share of $2.6 million for women who sought laborer jobs at TCI’s Pell City, Alabama recycling plant through staffing agencies and were not placed.",
-   "category": "Employment",
-   "states": [],
-   "deadline": "2027-01-01",
-   "deadline_type": "claim",
-   "proof": "id_required",
-   "proof_label": "Claim ID or notice code required",
-   "payout": "A share of $2.6 million for women who sought laborer jobs at TCI’s Pell City, Alabama recycling plant through staffing agencies and were not placed.",
-   "claim_url": null,
-   "info_url": "https://openclassactions.com/settlements/employment-law/tci-alabama-eeoc-sex-discrimination-settlement.php",
-   "source": "openclassactions",
-   "also_listed_at": [],
-   "added": "2026-11-11",
-   "first_seen": "2026-11-11",
-   "keywords": [
-    "tci",
-    "alabama",
-    "2",
-    "6m",
-    "eeoc",
-    "sex",
-    "discrimination"
    ]
   },
   {
@@ -16972,6 +16945,32 @@
     "california",
     "wage",
     "paga"
+   ]
+  },
+  {
+   "id": "oca-pearhead-christmas-teething-toys-recall",
+   "title": "Pearhead Christmas Teething Toys Recall — Full Refund",
+   "summary": "",
+   "category": null,
+   "states": [],
+   "deadline": null,
+   "deadline_type": "unknown",
+   "proof": "unknown",
+   "proof_label": "Proof requirement not verified",
+   "payout": null,
+   "claim_url": null,
+   "info_url": "https://openclassactions.com/recalls/pearhead-christmas-teething-toys-recall.php",
+   "source": "openclassactions",
+   "also_listed_at": [],
+   "added": null,
+   "first_seen": "2027-01-02",
+   "keywords": [
+    "pearhead",
+    "christma",
+    "teething",
+    "toy",
+    "full",
+    "refund"
    ]
   },
   {
